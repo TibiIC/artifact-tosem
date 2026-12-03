@@ -1,0 +1,408 @@
+{
+  "case_study": "amba",
+  "spec_sha256": "e9b91b6dd21f96480e9820e17f046aa9ac02d15e212c8710f46b92446f3b622d",
+  "candidate_targets": [
+    "a30",
+    "hburst_mutual_exclusion"
+  ],
+  "provenance": {
+    "commit": "08cc772fd6e319384439dee072dc0f2da472d895",
+    "uncommitted_changes": "M scripts/generate_case_study_3.py",
+    "generator": "spec_repair/diagnosis/controller_trace_generation.py",
+    "generator_blob": "1461806d8d26e97e409a6e1232ec258d49f71a72",
+    "script": "scripts/generate_case_study_3.py",
+    "script_blob": "5e0d5a8432061e68aba36b8aa610c9a6cbd01dde",
+    "clingo": "clingo version 5.7.1",
+    "java": "openjdk version \"23.0.2\" 2025-01-21",
+    "spectra_cli_jar_sha256": "a1d39f80536af75197c5aa155e17f56f0cfd249a49a47834167fb3dfec3d215b",
+    "spectra_executor_jar_sha256": "b9e36ad25ba9f8ee01d93104a97fb3f37f6e7105fbda77cee852f988998b402b",
+    "python": "3.10.11",
+    "limits": {
+      "MAX_PLAN_HORIZON": 6,
+      "MAX_REPLANS": 5,
+      "ASP_MODELS_PER_STEP": 8
+    }
+  },
+  "traces": [
+    {
+      "trace": 0,
+      "seed": 0,
+      "target": "a30",
+      "preferred_target": "a30",
+      "target_order": [
+        "a30",
+        "hburst_mutual_exclusion"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "a30"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "a30"
+      ],
+      "steps": 6,
+      "sha256": "b520657507b0a15a57a7682185f46acd452ed099141f15aa70631b6222ab2639",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 1,
+      "seed": 1,
+      "target": "hburst_mutual_exclusion",
+      "preferred_target": "hburst_mutual_exclusion",
+      "target_order": [
+        "hburst_mutual_exclusion",
+        "a30"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "hburst_mutual_exclusion"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "hburst_mutual_exclusion"
+      ],
+      "steps": 6,
+      "sha256": "5c2c35e6f14ff9a676b20d52563b14fb26728de6d726d7e4e91fdde614a9c790",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 2,
+      "seed": 2,
+      "target": "hburst_mutual_exclusion",
+      "preferred_target": "a30",
+      "target_order": [
+        "a30",
+        "hburst_mutual_exclusion"
+      ],
+      "fallbacks_tried": [
+        {
+          "target": "a30",
+          "outcome": "ControllerTraceError",
+          "message": "No targeted assumption was violated for input-files/case-studies/spectra/case_study_2/amba/original.spectra in 25 episodes of 5 compliant + 40 random steps, over targets ['a30', 'hburst_mutual_exclusion']. They may be liveness properties, which ",
+          "episodes": [
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 5,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 4,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 3,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 2,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "a30"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            }
+          ]
+        }
+      ],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "hburst_mutual_exclusion"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "hburst_mutual_exclusion"
+      ],
+      "steps": 6,
+      "sha256": "e357c2fb2c44d4a73d5e409211c5107f0d0efb939ed5a1d5f1ba1fc80dccf4b6",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 3,
+      "seed": 3,
+      "target": "hburst_mutual_exclusion",
+      "preferred_target": "hburst_mutual_exclusion",
+      "target_order": [
+        "hburst_mutual_exclusion",
+        "a30"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "hburst_mutual_exclusion"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "hburst_mutual_exclusion"
+      ],
+      "steps": 6,
+      "sha256": "74920bee06e6f92a5e121365e1bb8635220f8499e5d61a1e5a1866a97ea32c43",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 4,
+      "seed": 4,
+      "target": "a30",
+      "preferred_target": "a30",
+      "target_order": [
+        "a30",
+        "hburst_mutual_exclusion"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "a30"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "a30",
+        "hburst_mutual_exclusion"
+      ],
+      "steps": 6,
+      "sha256": "a01cd7a8e65aa816ddbbb617a3dc16b1359d992dae200d30552805ca75f4f180",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    }
+  ],
+  "not_generated": []
+}

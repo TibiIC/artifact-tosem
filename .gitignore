@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+code/tests/test_files/out/
+code/easy-downloads/
+out/
+*.tar
+*.tar.gz

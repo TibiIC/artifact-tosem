@@ -1,0 +1,226 @@
+{
+  "case_study": "lift",
+  "spec_sha256": "958d326faf50a04ebd20c2717f9de4ac3747651df33163a87c1a7cfefb297d9e",
+  "candidate_targets": [
+    "button1_off_at_floor1",
+    "button1_stays_on",
+    "button2_off_at_floor2",
+    "button2_stays_on",
+    "button3_off_at_floor3",
+    "button3_stays_on"
+  ],
+  "provenance": {
+    "commit": "a5e2361a3dafc135b44c07dd465dc53d6860a559",
+    "uncommitted_changes": "none",
+    "generator": "spec_repair/diagnosis/controller_trace_generation.py",
+    "generator_blob": "1461806d8d26e97e409a6e1232ec258d49f71a72",
+    "script": "scripts/generate_case_study_3.py",
+    "script_blob": "5e0d5a8432061e68aba36b8aa610c9a6cbd01dde",
+    "clingo": "clingo version 5.7.1",
+    "java": "openjdk version \"23.0.2\" 2025-01-21",
+    "spectra_cli_jar_sha256": "a1d39f80536af75197c5aa155e17f56f0cfd249a49a47834167fb3dfec3d215b",
+    "spectra_executor_jar_sha256": "b9e36ad25ba9f8ee01d93104a97fb3f37f6e7105fbda77cee852f988998b402b",
+    "python": "3.10.11",
+    "limits": {
+      "MAX_PLAN_HORIZON": 6,
+      "MAX_REPLANS": 5,
+      "ASP_MODELS_PER_STEP": 8
+    }
+  },
+  "traces": [
+    {
+      "trace": 0,
+      "seed": 0,
+      "target": "button1_off_at_floor1",
+      "preferred_target": "button1_off_at_floor1",
+      "target_order": [
+        "button1_off_at_floor1",
+        "button1_stays_on",
+        "button2_off_at_floor2",
+        "button2_stays_on",
+        "button3_off_at_floor3",
+        "button3_stays_on"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "button1_off_at_floor1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "button1_off_at_floor1"
+      ],
+      "steps": 7,
+      "sha256": "7e87680be5844af99f2af54afac70bb73576dc06e869d0411dc6392e6da7e7d4",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 1,
+      "seed": 1,
+      "target": "button1_stays_on",
+      "preferred_target": "button1_stays_on",
+      "target_order": [
+        "button1_stays_on",
+        "button2_off_at_floor2",
+        "button2_stays_on",
+        "button3_off_at_floor3",
+        "button3_stays_on",
+        "button1_off_at_floor1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "button1_stays_on"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "button1_stays_on",
+        "button2_off_at_floor2"
+      ],
+      "steps": 7,
+      "sha256": "9788c39221005cca357e02671acad18ce22e45b2a14381a784901f329e400dd3",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 2,
+      "seed": 2,
+      "target": "button2_off_at_floor2",
+      "preferred_target": "button2_off_at_floor2",
+      "target_order": [
+        "button2_off_at_floor2",
+        "button2_stays_on",
+        "button3_off_at_floor3",
+        "button3_stays_on",
+        "button1_off_at_floor1",
+        "button1_stays_on"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "button2_off_at_floor2"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 2,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 2,
+      "violated": [
+        "button2_off_at_floor2"
+      ],
+      "steps": 9,
+      "sha256": "c0651c8cd3bf074d4cfd1ea181a433cf7bce2f2d3654e401770bbbe9ffd4e2d2",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 3,
+      "seed": 3,
+      "target": "button2_stays_on",
+      "preferred_target": "button2_stays_on",
+      "target_order": [
+        "button2_stays_on",
+        "button3_off_at_floor3",
+        "button3_stays_on",
+        "button1_off_at_floor1",
+        "button1_stays_on",
+        "button2_off_at_floor2"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "button2_stays_on"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "button2_stays_on"
+      ],
+      "steps": 7,
+      "sha256": "61f3c199f4ac3ca1f880f5dc7b936df8546ce6adcc564e2ae97b2f65705c7339",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 4,
+      "seed": 4,
+      "target": "button3_off_at_floor3",
+      "preferred_target": "button3_off_at_floor3",
+      "target_order": [
+        "button3_off_at_floor3",
+        "button3_stays_on",
+        "button1_off_at_floor1",
+        "button1_stays_on",
+        "button2_off_at_floor2",
+        "button2_stays_on"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "button3_off_at_floor3"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 2,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 2,
+      "violated": [
+        "button1_stays_on",
+        "button2_stays_on",
+        "button3_off_at_floor3"
+      ],
+      "steps": 12,
+      "sha256": "59d3249b6c71715db2597eaec14d73cf547086e9a3f75b9d43e484d77badcf21",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    }
+  ],
+  "not_generated": []
+}

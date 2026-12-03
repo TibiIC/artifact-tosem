@@ -1,0 +1,199 @@
+{
+  "case_study": "traffic_single",
+  "spec_sha256": "e4d2d394d1526652e19d3a201e22fe98c5ed0528c58c595c1c6628d39423e7ca",
+  "candidate_targets": [
+    "car_idle_when_red",
+    "car_moves_when_green"
+  ],
+  "provenance": {
+    "commit": "08cc772fd6e319384439dee072dc0f2da472d895",
+    "uncommitted_changes": "M scripts/generate_case_study_3.py",
+    "generator": "spec_repair/diagnosis/controller_trace_generation.py",
+    "generator_blob": "1461806d8d26e97e409a6e1232ec258d49f71a72",
+    "script": "scripts/generate_case_study_3.py",
+    "script_blob": "5e0d5a8432061e68aba36b8aa610c9a6cbd01dde",
+    "clingo": "clingo version 5.7.1",
+    "java": "openjdk version \"23.0.2\" 2025-01-21",
+    "spectra_cli_jar_sha256": "a1d39f80536af75197c5aa155e17f56f0cfd249a49a47834167fb3dfec3d215b",
+    "spectra_executor_jar_sha256": "b9e36ad25ba9f8ee01d93104a97fb3f37f6e7105fbda77cee852f988998b402b",
+    "python": "3.10.11",
+    "limits": {
+      "MAX_PLAN_HORIZON": 6,
+      "MAX_REPLANS": 5,
+      "ASP_MODELS_PER_STEP": 8
+    }
+  },
+  "traces": [
+    {
+      "trace": 0,
+      "seed": 0,
+      "target": "car_idle_when_red",
+      "preferred_target": "car_idle_when_red",
+      "target_order": [
+        "car_idle_when_red",
+        "car_moves_when_green"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "car_idle_when_red"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "car_idle_when_red"
+      ],
+      "steps": 7,
+      "sha256": "bd7b6a28e33eabe1c6bd73a051173510da471452c5fb30dc990895e3262e9459",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 1,
+      "seed": 1,
+      "target": "car_moves_when_green",
+      "preferred_target": "car_moves_when_green",
+      "target_order": [
+        "car_moves_when_green",
+        "car_idle_when_red"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "car_moves_when_green"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "car_moves_when_green"
+      ],
+      "steps": 7,
+      "sha256": "6c3c46c892268779e48e261ec05d9609a3c6dc129143c06c2cd7ede2f4c821e7",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 2,
+      "seed": 2,
+      "target": "car_idle_when_red",
+      "preferred_target": "car_idle_when_red",
+      "target_order": [
+        "car_idle_when_red",
+        "car_moves_when_green"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "car_idle_when_red"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "car_idle_when_red"
+      ],
+      "steps": 7,
+      "sha256": "38f3324e459343438eddf8d7062115050ae4d25e5dbc663202fec5b71aaa5eee",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 3,
+      "seed": 3,
+      "target": "car_moves_when_green",
+      "preferred_target": "car_moves_when_green",
+      "target_order": [
+        "car_moves_when_green",
+        "car_idle_when_red"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "car_moves_when_green"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "car_moves_when_green"
+      ],
+      "steps": 7,
+      "sha256": "23e4e894d3be84478a059ba43a9af0e657d6fb40289543c33f07f7b85a7a9d03",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 4,
+      "seed": 4,
+      "target": "car_idle_when_red",
+      "preferred_target": "car_idle_when_red",
+      "target_order": [
+        "car_idle_when_red",
+        "car_moves_when_green"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "car_idle_when_red"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "car_idle_when_red"
+      ],
+      "steps": 7,
+      "sha256": "3b27a164875e82d25b23cf9a714bdb19fccc32f0c8a0589786ce6632d94c9ceb",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    }
+  ],
+  "not_generated": []
+}

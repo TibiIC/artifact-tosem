@@ -1,0 +1,4 @@
+code/tests/test_files/out
+**/__pycache__
+*.pyc
+.DS_Store

@@ -1,0 +1,262 @@
+{
+  "case_study": "pcar",
+  "spec_sha256": "a0d8106f35c741a7eefd4ba63beb1755d56d93bb02641e3323a0ed00e3fd7055",
+  "candidate_targets": [
+    "obstacle_mutual_exclusion",
+    "sideSense_mutual_exclusion",
+    "unnamed_assumption_1"
+  ],
+  "provenance": {
+    "commit": "08cc772fd6e319384439dee072dc0f2da472d895",
+    "uncommitted_changes": "M scripts/generate_case_study_3.py",
+    "generator": "spec_repair/diagnosis/controller_trace_generation.py",
+    "generator_blob": "1461806d8d26e97e409a6e1232ec258d49f71a72",
+    "script": "scripts/generate_case_study_3.py",
+    "script_blob": "5e0d5a8432061e68aba36b8aa610c9a6cbd01dde",
+    "clingo": "clingo version 5.7.1",
+    "java": "openjdk version \"23.0.2\" 2025-01-21",
+    "spectra_cli_jar_sha256": "a1d39f80536af75197c5aa155e17f56f0cfd249a49a47834167fb3dfec3d215b",
+    "spectra_executor_jar_sha256": "b9e36ad25ba9f8ee01d93104a97fb3f37f6e7105fbda77cee852f988998b402b",
+    "python": "3.10.11",
+    "limits": {
+      "MAX_PLAN_HORIZON": 6,
+      "MAX_REPLANS": 5,
+      "ASP_MODELS_PER_STEP": 8
+    }
+  },
+  "traces": [
+    {
+      "trace": 0,
+      "seed": 0,
+      "target": "obstacle_mutual_exclusion",
+      "preferred_target": "obstacle_mutual_exclusion",
+      "target_order": [
+        "obstacle_mutual_exclusion",
+        "sideSense_mutual_exclusion",
+        "unnamed_assumption_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "obstacle_mutual_exclusion"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "obstacle_mutual_exclusion"
+      ],
+      "steps": 6,
+      "sha256": "e4b398cbb87b64547f9af17dade792a6dc4a4a319a030323ef03fd39b0e4665f",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 1,
+      "seed": 1,
+      "target": "sideSense_mutual_exclusion",
+      "preferred_target": "sideSense_mutual_exclusion",
+      "target_order": [
+        "sideSense_mutual_exclusion",
+        "unnamed_assumption_1",
+        "obstacle_mutual_exclusion"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "sideSense_mutual_exclusion"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "sideSense_mutual_exclusion"
+      ],
+      "steps": 6,
+      "sha256": "fcbd93c46d0e959cd28ab97fb5565d17e6a80af7599a365bcc3c7fdefcb6a6a2",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 2,
+      "seed": 2,
+      "target": "unnamed_assumption_1",
+      "preferred_target": "unnamed_assumption_1",
+      "target_order": [
+        "unnamed_assumption_1",
+        "obstacle_mutual_exclusion",
+        "sideSense_mutual_exclusion"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 4,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 3,
+          "plan_requests": 5,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 2,
+          "plan_requests": 5,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 1,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 1,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 1,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "unnamed_assumption_1"
+          ],
+          "prefix_steps": 1,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 8,
+      "prefix_steps": 1,
+      "plan_requests": 1,
+      "violated": [
+        "sideSense_mutual_exclusion",
+        "unnamed_assumption_1"
+      ],
+      "steps": 3,
+      "sha256": "155e8863c5a10554a148cbe021bc2e39c757e311c1e373f14029eaab7847684d",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 3,
+      "seed": 3,
+      "target": "obstacle_mutual_exclusion",
+      "preferred_target": "obstacle_mutual_exclusion",
+      "target_order": [
+        "obstacle_mutual_exclusion",
+        "sideSense_mutual_exclusion",
+        "unnamed_assumption_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "obstacle_mutual_exclusion"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "obstacle_mutual_exclusion"
+      ],
+      "steps": 6,
+      "sha256": "31c0dece9095520cf0765615357a902bb99b62f41504bae2ad88b707dc4c1e23",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 4,
+      "seed": 4,
+      "target": "sideSense_mutual_exclusion",
+      "preferred_target": "sideSense_mutual_exclusion",
+      "target_order": [
+        "sideSense_mutual_exclusion",
+        "obstacle_mutual_exclusion",
+        "unnamed_assumption_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "sideSense_mutual_exclusion"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "sideSense_mutual_exclusion"
+      ],
+      "steps": 7,
+      "sha256": "de3831c165ecbc50a507b6eec88143686ad22c78de00b6b15e0f32a63c917318",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    }
+  ],
+  "not_generated": []
+}

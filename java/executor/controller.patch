@@ -1,0 +1,242 @@
+diff --git a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/AbstractController.java b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/AbstractController.java
+index fc1ff4c..d732f94 100644
+--- a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/AbstractController.java
++++ b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/AbstractController.java
+@@ -38,7 +38,7 @@ public AbstractController(Controller controller) {
+ 		super();
+ 		this.controller = controller;
+ 	}
+-	
++
+ 	@Override
+ 	public void load(String folder) {
+ 		controller.load(folder);
+diff --git a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/Controller.java b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/Controller.java
+index bec22ed..2d202c8 100644
+--- a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/Controller.java
++++ b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/Controller.java
+@@ -31,7 +31,6 @@ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+ import net.sf.javabdd.BDD;
+ 
+ public interface Controller {
+-	
+ 	/**
+ 	 * Loads the controller according to the provided folder
+ 	 * @param folder with synthesized BDD files
+diff --git a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/StaticController.java b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/StaticController.java
+index 4407ff9..f58e148 100644
+--- a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/StaticController.java
++++ b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/StaticController.java
+@@ -47,6 +47,14 @@ public class StaticController implements Controller {
+ 	public StaticController() {
+ 	}
+ 
++	public StaticController(SymbolicController ctrl) {
++		this.ctrl = ctrl;
++	}
++
++	public StaticController deepCopy() {
++		return new StaticController(ctrl.deepCopy());
++	}
++
+ 	@Override
+ 	public void load(String folder) {
+ 
+diff --git a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/executor/ControllerExecutor.java b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/executor/ControllerExecutor.java
+index f992b6d..c72045f 100644
+--- a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/executor/ControllerExecutor.java
++++ b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/executor/ControllerExecutor.java
+@@ -42,7 +42,11 @@ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+ import net.sf.javabdd.BDD.BDDIterator;
+ import net.sf.javabdd.BDDDomain;
+ import net.sf.javabdd.BDDVarSet;
++import org.apache.commons.lang3.SerializationUtils;
++import tau.smlab.syntech.controller.AbstractController;
+ import tau.smlab.syntech.controller.Controller;
++import tau.smlab.syntech.controller.StaticController;
++import tau.smlab.syntech.games.controller.symbolic.SymbolicController;
+ import tau.smlab.syntech.games.util.SaveLoadWithDomains;
+ import tau.smlab.syntech.jtlv.BDDPackage;
+ import tau.smlab.syntech.jtlv.BDDPackage.BBDPackageVersion;
+@@ -59,7 +63,7 @@ public class ControllerExecutor {
+ 	protected BDDVarSet vars;
+ 	
+ 	protected Controller controller;
+-	
++
+ 	/**
+ 	 * Gets a list of possible next states according to current controller state and inputs.
+ 	 * This method may change the inner state of the controller and therefore is not recommended to use for the time being!
+@@ -73,8 +77,11 @@ public List<String> getNextStates(Map<String, String> inputs, int maxStates) {
+ 		BDD inputsBDD = getInputsBDD(inputs);
+ 		
+ 		// TODO: problematic function because next function has side effects
+-		BDD nextStates = controller.next(currentState, inputsBDD);
+-		
++		// BDD nextStates = controller.next(currentState, inputsBDD);
++		// TIBI refactor: deep copy controller to avoid side effects
++        Controller controllerClone = ((StaticController) controller).deepCopy();
++        BDD nextStates = controllerClone.next(currentState, inputsBDD);
++
+ 		BDDIterator iter = nextStates.iterator(Env.globalUnprimeVars());
+ 		List<String> states = new ArrayList<>();
+ 
+@@ -87,7 +94,7 @@ public List<String> getNextStates(Map<String, String> inputs, int maxStates) {
+ 		return states;
+ 
+ 	}
+-	
++
+ 	/**
+ 	 * Instantiates a new symbolic controller executor.
+ 	 * @param controller instance of the controller interface
+@@ -236,7 +243,48 @@ public void updateState(Map<String, String> inputs) throws IllegalStateException
+ 		nextStates.free();
+ 		inputsBDD.free();
+ 	}
+-	
++
++	/**
++	 * Picks a valid next state according to the controller and the next inputs from the environment.
++	 * If the current state is a deadlock for the environment, i.e., the environment
++	 * has no choice for inputs that satisfy the assumptions, no next state is picked.
++	 *
++	 * @param inputs map of environment variable names to values
++	 * @param outputs map of environment variable names to values
++	 * @throws IllegalStateException if the current state is an environment deadlock
++	 * @throws IllegalArgumentException if the current state is not an environment deadlock and the inputs violate the safety assumptions of the environment
++	 */
++	public void updateState(Map<String, String> inputs, Map<String, String> outputs) throws IllegalStateException, IllegalArgumentException {
++
++		if (currentState == null) {
++			throw new IllegalStateException("Controller has not yet been initialized");
++		}
++
++		BDD inputsBDD = getInputsBDD(inputs);
++		BDD outputsBDD = getOutputsBDD(outputs);
++
++		BDD currAndTrans = controller.transitions().id();
++		currAndTrans.andWith(currentState.id());
++
++		if (currAndTrans.isZero()) {
++			throw new IllegalStateException("The environment is in a deadlock state. There is no possible safe input for the environment");
++		}
++		currAndTrans.andWith(Env.prime(inputsBDD));
++		if (currAndTrans.isZero()) {
++			throw new IllegalArgumentException("The inputs are a safety violation for the environment");
++		}
++		currAndTrans.free();
++
++		BDD nextStates = controller.next(currentState, inputsBDD).and(outputsBDD);
++
++		currentState.free();
++		currentState = nextStates.id();
++
++		nextStates.free();
++		inputsBDD.free();
++		outputsBDD.free();
++	}
++
+ 	/**
+ 	 * 
+ 	 * @param inputs
+@@ -260,6 +308,73 @@ protected BDD getInputsBDD(Map<String, String> inputs) throws IllegalArgumentExc
+ 		return inputsBDD;
+ 	}
+ 
++	/**
++	 *
++	 * @param outputs
++	 */
++	protected BDD getOutputsBDD(Map<String, String> outputs) throws IllegalArgumentException {
++
++		BDD outputsBDD = Env.TRUE();
++		for (String varName : outputs.keySet()) {
++			BDD valBdd = Env.getBDDValue(varName, outputs.get(varName));
++			if (valBdd == null) {
++				throw new IllegalArgumentException("Invalid variable name or value");
++			}
++			if (!sysVars.containsKey(varName)) {
++				throw new IllegalArgumentException("The variable name " + varName + " does not refer to an output variable");
++			}
++
++			outputsBDD.andWith(valBdd.id());
++//			valBdd.free();
++			//outputsBDD = outputsBDD.and(valBdd);
++		}
++		return outputsBDD;
++	}
++
++	/**
++	 * Returns all possible legal next system output states (as variable assignments)
++	 * given the current controller state and the specified environment inputs.
++	 * Does not modify the internal state of the controller.
++	 *
++	 * @param inputs environment variable values
++	 * @return list of possible system output states, each as a mapping from variable name to value
++	 */
++	public List<Map<String, String>> getAllLegalSystemOutputs(Map<String, String> inputs) {
++		if (currentState == null) {
++			throw new IllegalStateException("Controller has not yet been initialized");
++		}
++
++		// Convert inputs to BDD
++		BDD inputsBDD = getInputsBDD(inputs);
++
++		// Clone the controller to avoid side effects
++		Controller controllerClone = ((StaticController) controller).deepCopy();
++
++		// Compute next states
++		BDD nextStates = controllerClone.next(currentState, inputsBDD);
++
++		// Prepare iterator over unprimed variables
++		BDDIterator iter = nextStates.iterator(Env.globalUnprimeVars());
++
++		List<Map<String, String>> legalOutputStates = new ArrayList<>();
++
++		while (iter.hasNext()) {
++			BDD next = iter.next();
++
++			Map<String, String> output = new HashMap<>();
++			for (String sysVar : sysVars.keySet()) {
++				output.put(sysVar, Env.getValueByDomain(next, Env.getVar(sysVar).getDomain()));
++			}
++
++			legalOutputStates.add(output);
++			next.free();
++		}
++
++		inputsBDD.free();
++		nextStates.free();
++
++		return legalOutputStates;
++	}
+ 	
+ 	/**
+ 	 * Returns the current value of the specified variable name (either an input or an output)
+diff --git a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitController.java b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitController.java
+index 5985e10..10cf075 100644
+--- a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitController.java
++++ b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitController.java
+@@ -57,7 +57,7 @@ public class BasicJitController implements JitController {
+ 	public BasicJitController(Integer ... skipped) {
+ 		this.skipped = Arrays.asList(skipped);
+ 	}
+-	
++
+ 	@Override
+ 	public BDD next(BDD currentState, BDD inputs) {
+ 		
+diff --git a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitControllerImplC.java b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitControllerImplC.java
+index 8ed4700..4ed3be9 100644
+--- a/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitControllerImplC.java
++++ b/tau.smlab.syntech.executor/src/tau/smlab/syntech/controller/jit/BasicJitControllerImplC.java
+@@ -52,7 +52,7 @@ public BDD next(BDD currentState, BDD inputs) {
+ 		
+ 		return (Env.TRUE().getFactory()).nextStatesJits(currentState, inputs, Env.allCouplesPairing(), Env.globalUnprimeVars());
+ 	}
+-	
++
+ 	@Override
+ 	public void load(String folder) {
+ 				

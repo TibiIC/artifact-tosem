@@ -1,0 +1,143 @@
+# Quickstart
+
+This artifact reproduces the evaluation of the paper (Section 6 and Appendix C.4): the searches of
+Algorithm 3 with both learners on the 55 benchmarks (11 case studies × 5 violation traces), the
+baseline, the final step merge(filterPreferred), the comparisons (RQ1, RQ4, and RQ2 if you have the
+tool of Buckworth et al.), and the tables and the figure.
+
+```
+artifact-tosem/
+├── QUICKSTART.md         this file
+├── SOURCES.md            where each specification comes from
+├── THIRD_PARTY.md        the tools the Dockerfile fetches, with versions and licences
+├── code/LICENSE.txt      our code's licence (MIT)
+├── Dockerfile            builds every dependency from its official source
+├── requirements.txt      Python packages, pinned
+├── code/                 our implementation (spec_repair/, main/), its entry points (scripts/, tests/test_main/),
+│   └── input-files/case-studies/spectra/case_study_3/   the 11 specifications and 55 violation traces
+├── java/                 our Java classes for Spectra (compiled at build time)
+├── experiments/          run scripts: smoke test, one search, baseline, final step, everything, comparisons, adapt
+├── tables/               CSV builder, LaTeX row generator, figure
+└── results/              the result CSVs of the paper's runs
+```
+
+## 1. Install
+
+You need Docker (tested with Docker 29.10) and about 6 GB of disk; the image is about 2 GB.
+
+```
+docker build --platform linux/amd64 -t spec-repair-tosem .
+```
+
+The build compiles clingo, FastLAS and Spot from source. Measured: 26 min on an Apple M-series laptop,
+where Docker builds the amd64 image under emulation; on an x86-64 machine it should be faster (not measured).
+`--build-arg JOBS=<n>` sets the number of parallel compile jobs (default 4).
+
+Without Docker: install the tools of `THIRD_PARTY.md` at the versions given, following the Dockerfile
+step by step, then set `SPEC_REPAIR_TOOLS` (a directory with `spectra-cli/…/spectra-cli.jar`,
+`spectra_toolbox.jar`, `bin/ILASP`, `bin/FastLAS-multi`), `SPEC_REPAIR_FASTLAS_BIN`, `SPEC_REPAIR_JVM`
+(the `libjvm.so` of a Java 23+) and `SPEC_REPAIR_LTLFILT`, and `pip install -r requirements.txt`
+for Python 3.10 (the paper's runs used 3.10.11). The scripts below then run as they are.
+
+## 2. Smoke test (a few minutes)
+
+```
+docker run --rm spec-repair-tosem bash experiments/smoke_test.sh
+```
+
+It runs one small benchmark end to end: the search on Minepump, trace 0, with FastLAS; the final
+step; the baseline; and the RQ1 comparison. Expected output, ending with:
+
+```
+minepump t0 fastlas: rc=0 (finished) …s,       19 realisable candidate(s) in …
+final step minepump_trace0_fastlas_ogis_smoke: rc=0,        1 learned solution(s)
+baseline minepump t0: rc=0,        1 trivial solution(s) in …
+   spec_0.spectra vs trivial spec_0.spectra: A < G = -> left
+SMOKE TEST PASSED: the learned solution is preferred to every trivial solution
+```
+
+The search returns 19 realisable candidates (the paper's *Found*), and the final step
+merge(filterPreferred) turns them into 1 learned solution. `A < G =` means the learned solution has strictly stronger assumptions than the trivial solution
+and equivalent guarantees, so it is preferred (RQ1 class *success*). FastLAS breaks ties
+nondeterministically, so the number of realisable candidates can differ by a few on other machines;
+the verdict should not. Measured: 207 s in the container on an Apple M-series laptop (amd64 under
+emulation); 62 s with the same tools installed natively.
+
+## 3. The full evaluation
+
+To keep the outputs, mount a directory over the output folder:
+
+```
+docker run --rm -it -v "$PWD/out:/opt/artifact/code/tests/test_files/out" \
+    -v "$PWD/results:/opt/artifact/results" spec-repair-tosem bash
+```
+
+Inside the container:
+
+```
+bash experiments/run_all.sh 8           # every search 5 times, the baseline, the final step; 8 in parallel
+python experiments/run_comparisons.py --jobs 8
+python tables/build_csvs.py             # results/searches.csv, classes.csv, rq4.csv
+python tables/paper_rows.py results > results/rows.tex
+python tables/plot_times.py             # results/learner_times.pdf
+```
+
+`run_all.sh` runs the 110 searches (11 case studies × 5 traces × 2 learners) five times each, each
+with the paper's 1 h limit, then the baseline for the 55 benchmarks and the final step on every
+search that returned solutions. A single search: `experiments/run_search.sh <case study> <trace> <fastlas|ilasp>`; on any specification and trace: §7.
+The settings (the 1 h limit, the FastLAS hypothesis cap, the caches, the Java heap) are in
+`experiments/settings.sh`. RQ3's cache-off runs: set `SPEC_REPAIR_SPECTRA_CACHE=0 SPEC_REPAIR_UC_CACHE=0`.
+
+**Hardware and times of the paper's runs.** Each search ran alone on one dedicated core of an AMD
+EPYC 7742 (Slurm, 48 GB memory limit, 40 GB Java heap). One round of the 110 searches took 14.2 h
+of search time, 9 of them stopping at the 1 h limit (ColorSort and GenBuf with ILASP), so the five
+rounds take about 71 core-hours. The baseline took 13.1 h in all (its core enumeration is capped at
+2 h per benchmark; ColorSort 0, 1, 3, 4 and GenBuf reach the cap) and the final step about 25 min
+per round. Searches need up to 48 GB of memory (ColorSort); most need under 2 GB.
+
+**Comparisons** run without a time limit: each is first checked on the full formula sets, and after
+an hour without a verdict it continues on reduced sets (same verdict, smaller checks). Most finish in
+seconds to minutes; a few on AMBA and GenBuf take hours.
+
+## 4. Tables and figure
+
+| Paper | Generated by | From |
+|---|---|---|
+| tab:searches (Appendix C.4) | `tables/paper_rows.py` | `results/searches.csv` |
+| tab:comparisons (Appendix C.4) | `tables/paper_rows.py` | `results/classes.csv` |
+| tab:summary_fastlas, tab:summary_ilasp (Section 6.2) | `tables/paper_rows.py` | `classes.csv`, `searches.csv`, `rq4.csv` |
+| fig:learner_times | `tables/plot_times.py` | `results/searches.csv` |
+
+`paper_rows.py` prints one block per table, headed `% <label>`. `results/` holds the CSVs of the paper's runs, so the tables can be regenerated without rerunning
+anything: `python tables/paper_rows.py results`.
+
+The classes of RQ1 and RQ2 (Section 6.1.4) are computed by `tables/classify.py`: the first that
+holds of *success*, *better or equivalent*, *overshoot*, *failure*; `--` means no comparison, because
+one side returned no specification.
+
+## 5. RQ2 needs the tool of Buckworth et al.
+
+RQ2 compares our solutions with those of Buckworth et al. (FormaliSE 2023). Their tool and its
+outputs are **not** part of this artifact. With their outputs in
+`DIR/<case study>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra`, run
+`python experiments/run_comparisons.py --buckworth DIR`; the RQ2 columns are then filled like RQ1's.
+
+## 6. Regenerating the traces (optional)
+
+The 55 traces are included. To regenerate them, build `java/executor` (SpectraSynthesizer/spectra-executor
+at 4643fe6 with `java/executor/controller.patch`) into `code/easy-downloads/spectra-executor.jar`
+and run `python code/scripts/generate_case_study_3.py --traces 5 --compliant-steps 5 --attempts 25 --max-targets 1`.
+
+## 7. Your own specification
+
+`experiments/adapt.sh` runs the search and the final step on any Spectra specification and violation trace,
+with the paper's settings and 1 h limit:
+
+```
+docker run --rm -v "$PWD/mine:/mine" spec-repair-tosem \
+    bash experiments/adapt.sh --spec /mine/S.spectra --trace /mine/T.txt --learner fastlas --out /mine/out
+```
+
+The trace is a list of `holds_at`/`not_holds_at` facts, in the format of the traces in
+`code/input-files/case-studies/spectra/case_study_3/`. The learned solutions are written to
+`out/preferred_merged_specs/`, the search's realisable candidates to `out/final_specs/`, and the logs to `out/`.

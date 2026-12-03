@@ -1,0 +1,215 @@
+{
+  "case_study": "minepump_liveness",
+  "spec_sha256": "79a70939421e35a53010fc17cf4f2b714129d1c860671ec45d365817c5a35595",
+  "candidate_targets": [
+    "assumption1_1",
+    "assumption3_1"
+  ],
+  "provenance": {
+    "commit": "08cc772fd6e319384439dee072dc0f2da472d895",
+    "uncommitted_changes": "M scripts/generate_case_study_3.py",
+    "generator": "spec_repair/diagnosis/controller_trace_generation.py",
+    "generator_blob": "1461806d8d26e97e409a6e1232ec258d49f71a72",
+    "script": "scripts/generate_case_study_3.py",
+    "script_blob": "5e0d5a8432061e68aba36b8aa610c9a6cbd01dde",
+    "clingo": "clingo version 5.7.1",
+    "java": "openjdk version \"23.0.2\" 2025-01-21",
+    "spectra_cli_jar_sha256": "a1d39f80536af75197c5aa155e17f56f0cfd249a49a47834167fb3dfec3d215b",
+    "spectra_executor_jar_sha256": "b9e36ad25ba9f8ee01d93104a97fb3f37f6e7105fbda77cee852f988998b402b",
+    "python": "3.10.11",
+    "limits": {
+      "MAX_PLAN_HORIZON": 6,
+      "MAX_REPLANS": 5,
+      "ASP_MODELS_PER_STEP": 8
+    }
+  },
+  "traces": [
+    {
+      "trace": 0,
+      "seed": 0,
+      "target": "assumption1_1",
+      "preferred_target": "assumption1_1",
+      "target_order": [
+        "assumption1_1",
+        "assumption3_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "assumption1_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 5,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "assumption1_1"
+          ],
+          "prefix_steps": 4,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 2,
+      "prefix_steps": 4,
+      "plan_requests": 1,
+      "violated": [
+        "assumption1_1"
+      ],
+      "steps": 7,
+      "sha256": "2da64eceda4a732f956ce40c921a7cd96b410764ac8faa30f382139f4d9f2ce6",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 1,
+      "seed": 1,
+      "target": "assumption3_1",
+      "preferred_target": "assumption3_1",
+      "target_order": [
+        "assumption3_1",
+        "assumption1_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "assumption3_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 2,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 2,
+      "violated": [
+        "assumption3_1"
+      ],
+      "steps": 9,
+      "sha256": "9d8a93f6a702b7672161a259b3ae1e40778fb61dc248abe8330ee3b02f5cbe36",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 2,
+      "seed": 2,
+      "target": "assumption1_1",
+      "preferred_target": "assumption1_1",
+      "target_order": [
+        "assumption1_1",
+        "assumption3_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "assumption1_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "assumption1_1"
+      ],
+      "steps": 7,
+      "sha256": "dc7a00edafe5ee296cdb91ca71a8fc668638e1afe690dce39d929c139f7d2e24",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 3,
+      "seed": 3,
+      "target": "assumption3_1",
+      "preferred_target": "assumption3_1",
+      "target_order": [
+        "assumption3_1",
+        "assumption1_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "assumption3_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 5,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "assumption3_1"
+          ],
+          "prefix_steps": 4,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 2,
+      "prefix_steps": 4,
+      "plan_requests": 1,
+      "violated": [
+        "assumption3_1"
+      ],
+      "steps": 6,
+      "sha256": "c06c87f4dfcf59c8ef8b2a1052e62d1776d05d0f009ca9ed8e1f256931c7536a",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 4,
+      "seed": 4,
+      "target": "assumption1_1",
+      "preferred_target": "assumption1_1",
+      "target_order": [
+        "assumption1_1",
+        "assumption3_1"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "assumption1_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "assumption1_1"
+      ],
+      "steps": 8,
+      "sha256": "4b247dabac03fc25b34cbd593e446bbc186f8aeb34f0f1778b7c299636c81ce6",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    }
+  ],
+  "not_generated": []
+}

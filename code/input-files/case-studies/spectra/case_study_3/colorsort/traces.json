@@ -1,0 +1,617 @@
+{
+  "case_study": "colorsort",
+  "spec_sha256": "69978328160d32c93c9fc13813f403e15f40f6ffb5c5facb941903e81ab6aa9e",
+  "candidate_targets": [
+    "after_starting_to_move_we_will_sleep_eventually",
+    "color_mutual_exclusion_1",
+    "color_mutual_exclusion_10",
+    "color_mutual_exclusion_2",
+    "color_mutual_exclusion_3",
+    "color_mutual_exclusion_4",
+    "color_mutual_exclusion_5",
+    "color_mutual_exclusion_6",
+    "color_mutual_exclusion_7",
+    "color_mutual_exclusion_8",
+    "color_mutual_exclusion_9",
+    "detect_mutual_exclusion_1",
+    "detect_mutual_exclusion_10",
+    "detect_mutual_exclusion_2",
+    "detect_mutual_exclusion_3",
+    "detect_mutual_exclusion_4",
+    "detect_mutual_exclusion_5",
+    "detect_mutual_exclusion_6",
+    "detect_mutual_exclusion_7",
+    "detect_mutual_exclusion_8",
+    "detect_mutual_exclusion_9",
+    "unnamed_assumption_2",
+    "we_will_always_finish_sorting_the_given_number_of_cubes"
+  ],
+  "provenance": {
+    "commit": "08cc772fd6e319384439dee072dc0f2da472d895",
+    "uncommitted_changes": "M scripts/generate_case_study_3.py",
+    "generator": "spec_repair/diagnosis/controller_trace_generation.py",
+    "generator_blob": "1461806d8d26e97e409a6e1232ec258d49f71a72",
+    "script": "scripts/generate_case_study_3.py",
+    "script_blob": "5e0d5a8432061e68aba36b8aa610c9a6cbd01dde",
+    "clingo": "clingo version 5.7.1",
+    "java": "openjdk version \"23.0.2\" 2025-01-21",
+    "spectra_cli_jar_sha256": "a1d39f80536af75197c5aa155e17f56f0cfd249a49a47834167fb3dfec3d215b",
+    "spectra_executor_jar_sha256": "b9e36ad25ba9f8ee01d93104a97fb3f37f6e7105fbda77cee852f988998b402b",
+    "python": "3.10.11",
+    "limits": {
+      "MAX_PLAN_HORIZON": 6,
+      "MAX_REPLANS": 5,
+      "ASP_MODELS_PER_STEP": 8
+    }
+  },
+  "traces": [
+    {
+      "trace": 0,
+      "seed": 0,
+      "target": "color_mutual_exclusion_1",
+      "preferred_target": "after_starting_to_move_we_will_sleep_eventually",
+      "target_order": [
+        "after_starting_to_move_we_will_sleep_eventually",
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_10",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_4",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_7",
+        "color_mutual_exclusion_8",
+        "color_mutual_exclusion_9",
+        "detect_mutual_exclusion_1",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_2",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4",
+        "detect_mutual_exclusion_5",
+        "detect_mutual_exclusion_6",
+        "detect_mutual_exclusion_7",
+        "detect_mutual_exclusion_8",
+        "detect_mutual_exclusion_9",
+        "unnamed_assumption_2",
+        "we_will_always_finish_sorting_the_given_number_of_cubes"
+      ],
+      "fallbacks_tried": [
+        {
+          "target": "after_starting_to_move_we_will_sleep_eventually",
+          "outcome": "ControllerTraceError",
+          "message": "No targeted assumption was violated for input-files/case-studies/spectra/case_study_2/colorsort/original.spectra in 25 episodes of 5 compliant + 40 random steps, over targets ['after_starting_to_move_we_will_sleep_eventually', 'color_mutual_excl",
+          "episodes": [
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 5,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 4,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 3,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 2,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            },
+            {
+              "targets": [
+                "after_starting_to_move_we_will_sleep_eventually"
+              ],
+              "prefix_steps": 1,
+              "plan_requests": 1,
+              "outcome": "abandoned"
+            }
+          ]
+        }
+      ],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "color_mutual_exclusion_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "color_mutual_exclusion_1"
+          ],
+          "prefix_steps": 4,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 2,
+      "prefix_steps": 4,
+      "plan_requests": 1,
+      "violated": [
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_8",
+        "detect_mutual_exclusion_9"
+      ],
+      "steps": 5,
+      "sha256": "d3a1939c71354a6674dbd97a81a81abafe2461f3362128c27e95b5621d7f588b",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 1,
+      "seed": 1,
+      "target": "color_mutual_exclusion_1",
+      "preferred_target": "color_mutual_exclusion_1",
+      "target_order": [
+        "color_mutual_exclusion_1",
+        "after_starting_to_move_we_will_sleep_eventually",
+        "color_mutual_exclusion_10",
+        "color_mutual_exclusion_4",
+        "color_mutual_exclusion_7",
+        "color_mutual_exclusion_9",
+        "detect_mutual_exclusion_1",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_2",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4",
+        "detect_mutual_exclusion_5",
+        "detect_mutual_exclusion_6",
+        "detect_mutual_exclusion_7",
+        "detect_mutual_exclusion_8",
+        "unnamed_assumption_2",
+        "we_will_always_finish_sorting_the_given_number_of_cubes",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_8",
+        "detect_mutual_exclusion_9"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "color_mutual_exclusion_1"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "color_mutual_exclusion_1"
+          ],
+          "prefix_steps": 4,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 2,
+      "prefix_steps": 4,
+      "plan_requests": 1,
+      "violated": [
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_8",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4"
+      ],
+      "steps": 5,
+      "sha256": "8201778c441f18da010cede77549875da96a09fcf2ade54760271cafbbf4b275",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 2,
+      "seed": 2,
+      "target": "color_mutual_exclusion_10",
+      "preferred_target": "color_mutual_exclusion_10",
+      "target_order": [
+        "color_mutual_exclusion_10",
+        "after_starting_to_move_we_will_sleep_eventually",
+        "color_mutual_exclusion_4",
+        "color_mutual_exclusion_7",
+        "color_mutual_exclusion_9",
+        "detect_mutual_exclusion_1",
+        "detect_mutual_exclusion_2",
+        "detect_mutual_exclusion_5",
+        "detect_mutual_exclusion_6",
+        "detect_mutual_exclusion_7",
+        "detect_mutual_exclusion_8",
+        "unnamed_assumption_2",
+        "we_will_always_finish_sorting_the_given_number_of_cubes",
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_8",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4",
+        "detect_mutual_exclusion_9"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "color_mutual_exclusion_10"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "color_mutual_exclusion_10"
+          ],
+          "prefix_steps": 4,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "color_mutual_exclusion_10"
+          ],
+          "prefix_steps": 3,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 3,
+      "prefix_steps": 3,
+      "plan_requests": 1,
+      "violated": [
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_10",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_4",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_7",
+        "color_mutual_exclusion_8",
+        "color_mutual_exclusion_9",
+        "detect_mutual_exclusion_1",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_2",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4",
+        "detect_mutual_exclusion_5",
+        "detect_mutual_exclusion_6",
+        "detect_mutual_exclusion_7",
+        "detect_mutual_exclusion_8",
+        "detect_mutual_exclusion_9"
+      ],
+      "steps": 4,
+      "sha256": "75a261a34e20f9384ea03a48f48e1004e0336d1fea5670310dc5692001b214d7",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 3,
+      "seed": 3,
+      "target": "color_mutual_exclusion_2",
+      "preferred_target": "color_mutual_exclusion_2",
+      "target_order": [
+        "color_mutual_exclusion_2",
+        "after_starting_to_move_we_will_sleep_eventually",
+        "unnamed_assumption_2",
+        "we_will_always_finish_sorting_the_given_number_of_cubes",
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_10",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_4",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_7",
+        "color_mutual_exclusion_8",
+        "color_mutual_exclusion_9",
+        "detect_mutual_exclusion_1",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_2",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4",
+        "detect_mutual_exclusion_5",
+        "detect_mutual_exclusion_6",
+        "detect_mutual_exclusion_7",
+        "detect_mutual_exclusion_8",
+        "detect_mutual_exclusion_9"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "color_mutual_exclusion_2"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_8",
+        "detect_mutual_exclusion_4"
+      ],
+      "steps": 6,
+      "sha256": "ee47a6ff8c7491958c5d9de638c42b5bd64ee74d95a04612d6b4b6e48ead529f",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 4,
+      "seed": 4,
+      "target": "color_mutual_exclusion_3",
+      "preferred_target": "color_mutual_exclusion_3",
+      "target_order": [
+        "color_mutual_exclusion_3",
+        "after_starting_to_move_we_will_sleep_eventually",
+        "unnamed_assumption_2",
+        "we_will_always_finish_sorting_the_given_number_of_cubes",
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_10",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_4",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_7",
+        "color_mutual_exclusion_8",
+        "color_mutual_exclusion_9",
+        "detect_mutual_exclusion_1",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_2",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4",
+        "detect_mutual_exclusion_5",
+        "detect_mutual_exclusion_6",
+        "detect_mutual_exclusion_7",
+        "detect_mutual_exclusion_8",
+        "detect_mutual_exclusion_9"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "color_mutual_exclusion_3"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "abandoned"
+        },
+        {
+          "targets": [
+            "color_mutual_exclusion_3"
+          ],
+          "prefix_steps": 4,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 2,
+      "prefix_steps": 4,
+      "plan_requests": 1,
+      "violated": [
+        "color_mutual_exclusion_1",
+        "color_mutual_exclusion_2",
+        "color_mutual_exclusion_3",
+        "color_mutual_exclusion_5",
+        "color_mutual_exclusion_6",
+        "color_mutual_exclusion_8",
+        "detect_mutual_exclusion_10",
+        "detect_mutual_exclusion_3",
+        "detect_mutual_exclusion_4"
+      ],
+      "steps": 5,
+      "sha256": "16d039fb65f70375ba96d235a3cf93c3bdd0e6176f525fd339db749046d198dc",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    }
+  ],
+  "not_generated": []
+}

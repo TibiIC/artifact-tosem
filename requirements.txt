@@ -1,0 +1,16 @@
+# Python 3.10 packages, at the versions of the conda environment the paper's runs used
+# (Ubuntu, Python 3.10.11). Spot's Python bindings are built with Spot itself (Dockerfile).
+clingo==5.7.1
+dd==0.5.7
+JPype1==1.5.2
+networkx==3.1
+numpy==1.26.4
+pandas==1.5.2
+py_ltl @ git+https://github.com/TibiIC/py-linear-temporal-logic.git@e086a0b03939921d62b27acd500c824ea76f4059   # 0.1.0, not on PyPI
+pyparsing==3.1.2
+tarjan==0.2.4
+matplotlib==3.8.3
+pyvis==0.2.0          # search graphs (imported by the search entry point)
+Jinja2==3.1.2         # pyvis's dependencies, at the same versions
+ipython==8.22.2
+jsonpickle==4.1.1

@@ -1,0 +1,149 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Background Knowledge
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ---*** Domain independent Axioms ***---
+
+% Time Relations Definitions
+after(T2,T1,S):- % Base Case
+    next(T2,T1,S).
+
+after(T3,T1,S):- % Recursive Step
+    next(T2,T1,S),
+    after(T3,T2,S).
+
+prev(T1,T2,S):-
+    next(T2,T1,S).
+
+% Temporal Operator Definitions
+temporal_operator(current).
+temporal_operator(next).
+temporal_operator(prev).
+temporal_operator(eventually).
+
+% Timepoint of operation definitions
+
+timepoint_of_op(current,T1,T1,S) :-
+    trace(S),
+    timepoint(T1,S).
+
+timepoint_of_op(next,T1,T2,S) :-
+    trace(S),
+    timepoint(T1,S),
+    timepoint(T2,S),
+    next(T2,T1,S).
+
+timepoint_of_op(prev,T1,T2,S) :-
+    trace(S),
+    timepoint(T1,S),
+    timepoint(T2,S),
+    prev(T2,T1,S).
+
+% True at T1 iff it has a real predecessor - the start-of-trace counterpart
+% to the next_timepoint_exists idea used by the weak-timepoint extension
+% below, but for Prev instead of Next/Eventually. Used to give !Prev(x) its
+% vacuously-true value at the very first timepoint (see asp_exception_
+% formatter.py's not_prev handling and the truth table in
+% docs/session-notes/2026-07-23-next-antecedent-prev-consequent-asp-gaps.md).
+prev_timepoint_exists(T1,S):-
+    trace(S),
+    prev(T2,T1,S),
+    timepoint(T2,S).
+
+timepoint_of_op(eventually,T1,T1,S) :-
+    trace(S),
+    timepoint(T1,S).
+
+timepoint_of_op(eventually,T1,T2,S) :-
+    trace(S),
+    timepoint(T1,S),
+    timepoint(T2,S),
+    after(T2,T1,S).
+
+% Rules for temporal literals, Pi_lit (Definition rules_for_temporal_literals)
+
+holds_at_op(OP,A,T1,S) :-
+    timepoint_of_op(OP,T1,T2,S),
+    holds_at(A,T2,S),
+    not weak_timepoint(T2,S).
+
+not_holds_at_op(OP,A,T1,S) :-
+    timepoint_of_op(OP,T1,T2,S),
+    not_holds_at(A,T2,S),
+    not weak_timepoint(T2,S).
+
+% Weak Timepoint Definitions
+
+weak_timepoint_atom(weak_t).
+
+timepoint(T,S):-
+    trace(S),
+    weak_timepoint(T,S).
+
+holds_at(A,T,S):-
+    atom(A),
+    weak_timepoint(T,S),
+    trace(S).
+
+not_holds_at(A,T,S):-
+    atom(A),
+    weak_timepoint(T,S),
+    trace(S).
+
+% GR(1) Rules
+
+holds_non_vacuously(E, T, S):-
+	exp(E),
+	trace(S),
+	timepoint(T,S),
+	not weak_timepoint(T,S),
+	antecedent_holds(E, T, S),
+	consequent_holds(E, T, S).
+
+holds_vacuously(E, T, S):-
+	exp(E),
+	trace(S),
+	timepoint(T,S),
+	not weak_timepoint(T,S),
+	not antecedent_holds(E, T, S).
+
+holds(G, T, S):-
+	timepoint(T,S),
+	not weak_timepoint(T,S),
+	trace(S),
+	exp(G),
+	holds_non_vacuously(G, T, S).
+
+holds(G, T, S):-
+	timepoint(T,S),
+	not weak_timepoint(T,S),
+	trace(S),
+	exp(G),
+	holds_vacuously(G, T, S).
+
+violation_holds(G,T,S):-
+	exp(G),
+	trace(S),
+	timepoint(T,S),
+	not weak_timepoint(T,S),
+	not holds(G,T,S).
+
+violated(S):-
+	exp(G),
+	trace(S),
+	timepoint(T,S),
+	not weak_timepoint(T,S),
+	violation_holds(G,T,S).
+
+entailed(S):-
+	trace(S),
+	not violated(S).
+
+exp(E):-
+	guarantee(E).
+
+exp(E):-
+	assumption(E).
+
+% ---*** Domain dependent Axioms ***---
+
