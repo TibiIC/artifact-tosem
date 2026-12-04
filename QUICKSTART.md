@@ -95,9 +95,9 @@ rounds take about 71 core-hours. The baseline took 13.1 h in all (its core enume
 2 h per benchmark; ColorSort 0, 1, 3, 4 and GenBuf reach the cap) and the final step about 25 min
 per round. Searches need up to 48 GB of memory (ColorSort); most need under 2 GB.
 
-**Comparisons** run without a time limit: each is first checked on the full formula sets, and after
-an hour without a verdict it continues on reduced sets (same verdict, smaller checks). Most finish in
-seconds to minutes; a few on AMBA and GenBuf take hours.
+**Comparisons** are exact (Spot, no time limit): an implication between two formula sets is checked
+one formula at a time, skipping formulas both sets share; each check starts from the formulas with the
+same original assumption and adds others only when a counterexample requires it. Most take seconds.
 
 ## 4. Tables and figure
 
@@ -127,6 +127,7 @@ outputs are **not** part of this artifact. With their outputs in
 The 55 traces are included. To regenerate them, build `java/executor` (SpectraSynthesizer/spectra-executor
 at 4643fe6 with `java/executor/controller.patch`) into `code/easy-downloads/spectra-executor.jar`
 and run `python code/scripts/generate_case_study_3.py --traces 5 --compliant-steps 5 --attempts 25 --max-targets 1`.
+Regenerated traces can differ from the included ones; the generator is not deterministic.
 
 ## 7. Your own specification
 

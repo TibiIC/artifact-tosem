@@ -11,10 +11,8 @@ The paper's comparisons, on the outputs of experiments/run_all.sh.
 4. RQ2, only with --buckworth DIR: Buckworth et al.'s answers, which this artifact does not
    include (see QUICKSTART.md). DIR/<case>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra.
 
-Every comparison runs to a verdict. It first runs unreduced (scripts/compare_pair.py); if
-that has no verdict within an hour it switches to the reduced comparison
-(scripts/compare_reduced.py), which gives the same verdict on smaller formula sets, with no
-time limit. Results are appended to results/comparisons.jsonl (resumable: done keys are skipped).
+Every comparison runs to a verdict, with no time limit (scripts/compare_roots.py). Results are
+appended to results/comparisons.jsonl (resumable: done keys are skipped).
 """
 import argparse
 import glob
@@ -35,7 +33,6 @@ RESULTS = os.path.join(ART, "results", "comparisons.jsonl")
 CASES = "amba colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated".split()
 RUNS = [f"run{k}" for k in range(1, 6)]
 BASELINE_RUN = os.environ.get("BASELINE_RUN", "baseline")
-PHASE1_SECONDS = 3600
 
 
 def run(cmd, timeout):
@@ -51,13 +48,9 @@ def run(cmd, timeout):
 
 
 def compare(left, right, right_theirs=False):
-    """(result, method): unreduced first, the reduced comparison after an hour without a verdict."""
-    if not right_theirs:
-        r = run([sys.executable, "scripts/compare_pair.py", left, right], PHASE1_SECONDS)
-        if r is not None:
-            return r, "unreduced"
-    r = run([sys.executable, "scripts/compare_reduced.py", left, right] + (["--right-theirs"] if right_theirs else []), None)
-    return r, "reduced"
+    """(result, method)."""
+    r = run([sys.executable, "scripts/compare_roots.py", left, right] + (["--right-theirs"] if right_theirs else []), None)
+    return r, "roots"
 
 
 def finals(case, t, learner, run):

@@ -94,7 +94,7 @@ class Enumeration:
     out of the same run - a realisable seed is grown to one before it is used to
     block its own down-set. They
     are the strongest realisable conjunctions of the given names, which is what
-    a merge wants: see `spec_repair.diagnosis.maximal_merging`.
+    a merge wants.
 
     Both lists are complete only when the run finished. Stopping early leaves
     both partial, and a partial core set silently breaks the hitting-set

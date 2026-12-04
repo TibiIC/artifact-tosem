@@ -24,7 +24,7 @@ echo "== 4/4 RQ1: learned solution vs each trivial solution"
 FAIL=0
 for F in "$D"/preferred_merged_specs/*.spectra; do
     for T in "$OUT/trivial_solutions/$BASELINE_RUN/all/minepump_trace0"/spec_*.spectra; do
-        R=$(cd "$CODE" && python scripts/compare_pair.py "$F" "$T" | grep '^RESULT')
+        R=$(cd "$CODE" && python scripts/compare_roots.py "$F" "$T" | grep '^RESULT')
         python - "$R" "$(basename "$F")" "$(basename "$T")" <<'PY'
 import json, sys
 r = json.loads(sys.argv[1][7:])

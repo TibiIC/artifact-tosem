@@ -13,10 +13,17 @@ DIR="$OUT/case_study_3/${CASE}_trace${TRACE}${TAG}_ogis_${SPEC_REPAIR_RUN}"
 LOG="$OUT/logs/${CASE}_${TRACE}_${LEARNER}.log"
 cd "$CODE"
 START=$(date +%s.%N)
-SPEC_REPAIR_LEARNER=$LEARNER timeout --signal=TERM --kill-after=60 "$SEARCH_SECONDS" \
+MARK="spec_repair_search_$$_$(date +%s%N)"
+SPEC_REPAIR_SEARCH_MARK=$MARK SPEC_REPAIR_LEARNER=$LEARNER timeout --signal=TERM --kill-after=60 "$SEARCH_SECONDS" \
     python -u -m unittest "tests.test_main.test_case_study_3.TestCaseStudy3.test_case_study_3_${CASE}_${TRACE}_syn" \
     > "$LOG" 2>&1 < /dev/null
 RC=$?
+# FastLAS runs in its own session (run_fastlas), so the signal timeout sends to the search's process
+# group does not reach it, and a search stopped at the limit would leave it running into the next one.
+# Every process the search started inherits the mark: kill whatever still carries it.
+for p in /proc/[0-9]*; do
+    grep -qsxz "SPEC_REPAIR_SEARCH_MARK=$MARK" "$p/environ" && kill -KILL "${p#/proc/}" 2>/dev/null
+done
 SECS=$(python -c "import time; print(f'{time.time() - $START:.1f}')")
 N=$(ls "$DIR/final_specs" 2>/dev/null | wc -l)
 printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$SPEC_REPAIR_RUN" "$LEARNER" "$CASE" "$TRACE" "$SECS" "$RC" "$N" >> "$OUT/searches.tsv"

@@ -20,9 +20,14 @@ SPEC=$(cd "$(dirname "$SPEC")" && pwd)/$(basename "$SPEC")
 TRACE=$(cd "$(dirname "$TRACE")" && pwd)/$(basename "$TRACE")
 DIR=$(cd "$DIR" && pwd)
 START=$(date +%s)
-(cd "$CODE" && timeout --signal=TERM --kill-after=60 "$SEARCH_SECONDS" \
+MARK="spec_repair_search_$$_$(date +%s%N)"
+(cd "$CODE" && SPEC_REPAIR_SEARCH_MARK=$MARK timeout --signal=TERM --kill-after=60 "$SEARCH_SECONDS" \
     python -u scripts/adapt.py "$SPEC" "$TRACE" "$LEARNER" "$DIR" > "$DIR/search.log" 2>&1 < /dev/null)
 RC=$?
+# FastLAS runs in its own session (run_fastlas), out of reach of timeout's signal: see run_search.sh.
+for p in /proc/[0-9]*; do
+    grep -qsxz "SPEC_REPAIR_SEARCH_MARK=$MARK" "$p/environ" && kill -KILL "${p#/proc/}" 2>/dev/null
+done
 N=$(ls "$DIR/final_specs" 2>/dev/null | wc -l)
 echo "search: rc=$RC ($([[ $RC == 124 || $RC == 137 ]] && echo 'stopped at the 1 h limit' || echo finished)) $(( $(date +%s) - START ))s, $N realisable candidate(s)"
 [[ $N -gt 0 ]] || exit 1

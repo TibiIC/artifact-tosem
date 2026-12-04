@@ -9,7 +9,7 @@ again.
 **Exact text, deliberately.** The key is the file Spectra would be given, after
 `pRespondsToS_substitution`, together with the CLI options that are not the file
 name. Semantic equivalence is not enough: Spectra's realisability is not a purely
-semantic function of the specification (see `five_step`), and a counter-strategy
+semantic function of the specification, and a counter-strategy
 names the formulas of the text it was computed for.
 
 **One answer serves two questions.** A `--counter-strategy` run also prints the

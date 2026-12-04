@@ -6,3 +6,4 @@ code/easy-downloads/
 out/
 *.tar
 *.tar.gz
+code/main/spec_repair.log

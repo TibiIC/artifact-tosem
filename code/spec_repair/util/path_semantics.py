@@ -3,8 +3,7 @@ Which paths a semantic comparison of formulas quantifies over.
 
 Every equivalence and implication between formulas or specifications goes
 through `current_semantics()`: `SpectraSpecification.equivalent_to`, `implies`
-and `implied_by`, `GR1Formula.__eq__`, the legacy `Spec` wrapper, and the
-canonical forms of `five_step` and `directed_merging`. The choice is
+and `implied_by`, `GR1Formula.__eq__` and the legacy `Spec` wrapper. The choice is
 `config.COMPARISON_SEMANTICS`, a `PathSemantics`; `use_semantics` overrides it
 for a block of code.
 
