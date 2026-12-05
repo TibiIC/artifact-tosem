@@ -1,3 +1,5 @@
+import os
+import time
 from copy import deepcopy
 from typing import Any, Optional
 
@@ -127,7 +129,7 @@ def get_all_trivial_solutions_guarantee_only(
         return _seen[key]
 
     if cores is None:
-        cores = _minimal(new_spec, run_all_unrealisable_cores(key))
+        cores = _trivialgd_cores(new_spec)
     if not cores:
         _seen[key] = [new_spec]
         return [new_spec]
@@ -138,7 +140,7 @@ def get_all_trivial_solutions_guarantee_only(
         for guarantee_to_remove in guarantees_to_remove:
             candidate.remove_formula(guarantee_to_remove)
 
-        remaining = _minimal(candidate, run_all_unrealisable_cores(candidate.to_str(is_to_compile=True)))
+        remaining = _trivialgd_cores(candidate)
         if remaining:
             trivial_specs.extend(
                 get_all_trivial_solutions_guarantee_only(candidate, remaining, _seen))
@@ -147,6 +149,41 @@ def get_all_trivial_solutions_guarantee_only(
 
     _seen[key] = trivial_specs
     return trivial_specs
+
+
+def _trivialgd_cores(spec: SpectraSpecification) -> list[set]:
+    """
+    The cores trivialGD hits, each made minimal (`_minimal`). Where they come from is
+    SPEC_REPAIR_TRIVIALGD_CORES:
+
+    * `punch` (default): Syntech's `exploreAllCores` (`run_all_unrealisable_cores`).
+    * `marco`: MARCO (`all_unrealisable_cores`), every minimal core, Spectra realisability as the oracle.
+      Punch's memoisation scans every subset it has checked on each lookup (see all_unrealisable_cores),
+      which is where the 6.2.6 merges of the largest unions stay (AllCoresPunchAlgorithm.computeCoresWithBase).
+    * `compare`: both, prints whether their minimal cores are the same, and continues with MARCO's.
+
+    Only the enumeration changes: the hitting sets, the recheck and the recursion are the same for every
+    setting. Prints one TRIVIALGD_CORES line per call (cores, seconds per method).
+    """
+    method = os.environ.get("SPEC_REPAIR_TRIVIALGD_CORES", "punch")
+    if method not in ("punch", "marco", "compare"):
+        raise ValueError(f"SPEC_REPAIR_TRIVIALGD_CORES={method!r}: punch, marco or compare")
+    got, secs = {}, {}
+    for m in (("punch", "marco") if method == "compare" else (method,)):
+        t0 = time.perf_counter()
+        raw = (run_all_unrealisable_cores(spec.to_str(is_to_compile=True)) if m == "punch"
+               else all_unrealisable_cores(spec))
+        got[m] = _minimal(spec, raw)
+        secs[m] = time.perf_counter() - t0
+    use = got["marco" if method != "punch" else "punch"]
+    line = " ".join(f"{m}_seconds={secs[m]:.1f} {m}_cores={len(got[m])}" for m in got)
+    if method == "compare":
+        same = {frozenset(c) for c in got["punch"]} == {frozenset(c) for c in got["marco"]}
+        line += f" same={int(same)}"
+        if not same:
+            line += f" punch={sorted(sorted(c) for c in got['punch'])} marco={sorted(sorted(c) for c in got['marco'])}"
+    print(f"TRIVIALGD_CORES method={method} {line}", flush=True)
+    return use
 
 
 def _minimal(spec: SpectraSpecification, cores: list[set]) -> list[set]:

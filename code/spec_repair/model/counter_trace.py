@@ -51,11 +51,24 @@ class CounterTrace:
         return max(timepoints) if timepoints else 0
 
     def get_asp_form_awaiting_deadlock(self):
+        """
+        The deadlock counter-trace s_0..s_k extended by a free state s_{k+1}, read like any finite trace under the
+        truncated semantics: s_{k+1} is a real timepoint and the ONLY successor of s_k, so the next-obligations of s_k
+        are judged on the completion itself (the violation is forced), and the weak tail (weak_t) comes after s_{k+1},
+        so the next/eventually obligations of s_{k+1} are weak. Until 2026-12-04 the weak tail stayed after s_k, which
+        then had two successors (weak_t satisfied all its obligations), and s_{k+1} had none (strong next/eventually).
+        """
         asp_form = self.get_asp_form()
         max_timepoint = self.get_max_timepoint(asp_form)
-        asp_form += f"\n% Extension awaiting deadlock resolution\n"
-        asp_form += f"timepoint({max_timepoint + 1},{self._name}).\n"
-        asp_form += f"next({max_timepoint + 1},{max_timepoint},{self._name}).\n"
+        k1 = max_timepoint + 1
+        weak_tail = re.compile(rf"^\s*(weak_timepoint\(weak_t,|next\(weak_t,(weak_t|{max_timepoint}),)")
+        asp_form = "\n".join(line for line in asp_form.splitlines() if not weak_tail.match(line)) + "\n"
+        asp_form += f"\n% Extension awaiting deadlock resolution: s_{{k+1}}, then the weak tail\n"
+        asp_form += f"timepoint({k1},{self._name}).\n"
+        asp_form += f"next({k1},{max_timepoint},{self._name}).\n"
+        asp_form += f"weak_timepoint(weak_t,{self._name}).\n"
+        asp_form += f"next(weak_t,{k1},{self._name}).\n"
+        asp_form += f"next(weak_t,weak_t,{self._name}).\n"
         asp_form += f"\n"
         asp_form += f"1 {{ holds_at(A,{max_timepoint + 1},{self._name}); not_holds_at(A,{max_timepoint + 1},{self._name}) }} 1 :- atom(A).\n\n"
         asp_form += f"atom_set_to(A,true) :- holds_at(A,{max_timepoint + 1},{self._name}), atom(A).\n"
@@ -281,7 +294,20 @@ def find_all_possible_deadlock_completion_assignments(ct: CounterTrace, spec: IS
                          "continue the trace. Some error must have occurred!")
     unrealisable_cores = get_unrealisable_core_expression_names(spec)
     guarantee_names = set(spec._formulas_df.loc[spec._formulas_df["type"] == GR1FormulaType.GAR,"name"].tolist())
-    possible_assignments = [(atom_assignments, violated_expressions) for atom_assignments, violated_expressions in assignments if (violated_expressions.intersection(guarantee_names)).issubset(unrealisable_cores)]
+    # A completion is admissible only if the completed counter-trace still satisfies the assumptions (truncated
+    # semantics, same weak tail): with a real successor, X(true) holds at s_k, so an assumption G(X(true) -> psi)
+    # now needs psi at s_k, and a completion that breaks an assumption makes the deadlock the environment's fault.
+    assumption_names = {n.lower() for n in spec._formulas_df.loc[spec._formulas_df["type"] == GR1FormulaType.ASM, "name"]}
+    possible_assignments, rejected_asm, rejected_core = [], 0, 0
+    for atom_assignments, violated_expressions in assignments:
+        if any(v.lower() in assumption_names for v in violated_expressions):
+            rejected_asm += 1
+        elif not violated_expressions.intersection(guarantee_names).issubset(unrealisable_cores):
+            rejected_core += 1
+        else:
+            possible_assignments.append((atom_assignments, violated_expressions))
+    print(f"DEADLOCK_COMPLETION ct={ct.get_name()} assignments={len(assignments)} rejected_assumptions={rejected_asm} "
+          f"rejected_outside_cores={rejected_core} admitted={len(possible_assignments)}", flush=True)
     sorted_possible_assignments = sorted(possible_assignments, key=lambda x: len(x[0]))
     # TODO: introduce heuristic to enforce specific violation
     return [atom_assignments for atom_assignments, _ in sorted_possible_assignments]
@@ -305,20 +331,23 @@ def extract_answers(clingo_output: str) -> List[Tuple[List[AtomicProposition], S
             answers[current_answer] = (list(), set())
             continue
 
-        # Collect atoms for current answer
+        # Collect atoms for current answer. run_clingo splits an answer line into one atom per line only when it is
+        # longer than 100 characters, so a short answer (few atoms, nothing violated) arrives on one line: read every
+        # whitespace-separated atom (before 2026-12-04 such an answer was read as empty, and admitted).
         if current_answer is not None:
             line = line.strip()
             if line and not line.startswith(("SATISFIABLE", "Models", "Calls", "Time", "CPU Time")):
-                atom_set_to = DeadlockAtomSet.pattern.match(line)
-                if atom_set_to:
-                    atom_name = atom_set_to.group(DeadlockAtomSet.ATOM_NAME)
-                    atom_value = atom_set_to.group(DeadlockAtomSet.ATOM_VALUE).lower() == "true"
-                    answers[current_answer][0].append(AtomicProposition(name=atom_name, value=atom_value))
-                else:
-                    violation_holds = DeadlockViolations.pattern.match(line)
-                    if violation_holds:
-                        violated_exp_name = violation_holds.group(DeadlockViolations.VIOLATED_EXP_NAME)
-                        answers[current_answer][1].add(violated_exp_name)
+                for token in line.split():
+                    atom_set_to = DeadlockAtomSet.pattern.match(token)
+                    if atom_set_to:
+                        atom_name = atom_set_to.group(DeadlockAtomSet.ATOM_NAME)
+                        atom_value = atom_set_to.group(DeadlockAtomSet.ATOM_VALUE).lower() == "true"
+                        answers[current_answer][0].append(AtomicProposition(name=atom_name, value=atom_value))
+                    else:
+                        violation_holds = DeadlockViolations.pattern.match(token)
+                        if violation_holds:
+                            violated_exp_name = violation_holds.group(DeadlockViolations.VIOLATED_EXP_NAME)
+                            answers[current_answer][1].add(violated_exp_name)
 
     return list(answers.values())
 

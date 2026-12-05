@@ -1,0 +1,53 @@
+# Section 6.3 targets: (start, case study, trace, learner) for every benchmark with a baseline solution whose
+# guarantees are weaker than the original ones; the search starts from <A_x, G>, that solution's assumptions with the
+# original guarantees, which admits the trace and is unrealisable, so it goes straight to guarantee adaptation.
+# kind: trivial (start: the baseline's first trivial solution, spec_0) or theirs (start: Buckworth et al.'s
+# answer of their first run, not included in this artifact). 36 trivial-start, 11 Buckworth-start.
+kind	case	trace	learner
+trivial	colorsort	2	fastlas
+trivial	colorsort	2	ilasp
+theirs	genbuf	2	fastlas
+theirs	gyro	0	fastlas
+trivial	gyro	0	fastlas
+trivial	gyro	0	ilasp
+theirs	gyro	1	fastlas
+trivial	gyro	1	fastlas
+trivial	gyro	1	ilasp
+theirs	gyro	2	fastlas
+trivial	gyro	2	fastlas
+trivial	gyro	2	ilasp
+trivial	gyro	3	fastlas
+theirs	gyro	3	ilasp
+trivial	gyro	3	ilasp
+trivial	gyro	4	fastlas
+trivial	gyro	4	ilasp
+theirs	lift	1	fastlas
+trivial	lift	1	fastlas
+trivial	lift	1	ilasp
+trivial	lift	4	fastlas
+trivial	lift	4	ilasp
+trivial	minepump	1	fastlas
+trivial	minepump	1	ilasp
+theirs	minepump	3	fastlas
+trivial	minepump	3	fastlas
+theirs	minepump	3	ilasp
+trivial	minepump	3	ilasp
+trivial	minepump_liveness	0	fastlas
+trivial	minepump_liveness	0	ilasp
+theirs	minepump_liveness	2	fastlas
+trivial	minepump_liveness	2	fastlas
+trivial	minepump_liveness	2	ilasp
+theirs	minepump_liveness	4	fastlas
+trivial	minepump_liveness	4	fastlas
+theirs	minepump_liveness	4	ilasp
+trivial	minepump_liveness	4	ilasp
+trivial	pcar	0	fastlas
+trivial	pcar	0	ilasp
+trivial	pcar	2	fastlas
+trivial	pcar	2	ilasp
+trivial	pcar	3	fastlas
+trivial	pcar	3	ilasp
+trivial	traffic_single	1	fastlas
+trivial	traffic_single	1	ilasp
+trivial	traffic_single	3	fastlas
+trivial	traffic_single	3	ilasp

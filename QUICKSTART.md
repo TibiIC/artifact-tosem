@@ -3,7 +3,8 @@
 This artifact reproduces the evaluation of the paper (Section 6 and Appendix C.4): the searches of
 Algorithm 3 with both learners on the 55 benchmarks (11 case studies × 5 violation traces), the
 baseline, the final step merge(filterPreferred), the comparisons (RQ1, RQ4, and RQ2 if you have the
-tool of Buckworth et al.), and the tables and the figure.
+tool of Buckworth et al.), the tables and the figure, and the guarantee adaptation from fixed
+assumptions of Section 6.3.
 
 ```
 artifact-tosem/
@@ -16,7 +17,8 @@ artifact-tosem/
 ├── code/                 our implementation (spec_repair/, main/), its entry points (scripts/, tests/test_main/),
 │   └── input-files/case-studies/spectra/case_study_3/   the 11 specifications and 55 violation traces
 ├── java/                 our Java classes for Spectra (compiled at build time)
-├── experiments/          run scripts: smoke test, one search, baseline, final step, everything, comparisons, adapt
+├── experiments/          run scripts: smoke test, one search, baseline, final step, everything, comparisons, adapt,
+│                         and Section 6.3 (run_fixed.sh, run_all_fixed.sh, fixed_targets.tsv, smoke_test_fixed.sh)
 ├── tables/               CSV builder, LaTeX row generator, figure
 └── results/              the result CSVs of the paper's runs
 ```
@@ -122,14 +124,49 @@ outputs are **not** part of this artifact. With their outputs in
 `DIR/<case study>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra`, run
 `python experiments/run_comparisons.py --buckworth DIR`; the RQ2 columns are then filled like RQ1's.
 
-## 6. Regenerating the traces (optional)
+## 6. Section 6.3: guarantee adaptation from fixed assumptions
+
+Section 6.3 holds the assumptions fixed and adapts only the guarantees: for a target (start, case study,
+trace, learner) in `experiments/fixed_targets.tsv`, the intermediate specification is `<A_fixed, G>`, the
+assumptions of the specification the run starts from and the original guarantees, and the search runs only the
+guarantee loop of Algorithm 3 from there (`code/scripts/run_fixed_assumptions.py`). The learned solutions are
+compared with the baseline the run started from, on guarantees only, with the classes of Section 6.1.4
+(`experiments/compare_fixed.py`).
+
+```
+bash experiments/run_baseline.sh gyro 0                 # the trivial solutions of the trace, if not made yet
+bash experiments/run_fixed.sh gyro 0 fastlas            # trivial start: the first trivial solution's assumptions
+bash experiments/run_all_fixed.sh 4                     # every target, five times, 4 in parallel
+bash experiments/smoke_test_fixed.sh                    # PCar trace 0 end to end in about 10 minutes
+```
+
+Each target writes `code/tests/test_files/out/fixed_assumptions/<kind>_<case>_<trace>_<learner>_<run>/` and one
+line of `code/tests/test_files/out/fixed.tsv` (search time and exit code, realisable candidates, learned
+solutions, class).
+
+- **Trivial start** (36 targets): runs from this artifact alone; it needs the trace's baseline
+  (`run_baseline.sh`), and is compared with every trivial solution of the trace (RQ1).
+- **Buckworth start** (11 targets): starts from the assumptions of Buckworth et al.'s answer, which this artifact
+  does not include (see section 5 of this guide). Give their answer for the target, and the answers to compare with:
+  `bash experiments/run_fixed.sh gyro 0 fastlas --theirs DIR/gyro_0_FastLAS/final.spectra DIR/gyro_0_FastLAS*/final.spectra`.
+  The paper compares with every distinct answer of theirs over their five runs that is a solution of our problem
+  (Phi_b, as in RQ2). `run_all_fixed.sh` runs these targets when `BUCKWORTH_DIR` is set (the layout of section 5 of this guide).
+- **The final step's cores** come from MARCO (`SPEC_REPAIR_TRIVIALGD_CORES=marco`,
+  `code/spec_repair/diagnosis/all_unrealisable_cores.py`), as in the paper's Section 6.3 runs. Elsewhere the final
+  step and the baseline use Spectra's Punch algorithm, the default (`punch`). On the unions of the 6.3 merges, Punch
+  can miss cores, and then removing guarantees until realisable adds solutions that remove strictly more
+  guarantees than one of MARCO's: in 6 of the 25 run-1 merges it finished, MARCO's learned solutions were exactly
+  the maximal ones of Punch's (in the other 19, the same cores and solutions); on 17 others it had not finished
+  after more than a day. `FIXED_MERGE_CORES=compare` runs both and reports whether they agree.
+
+## 7. Regenerating the traces (optional)
 
 The 55 traces are included. To regenerate them, build `java/executor` (SpectraSynthesizer/spectra-executor
 at 4643fe6 with `java/executor/controller.patch`) into `code/easy-downloads/spectra-executor.jar`
 and run `python code/scripts/generate_case_study_3.py --traces 5 --compliant-steps 5 --attempts 25 --max-targets 1`.
 Regenerated traces can differ from the included ones; the generator is not deterministic.
 
-## 7. Your own specification
+## 8. Your own specification
 
 `experiments/adapt.sh` runs the search and the final step on any Spectra specification and violation trace,
 with the paper's settings and 1 h limit:

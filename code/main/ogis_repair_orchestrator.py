@@ -145,8 +145,47 @@ class OGISRepairOrchestrator(BFSRepairOrchestrator):
 
         # Lines first_set_cp to init_queue_end.
         self._enqueue_counter_plays(root, i_spec, counter_examples)
+        return self._guarantee_loop()
 
-        # Lines cpgis_start to cpgis_end.
+    def repair_from_fixed_assumptions(self, og_spec: ISpecification, og_data: RepairData,
+                                      i_spec: ISpecification):
+        """
+        Section 6.3 (guarantee adaptation from fixed assumptions): Algorithm 3's guarantee loop started from a given
+        intermediate specification <A_fixed, G>, skipping the assumption step and PREFER. With A_fixed the assumptions
+        of a trivial solution, or of another tool's answer, the guarantees it finds are compared with that baseline's
+        with the assumptions held equal (scripts/run_fixed_assumptions.py).
+
+        If <A_fixed, G> is realisable it is recorded as the only solution (ogis_intermediate_realisable = 1).
+        """
+        self._initialise_repair()
+        self._reporter.start()
+        self._assert_repair_preconditions(og_spec, og_data)
+        self._om.initialise_learning_tasks(og_spec, og_data)
+        self._unresolved = []
+        self._node_no = 0
+        self._gar_iteration = 0
+        self._solutions = []
+        self._og_gar_text = _text(og_spec, GR1FormulaType.GAR)
+        for name in _COUNTS:
+            perf.set_count(name, 0)
+        root = self._om.get_next()
+        i_data = deepcopy(root[1])
+        counter_examples = self._counter_plays(root, i_spec, i_data)
+        if counter_examples is None:
+            return self._finish()
+        if not counter_examples:
+            perf.set_count("ogis_intermediate_realisable", 1)
+            self._reporter.event("STOP", "the fixed intermediate specification is realisable; "
+                                         "no guarantee degradation needed")
+            self._record_leaf_if_solution(i_spec, i_data, prev=root)
+            return self._finish()
+        self._reporter.event("CEX", f"fixed intermediate specification -> {len(counter_examples)} counter-example(s)")
+        perf.set_count("ogis_fixed_counter_plays", len(counter_examples))
+        self._enqueue_counter_plays(root, i_spec, counter_examples)
+        return self._guarantee_loop()
+
+    def _guarantee_loop(self):
+        """Lines cpgis_start to cpgis_end."""
         while self._om.has_next():
             spec, data = self._om.get_next()
             learned = self._learn(spec, data)
