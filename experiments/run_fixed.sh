@@ -47,7 +47,7 @@ for p in /proc/[0-9]*; do
     grep -qsxz "SPEC_REPAIR_SEARCH_MARK=$MARK" "$p/environ" && kill -KILL "${p#/proc/}" 2>/dev/null
 done
 SECS=$(python -c "import time; print(f'{time.time() - $START:.1f}')")
-N=$(ls "$DIR/final_specs" 2>/dev/null | wc -l)
+N=$(find "$DIR/final_specs" -name "*.spectra" -size +0 2>/dev/null | wc -l)   # not the empty file a search stopped at the limit can leave; the final step also skips cut-off ones
 echo "$KIND $CASE t$TRACE $LEARNER: search rc=$RC ($([[ $RC == 124 || $RC == 137 ]] && echo 'stopped at the limit' || echo finished)) ${SECS}s, $N realisable candidate(s)"
 M=0 CLASS=--
 if [[ $N -gt 0 ]]; then
