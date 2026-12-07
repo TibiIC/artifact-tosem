@@ -9,7 +9,7 @@ from spec_repair.interfaces.ioracle import IOracle
 from spec_repair.components.new_spec_encoder import NewSpecEncoder
 from spec_repair.components.repair_data import RepairData
 from spec_repair.model.counter_strategy import CounterStrategy
-from spec_repair.model.counter_trace import cts_from_cs, CounterTrace
+from spec_repair.model.counter_trace import cts_from_cs, CounterTrace, select_counter_traces
 from spec_repair.helpers.parsers.spectra_cs_parser import SpectraCSParser
 from spec_repair.model.spectra_specification import SpectraSpecification
 from spec_repair.util.file_util import discard_temp_file, generate_temp_filename, write_to_file
@@ -46,6 +46,7 @@ def filter_counter_traces(cts: List[CounterTrace], spec: SpectraSpecification) -
             violated_expressions = set(re.findall(pattern, violations[0]))
             guarantees = set(re.findall(r'guarantee\(\s*([^)]+)\s*\)', violations[0]))
             violated_guarantees = violated_expressions.intersection(guarantees)
+            ct.violated_guarantees = frozenset(violated_guarantees)
             if not violated_guarantees - unrealisable_cores():
                 filtered_cts.append(ct)
     return filtered_cts
@@ -140,7 +141,7 @@ class SpectraGR1Oracle(IOracle):
         counter_strategy = self._synthesise_and_check(new_spec)
         if counter_strategy:
             all_counter_traces = cts_from_cs(counter_strategy, cs_id=self._ct_cnt)
-            possible_counter_traces = filter_counter_traces(all_counter_traces, new_spec)
+            possible_counter_traces = select_counter_traces(filter_counter_traces(all_counter_traces, new_spec))
             if self._hm:
                 possible_counter_traces = self._hm.select_counter_traces(possible_counter_traces)
             self._ct_cnt += 1

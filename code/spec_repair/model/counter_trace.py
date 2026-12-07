@@ -3,7 +3,7 @@ from __future__ import annotations
 import os
 import random
 import re
-from collections import defaultdict
+from collections import defaultdict, deque
 from copy import deepcopy
 from typing import Optional, List, Set, Tuple, Any
 
@@ -28,6 +28,8 @@ class CounterTrace:
         self._raw_trace, self._path = raw_trace, raw_path
         self._name = name if name is not None else self._path
         self._is_deadlock = "DEAD" in self._path
+        # The guarantees this counter-trace violates, set by `filter_counter_traces`.
+        self.violated_guarantees: frozenset[str] = frozenset()
 
     def is_deadlock(self) -> bool:
         return self._is_deadlock
@@ -208,14 +210,132 @@ def cs_to_named_cs_traces(cs: CounterStrategy) -> dict[str, str]:
     """
     trace_name_dict: dict[str, str] = {}
     limit = max_counter_traces()
+    diverse = diverse_selection() and limit > 0
     try:
-        extract_trace(cs, "", cs.initial_state, 0, "ini", trace_name_dict, limit)
+        extract_trace(cs, "", cs.initial_state, 0, "ini", trace_name_dict, limit + 1 if diverse else limit)
     except CounterTraceLimitReached:
+        if diverse:
+            print(f"Counter-strategy admits more than {limit} counter-traces; "
+                  f"keeping one per transition ({_SELECTION_ENV}=diverse).")
+            return transition_coverage_traces(cs)
         print(f"Counter-strategy expansion truncated at {limit} counter-traces "
               f"({_MAX_COUNTER_TRACES_ENV} to change it; 0 is unbounded). "
               f"The strategy admits more, and they are not being considered.")
 
     return trace_name_dict
+
+
+_SELECTION_ENV = "SPEC_REPAIR_COUNTER_PLAY_SELECTION"
+
+
+def diverse_selection() -> bool:
+    """
+    Whether a counter-strategy with more than `max_counter_traces()` counter-traces
+    is cut down by `transition_coverage_traces` and `select_counter_traces`,
+    rather than to the first ones in depth-first order. Off by default.
+    """
+    return os.environ.get(_SELECTION_ENV, "").strip().lower() == "diverse"
+
+
+def _trace_name(steps: list) -> str:
+    return "_".join(["ini"] + [t.target for t in steps])
+
+
+def _ends(cs: CounterStrategy, steps: list) -> bool:
+    """Whether `extract_trace` records the path `steps` at its last state (the same test it applies)."""
+    state = steps[-1].target
+    return _trace_name(steps).split("_").count(state) > 1 or state == cs.dead_state
+
+
+def _path_trace(cs: CounterStrategy, steps: list) -> tuple[str, str]:
+    """The counter-trace and the name that `extract_trace` records for the path `steps`."""
+    output = ""
+    for timepoint, t in enumerate(steps):
+        output += vars_to_asp(cs.transitions_from(t.source)[0].inputs, timepoint)
+        output += vars_to_asp(t.outputs, timepoint)
+    name = _trace_name(steps)
+    return re.sub("trace_name", name, output), name
+
+
+def _shortest_prefixes(cs: CounterStrategy) -> dict[str, list]:
+    """A shortest path from the initial state to every state reachable without ending."""
+    prefixes: dict[str, list] = {cs.initial_state: []}
+    queue = deque([cs.initial_state])
+    while queue:
+        state = queue.popleft()
+        for t in cs.transitions_from(state):
+            path = prefixes[state] + [t]
+            if t.target not in prefixes and not _ends(cs, path):
+                prefixes[t.target] = path
+                queue.append(t.target)
+    return prefixes
+
+
+def _shortest_completion(cs: CounterStrategy, steps: list) -> Optional[list]:
+    """`steps` extended, by as few transitions as found breadth-first, to where `extract_trace` records it."""
+    if _ends(cs, steps):
+        return steps
+    queue = deque([steps])
+    seen = {steps[-1].target}
+    while queue:
+        path = queue.popleft()
+        for t in cs.transitions_from(path[-1].target):
+            new_path = path + [t]
+            if _ends(cs, new_path):
+                return new_path
+            if t.target not in seen and cs.transitions_from(t.target):
+                seen.add(t.target)
+                queue.append(new_path)
+    return None
+
+
+def coverage_paths(cs: CounterStrategy) -> list[list]:
+    """For each transition reachable from the initial state, a short counter-play that takes it."""
+    prefixes = _shortest_prefixes(cs)
+    paths = []
+    for t in cs.transitions:
+        if t.source in prefixes:
+            path = _shortest_completion(cs, prefixes[t.source] + [t])
+            if path is not None:
+                paths.append(path)
+    return paths
+
+
+def transition_coverage_traces(cs: CounterStrategy) -> dict[str, str]:
+    """
+    One counter-trace per transition of the counter-strategy, in the form of
+    `extract_trace`: a shortest way to the transition, then a shortest way on to
+    the dead state or a repeated state. Each is one of the counter-traces that
+    the full expansion would produce, and there are at most as many as there are
+    transitions, against exponentially many paths.
+    """
+    traces: dict[str, str] = {}
+    for path in coverage_paths(cs):
+        trace, name = _path_trace(cs, path)
+        traces.setdefault(trace, name)
+    return traces
+
+
+def select_counter_traces(cts: list[CounterTrace]) -> list[CounterTrace]:
+    """
+    With `diverse_selection()`, at most `max_counter_traces()` of the filtered
+    counter-traces: grouped by the guarantees they violate and by whether they
+    end in a deadlock, taken in turn from each group, shortest first. Order is
+    kept. Otherwise, `cts` unchanged.
+    """
+    limit = max_counter_traces()
+    if not diverse_selection() or not limit or len(cts) <= limit:
+        return cts
+    groups: dict[tuple, list[CounterTrace]] = defaultdict(list)
+    for ct in cts:
+        groups[(tuple(sorted(ct.violated_guarantees)), ct.is_deadlock())].append(ct)
+    queues = [deque(sorted(groups[k], key=lambda ct: (len(ct._path.split("_")), ct._path))) for k in sorted(groups)]
+    chosen: set[int] = set()
+    while len(chosen) < limit:
+        for q in queues:
+            if q and len(chosen) < limit:
+                chosen.add(id(q.popleft()))
+    return [ct for ct in cts if id(ct) in chosen]
 
 
 def trace_replace_name(trace: str, old_name: str, new_name: str) -> str:
