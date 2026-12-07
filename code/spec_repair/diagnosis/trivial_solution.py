@@ -7,7 +7,7 @@ from spec_repair.components.new_spec_encoder import get_violated_expression_name
 from spec_repair.components.learners.optimising_final_spec_learner import OptimisingSpecLearner
 from spec_repair.enums import Learning
 from spec_repair.model.spectra_specification import SpectraSpecification
-from spec_repair.ltl_types import GR1FormulaType
+from spec_repair.ltl_types import GR1FormulaType, GR1TemporalType
 from spec_repair.util.set_util import first_minimal_hitting_set, all_minimal_hitting_sets
 from spec_repair.diagnosis import core_minimisation
 from spec_repair.diagnosis.all_unrealisable_cores import _spectra_oracle, all_unrealisable_cores
@@ -50,7 +50,7 @@ def get_trivial_solution(spec: SpectraSpecification, violation_trace: list[str])
         return new_spec
 
     # Step 3: Remove minimal set of guarantees
-    guarantees_to_remove = first_minimal_hitting_set(unrealisable_cores)
+    guarantees_to_remove = first_minimal_hitting_set(_non_initial(new_spec, unrealisable_cores))
     print("Guarantees to remove:", guarantees_to_remove)
     trivial_spec = new_spec.extract_sub_specification(
         lambda x: (x['type'] == GR1FormulaType.ASM) | (~x['name'].isin(guarantees_to_remove))
@@ -135,7 +135,7 @@ def get_all_trivial_solutions_guarantee_only(
         return [new_spec]
 
     trivial_specs: list[Any] = []
-    for guarantees_to_remove in all_minimal_hitting_sets(cores):
+    for guarantees_to_remove in all_minimal_hitting_sets(_non_initial(new_spec, cores)):
         candidate = deepcopy(new_spec)
         for guarantee_to_remove in guarantees_to_remove:
             candidate.remove_formula(guarantee_to_remove)
@@ -149,6 +149,20 @@ def get_all_trivial_solutions_guarantee_only(
 
     _seen[key] = trivial_specs
     return trivial_specs
+
+
+def _non_initial(spec: SpectraSpecification, cores: list[set]) -> list[set]:
+    """
+    Each core without the initial guarantees of `spec`, so that no hitting set removes one: initial formulas are
+    never degraded. The minimal hitting sets of these are exactly the minimal hitting sets of `cores` that contain
+    no initial guarantee. A core made only of initial guarantees would mean that the initial conditions alone are
+    unrealisable, which the realisability of the original specification rules out.
+    """
+    initial = set(spec.filter(lambda x: (x['type'] == GR1FormulaType.GAR) & (x['when'] == GR1TemporalType.INITIAL))["name"])
+    reduced = [set(c) - initial for c in cores]
+    if any(not c for c in reduced):
+        raise RuntimeError(f"An unrealisable core of initial guarantees only: {sorted(sorted(c) for c in cores if not set(c) - initial)}")
+    return reduced
 
 
 def _trivialgd_cores(spec: SpectraSpecification) -> list[set]:
@@ -246,7 +260,7 @@ def get_all_trivial_solutions_marco(
         return [new_spec]
 
     trivial_specs: list[SpectraSpecification] = []
-    for guarantees_to_remove in all_minimal_hitting_sets(cores):
+    for guarantees_to_remove in all_minimal_hitting_sets(_non_initial(new_spec, cores)):
         candidate = deepcopy(new_spec)
         for guarantee_to_remove in guarantees_to_remove:
             candidate.remove_formula(guarantee_to_remove)
