@@ -7,10 +7,11 @@
 # Output: code/tests/test_files/out/trivial_solutions/<baseline run>/all/<case>_trace<t>/spec_<n>.spectra
 source "$(dirname "$0")/settings.sh"
 CASE=$1 TRACE=$2
-ARGS=(); [[ $CASE == genbuf ]] && ARGS=(--marco)
+# Core enumeration is stopped at the limits of the paper's runs: 1 h on GenBuf, 2 h on the others.
+ARGS=(); LIMIT=7200; [[ $CASE == genbuf ]] && ARGS=(--marco) LIMIT=3600
 mkdir -p "$OUT/logs"; cd "$CODE"
 START=$(date +%s)
-timeout --signal=TERM --kill-after=120 "${BASELINE_SECONDS:-7200}" python -u scripts/generate_trivial_solutions.py \
+timeout --signal=TERM --kill-after=120 "${BASELINE_SECONDS:-$LIMIT}" python -u scripts/generate_trivial_solutions.py \
     "$BASELINE_RUN" --setup case_study_3 --case-study "$CASE" --trace "$TRACE" "${ARGS[@]}" \
     > "$OUT/logs/baseline_${CASE}_${TRACE}.log" 2>&1 < /dev/null
 RC=$?

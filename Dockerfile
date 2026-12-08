@@ -1,7 +1,7 @@
 # Reproduction image for the TOSEM paper's evaluation.
 #
 #   docker build --platform linux/amd64 -t spec-repair-tosem .
-#   docker run --rm -it spec-repair-tosem bash experiments/smoke_test.sh
+#   docker run --platform linux/amd64 --rm -it spec-repair-tosem bash experiments/smoke_test.sh
 #
 # Every third-party tool is fetched from its official source at build time and
 # pinned to the version the paper's runs used (see THIRD_PARTY.md). Nothing of
@@ -28,7 +28,7 @@ RUN mkdir -p ${TOOLS}/bin /tmp/build
 # Ubuntu 22.04's own python3.10 is 3.10.12, so it is not used.
 RUN curl -fsSL https://www.python.org/ftp/python/3.10.11/Python-3.10.11.tgz | tar -xz -C /tmp/build \
     && cd /tmp/build/Python-3.10.11 \
-    && ./configure --prefix=/usr/local --with-ensurepip=install \
+    && ./configure --prefix=/usr/local --with-ensurepip=install --enable-shared LDFLAGS="-Wl,-rpath,/usr/local/lib" \
     && make -j ${JOBS} && make install \
     && ln -sf /usr/local/bin/python3.10 /usr/local/bin/python \
     && rm -rf /tmp/build/Python-3.10.11
@@ -63,6 +63,8 @@ RUN curl -fsSL https://github.com/ilaspltd/ILASP-releases/releases/download/v4.4
     && mkdir -p /tmp/build/ilasp && tar -xzf /tmp/build/ilasp.tgz -C /tmp/build/ilasp \
     && install -m 755 "$(find /tmp/build/ilasp -type f -name ILASP | head -n 1)" ${TOOLS}/bin/ILASP \
     && rm -rf /tmp/build/ilasp /tmp/build/ilasp.tgz
+# ILASP links against libpython3.10.so (hence --enable-shared above): fail the build if any library is missing.
+RUN ! ldd ${TOOLS}/bin/ILASP | grep "not found"
 
 # --- Spot 2.14.5 with Python bindings, 128 acceptance sets as in our runs ----
 RUN curl -fsSL https://www.lrde.epita.fr/dload/spot/spot-2.14.5.tar.gz | tar -xz -C /tmp/build \

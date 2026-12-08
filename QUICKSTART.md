@@ -44,33 +44,37 @@ for Python 3.10 (the paper's runs used 3.10.11). The scripts below then run as t
 ## 2. Smoke test (a few minutes)
 
 ```
-docker run --rm spec-repair-tosem bash experiments/smoke_test.sh
+docker run --platform linux/amd64 --rm spec-repair-tosem bash experiments/smoke_test.sh
 ```
 
-It runs one small benchmark end to end: the search on Minepump, trace 0, with FastLAS; the final
-step; the baseline; and the RQ1 comparison. Expected output, ending with:
+It runs one small benchmark end to end with both learners: the searches on Minepump, trace 0, with
+FastLAS and with ILASP; their final steps; the baseline; and the RQ1 comparisons. Expected output, ending with:
 
 ```
 minepump t0 fastlas: rc=0 (finished) …s,       19 realisable candidate(s) in …
+minepump t0 ilasp: rc=0 (finished) …s,       12 realisable candidate(s) in …
 final step minepump_trace0_fastlas_ogis_smoke: rc=0,        1 learned solution(s)
+final step minepump_trace0_ogis_smoke: rc=0,        1 learned solution(s)
 baseline minepump t0: rc=0,        1 trivial solution(s) in …
-   spec_0.spectra vs trivial spec_0.spectra: A < G = -> left
-SMOKE TEST PASSED: the learned solution is preferred to every trivial solution
+   FastLAS spec_0.spectra vs trivial spec_0.spectra: A < G = -> left
+   ILASP spec_0.spectra vs trivial spec_0.spectra: A < G = -> left
+SMOKE TEST PASSED: with both learners, the learned solution is preferred to every trivial solution
 ```
 
-The search returns 19 realisable candidates (the paper's *Found*), and the final step
-merge(filterPreferred) turns them into 1 learned solution. `A < G =` means the learned solution has strictly stronger assumptions than the trivial solution
+The searches return 19 and 12 realisable candidates (the paper's *Found*), and the final step
+merge(filterPreferred) turns each set into 1 learned solution. `A < G =` means the learned solution has strictly stronger assumptions than the trivial solution
 and equivalent guarantees, so it is preferred (RQ1 class *success*). FastLAS breaks ties
 nondeterministically, so the number of realisable candidates can differ by a few on other machines;
-the verdict should not. Measured: 207 s in the container on an Apple M-series laptop (amd64 under
-emulation); 62 s with the same tools installed natively.
+the verdicts should not. On Apple Silicon, Docker runs the amd64 image under emulation, several times
+slower than natively. Measured for the FastLAS part alone: 207 s in the container on an Apple M-series
+laptop; 62 s with the same tools installed natively.
 
 ## 3. The full evaluation
 
 To keep the outputs, mount a directory over the output folder:
 
 ```
-docker run --rm -it -v "$PWD/out:/opt/artifact/code/tests/test_files/out" \
+docker run --platform linux/amd64 --rm -it -v "$PWD/out:/opt/artifact/code/tests/test_files/out" \
     -v "$PWD/results:/opt/artifact/results" spec-repair-tosem bash
 ```
 
@@ -172,7 +176,7 @@ Regenerated traces can differ from the included ones; the generator is not deter
 with the paper's settings and 1 h limit:
 
 ```
-docker run --rm -v "$PWD/mine:/mine" spec-repair-tosem \
+docker run --platform linux/amd64 --rm -v "$PWD/mine:/mine" spec-repair-tosem \
     bash experiments/adapt.sh --spec /mine/S.spectra --trace /mine/T.txt --learner fastlas --out /mine/out
 ```
 

@@ -8,9 +8,9 @@
 # Expected: the search stops at the limit with realisable candidates (11 in our run); filterPreferred keeps several
 # whose union is unrealisable, so the final step enumerates its cores (4) and returns one learned solution per
 # minimal hitting set (5), with MARCO and Punch agreeing on every enumeration; every learned solution is compared
-# with both trivial solutions. FastLAS breaks ties nondeterministically, so the counts and the class (overshoot in
-# our 5-minute run) can differ on other hardware; the checks below do not depend on them. The paper's runs search
-# for the full hour.
+# with both trivial solutions. FastLAS breaks ties nondeterministically, so the counts can differ on other hardware;
+# the checks below do not depend on them. The class is not printed: after 5 minutes it depends on how far the search
+# got, and it can contradict the paper's (success, after the full hour of the paper's runs).
 set -u
 source "$(dirname "$0")/settings.sh"
 export SPEC_REPAIR_RUN=smoke BASELINE_RUN=smoke   # keeps the smoke test's outputs apart from real runs
@@ -20,7 +20,7 @@ T0=$(date +%s)
 echo "== 1/2 baseline: trivial solutions of pcar trace 0"
 "$HERE/run_baseline.sh" pcar 0
 echo "== 2/2 Section 6.3 target: pcar trace 0, FastLAS, trivial start (search limit ${SEARCH_SECONDS}s)"
-"$HERE/run_fixed.sh" pcar 0 fastlas
+"$HERE/run_fixed.sh" pcar 0 fastlas | grep -v '^class (guarantees)'
 D="$OUT/fixed_assumptions/trivial_pcar_0_fastlas_$SPEC_REPAIR_RUN"
 echo "== done in $(( $(date +%s) - T0 )) s"
 N=$(ls "$D/final_specs" 2>/dev/null | wc -l)
