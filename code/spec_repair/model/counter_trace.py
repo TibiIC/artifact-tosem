@@ -21,6 +21,7 @@ from spec_repair.util.ltl_formula_util import satisfies_ltl_formula
 from spec_repair.util.asp_trace_util import trace_list_to_asp_form, trace_list_to_ilasp_form, generate_model
 from spec_repair.wrappers.spectra_toolbox import run_all_unrealisable_cores
 from spec_repair.wrappers.asp_wrappers import run_clingo
+from spec_repair.util import gd_core_ablation
 
 
 class CounterTrace:
@@ -435,6 +436,8 @@ def find_all_possible_deadlock_completion_assignments(ct: CounterTrace, spec: IS
 
 
 def get_unrealisable_core_expression_names(spec: ISpecification) -> Set[str]:
+    if gd_core_ablation.enabled():
+        return set(gd_core_ablation.all_guarantee_names(spec))
     unrealisable_cores = run_all_unrealisable_cores(spec.to_str(is_to_compile=True))
     return set().union(*unrealisable_cores)
 

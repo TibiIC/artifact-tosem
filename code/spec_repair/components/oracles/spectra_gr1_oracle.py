@@ -16,6 +16,7 @@ from spec_repair.util.file_util import discard_temp_file, generate_temp_filename
 from spec_repair.wrappers.spectra_toolbox import synthesise_extract_counter_strategies, \
     synthesise_check_realisability_only, run_all_unrealisable_cores
 from spec_repair.wrappers.asp_wrappers import get_violations
+from spec_repair.util import gd_core_ablation
 
 
 def filter_counter_traces(cts: List[CounterTrace], spec: SpectraSpecification) -> List[CounterTrace]:
@@ -117,8 +118,13 @@ def get_unrealisable_core_expression_names(spec: SpectraSpecification) -> List[s
     minimal. That is a *larger* set than Syntech's incomplete answer, so more
     counter-traces survive `filter_counter_traces` - the results differ, which
     is why this is opt-in rather than a swap.
+
+    `SPEC_REPAIR_GD_NO_CORES=1` (ablation, `spec_repair.util.gd_core_ablation`) takes precedence over both:
+    every guarantee, no core enumeration.
     """
     import os
+    if gd_core_ablation.enabled():
+        return gd_core_ablation.all_guarantee_names(spec)
     if os.environ.get("SPEC_REPAIR_MARCO_CORES") == "1":
         from spec_repair.diagnosis.all_unrealisable_cores import all_unrealisable_cores
         unrealisable_cores = all_unrealisable_cores(spec)

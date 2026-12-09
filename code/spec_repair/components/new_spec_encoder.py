@@ -11,6 +11,7 @@ from spec_repair.ltl_types import GR1FormulaType, GR1AtomType, GR1TemporalType
 from spec_repair.util.asp_trace_util import trace_list_to_asp_form, trace_list_to_ilasp_form, \
     create_atom_signature_asp
 from spec_repair.util.formula_string_util import parse_formula_str
+from spec_repair.util import gd_core_ablation
 from spec_repair.wrappers.spectra_toolbox import run_all_unrealisable_cores
 from spec_repair.components.spec_generator import SpecGenerator
 
@@ -264,6 +265,8 @@ def get_expression_names_of_type(asp_text: list[str], exp_type: str):
 
 
 def get_unrealisable_core_expression_names(spec: ISpecification) -> List[str]:
+    if gd_core_ablation.enabled():
+        return gd_core_ablation.all_guarantee_names(spec)
     unrealisable_cores = run_all_unrealisable_cores(spec.to_str(is_to_compile=True))
     return sorted(set().union(*unrealisable_cores))
 
