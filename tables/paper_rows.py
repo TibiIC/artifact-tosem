@@ -137,6 +137,6 @@ for case, cname in CASES:
             return cells + ([r["sets"] or "--"] if with_sets else [])
         base = [f["numt"] or "--", f["baseline_secs"] if f["baseline_status"] == "finished" else "cap"]
         theirs = [bw_cell(case, t, l) for l, _ in LEARNERS]
-        out.append(" & ".join([f"{cname} {t}", f["states"]] + part(f, True) + part(i, False) + base + theirs) + r" \\")
+        out.append(" & ".join([f"{cname} {t}", f["states"]] + part(f, False) + part(i, False) + base + theirs) + r" \\")
     out.append(r"\midrule")
 print("\n".join(out))

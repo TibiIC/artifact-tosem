@@ -13,7 +13,7 @@ first. On the paper's CSVs, `paper_rows.py` reproduces the four tables of Sectio
 
 | File | What | Source (one line) |
 |---|---|---|
-| `searches.csv` | per benchmark and learner: status, Unreal., Found, search time median/min/max of the five runs, Sets, NumT and baseline time | five runs per search at 544f783 (Lift: corrected Lift); baseline R9, except ColorSort 0, 1, 3, 4, rerun on 8 Dec (below) |
+| `searches.csv` | per benchmark and learner: status, Unreal. and Found (medians of the five runs; a search stopped at the hour in run 1 was not run again), search time median/min/max of the five runs, Sets (no longer in the paper), NumT and baseline time | five runs per search at 544f783 (Lift: corrected Lift); baseline R9, except ColorSort 0, 1, 3, 4, rerun on 8 Dec (below) |
 | `classes.csv` | per benchmark and learner: \|Φ_l\|, RQ1 class, \|Φ_b\|, \|Φ_b\| solutions, RQ2 class | exact comparisons (compare_roots, no time limit); RQ2 as in `rq2_phib.csv` |
 | `rq4.csv` | per pair of traces: equivalent / weaker / incomparable | exact comparisons of Φ_l^i against Φ_l^j |
 | `rq2_phib.csv` | per benchmark and learner: answers of Buckworth et al. over their five runs, those their tool finished, \|Φ_b\| (distinct), solutions, RQ2 class | their tool's outputs (not included); unfinished answers (written after its own learning timeout, unchecked) left out; AMBA FastLAS with our guarantee g40 restored in their answers |
