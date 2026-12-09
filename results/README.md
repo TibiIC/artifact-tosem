@@ -5,6 +5,7 @@ The CSVs behind the paper's tables, as of 9 Dec 2026. Regenerate the tables with
 ```
 python tables/paper_rows.py results      # tab:summary_fastlas, tab:summary_ilasp, tab:comparisons, tab:searches
 python tables/fixed_rows.py results      # tab:guarantee_adaptation (Section 6.3)
+python tables/fixed_trace_rows.py results  # tab:searches_ga (Appendix C.3, the searches of Section 6.3)
 ```
 
 Your own runs write `searches.csv`, `classes.csv` and `rq4.csv` here too (`tables/build_csvs.py`), so keep a copy of these
