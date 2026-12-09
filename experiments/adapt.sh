@@ -29,6 +29,11 @@ for p in /proc/[0-9]*; do
     grep -qsxz "SPEC_REPAIR_SEARCH_MARK=$MARK" "$p/environ" && kill -KILL "${p#/proc/}" 2>/dev/null
 done
 N=$(ls "$DIR/final_specs" 2>/dev/null | wc -l)
-echo "search: rc=$RC ($([[ $RC == 124 || $RC == 137 ]] && echo 'stopped at the 1 h limit' || echo finished)) $(( $(date +%s) - START ))s, $N realisable candidate(s)"
+case $RC in
+    0) WHAT=finished ;;
+    124|137) WHAT="stopped at the 1 h limit" ;;
+    *) WHAT="FAILED, see $DIR/search.log" ;;
+esac
+echo "search: rc=$RC ($WHAT) $(( $(date +%s) - START ))s, $N realisable candidate(s)"
 [[ $N -gt 0 ]] || exit 1
 "$HERE/run_final_step.sh" "$DIR"

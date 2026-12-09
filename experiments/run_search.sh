@@ -27,4 +27,10 @@ done
 SECS=$(python -c "import time; print(f'{time.time() - $START:.1f}')")
 N=$(ls "$DIR/final_specs" 2>/dev/null | wc -l)
 printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$SPEC_REPAIR_RUN" "$LEARNER" "$CASE" "$TRACE" "$SECS" "$RC" "$N" >> "$OUT/searches.tsv"
-echo "$CASE t$TRACE $LEARNER: rc=$RC ($([[ $RC == 124 || $RC == 137 ]] && echo 'stopped at the 1 h limit' || echo finished)) ${SECS}s, $N realisable candidate(s) in $DIR"
+case $RC in
+    0) WHAT=finished ;;
+    124|137) WHAT="stopped at the 1 h limit" ;;
+    *) WHAT="FAILED, see $LOG" ;;
+esac
+echo "$CASE t$TRACE $LEARNER: rc=$RC ($WHAT) ${SECS}s, $N realisable candidate(s) in $DIR"
+[[ $RC == 0 || $RC == 124 || $RC == 137 ]]

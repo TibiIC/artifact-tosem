@@ -48,7 +48,12 @@ for p in /proc/[0-9]*; do
 done
 SECS=$(python -c "import time; print(f'{time.time() - $START:.1f}')")
 N=$(find "$DIR/final_specs" -name "*.spectra" -size +0 2>/dev/null | wc -l)   # not the empty file a search stopped at the limit can leave; the final step also skips cut-off ones
-echo "$KIND $CASE t$TRACE $LEARNER: search rc=$RC ($([[ $RC == 124 || $RC == 137 ]] && echo 'stopped at the limit' || echo finished)) ${SECS}s, $N realisable candidate(s)"
+case $RC in
+    0) WHAT=finished ;;
+    124|137) WHAT="stopped at the limit" ;;
+    *) WHAT="FAILED, see $DIR/search.log" ;;
+esac
+echo "$KIND $CASE t$TRACE $LEARNER: search rc=$RC ($WHAT) ${SECS}s, $N realisable candidate(s)"
 M=0 CLASS=--
 if [[ $N -gt 0 ]]; then
     SPEC_REPAIR_TRIVIALGD_CORES=${FIXED_MERGE_CORES:-marco} python -u scripts/filter_then_merge.py "$DIR" > "$DIR/final_step.log" 2>&1

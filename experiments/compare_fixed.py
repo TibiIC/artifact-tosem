@@ -9,9 +9,13 @@ preferred, "||" incomparable). The class is that of Section 6.1.4 (tables/classi
     python experiments/compare_fixed.py <dir> [--theirs] <baseline .spectra> [...]
 
 Trivial-start targets: the baseline is every trivial solution of the (case study, trace). Buckworth-start
-targets (--theirs): the paper compares with every distinct answer of Buckworth et al. over their five runs that
-is a solution of our problem (Phi_b, as in RQ2); give those files. Writes <dir>/compare.jsonl and prints the
-class. Every comparison runs to a verdict, with no time limit.
+targets (--theirs): give every distinct answer of Buckworth et al. over their five runs that is a solution of our
+problem (Phi_b, as in RQ2), leaving out answers their tool wrote without finishing its own checks (QUICKSTART §5).
+Only the baseline specifications with the same assumptions as the start (equivalent under truncated semantics,
+compare_roots' `asm` relation "=") are compared: every learned solution keeps the start's assumptions, so the others
+differ from it in more than the guarantees (Section 6.3). The trivial solutions of a trace always share their
+assumptions; for --theirs, his answers from other runs may not, and are reported and left out. Writes
+<dir>/compare.jsonl and prints the class. Every comparison runs to a verdict, with no time limit.
 """
 import glob
 import json
@@ -50,13 +54,22 @@ def main(argv):
             out.append({"learned": m, "baseline": x, "asm": r["asm"], "gar": r["gar"],
                         "preference_full_spec": r["preference"], "preference_guarantees": rel[(m, x)]})
             print(f"   {os.path.basename(m)} vs {os.path.basename(x)}: G {r['gar']} -> {rel[(m, x)]}", flush=True)
+    # Same assumptions as the start: every learned solution has the start's assumptions, so the asm relation of any
+    # learned solution to x is that of the start to x.
+    asm = {x: {r["asm"] for r in out if r["baseline"] == x} for x in baseline}
+    kept = [x for x in baseline if not learned or asm[x] == {"="}]
+    for x in baseline:
+        if x not in kept:
+            print(f"   left out (assumptions differ from the start's, asm {'/'.join(sorted(asm[x]))}): {x}", flush=True)
+    for r in out:
+        r["same_assumptions"] = r["baseline"] in kept
     with open(f"{d}/compare.jsonl", "w") as f:
         for r in out:
             f.write(json.dumps(r) + "\n")
-    cls = classify(learned, baseline, rel) or "--"
-    new = sum(all(rel[(m, x)] == "incomparable" for x in baseline) for m in learned)
-    print(f"class (guarantees): {cls}; {len(learned)} learned solution(s), {len(baseline)} baseline specification(s); "
-          f"new (incomparable to every baseline specification): {new}")
+    cls = classify(learned, kept, rel) or "--"
+    new = sum(all(rel[(m, x)] == "incomparable" for x in kept) for m in learned)
+    print(f"class (guarantees): {cls}; {len(learned)} learned solution(s), {len(kept)} baseline specification(s) with the "
+          f"start's assumptions ({len(baseline) - len(kept)} left out); new (incomparable to every one): {new}")
     return 0
 
 

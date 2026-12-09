@@ -1,0 +1,5 @@
+case	trace	cores	seconds	rc	numt	status	job
+colorsort	0	punch	1397.4	0	69	finished	1578798
+colorsort	1	punch	1531.5	0	129	finished	1578798
+colorsort	3	punch	1294.9	0	69	finished	1578798
+colorsort	4	punch	1168.0	0	129	finished	1578798

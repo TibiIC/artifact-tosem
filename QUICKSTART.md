@@ -39,7 +39,10 @@ Without Docker: install the tools of `THIRD_PARTY.md` at the versions given, fol
 step by step, then set `SPEC_REPAIR_TOOLS` (a directory with `spectra-cli/…/spectra-cli.jar`,
 `spectra_toolbox.jar`, `bin/ILASP`, `bin/FastLAS-multi`), `SPEC_REPAIR_FASTLAS_BIN`, `SPEC_REPAIR_JVM`
 (the `libjvm.so` of a Java 23+) and `SPEC_REPAIR_LTLFILT`, and `pip install -r requirements.txt`
-for Python 3.10 (the paper's runs used 3.10.11). The scripts below then run as they are.
+for Python 3.10 (the paper's runs used 3.10.11). Two more requirements: Spot's Python bindings must be importable
+(`python -c "import spot"`; every search imports them), and ILASP needs `libpython3.10.so.1.0` on the loader path
+(it is linked against it; check with `ldd $SPEC_REPAIR_TOOLS/bin/ILASP`): build Python with `--enable-shared`, or
+add its `lib/` to `LD_LIBRARY_PATH`. The scripts below then run as they are.
 
 ## 2. Smoke test (a few minutes)
 
@@ -92,14 +95,17 @@ python tables/plot_times.py             # results/learner_times.pdf
 with the paper's 1 h limit, then the baseline for the 55 benchmarks and the final step on every
 search that returned solutions. A single search: `experiments/run_search.sh <case study> <trace> <fastlas|ilasp>`; on any specification and trace: §7.
 The settings (the 1 h limit, the FastLAS hypothesis cap, the caches, the Java heap) are in
-`experiments/settings.sh`. RQ3's cache-off runs: set `SPEC_REPAIR_SPECTRA_CACHE=0 SPEC_REPAIR_UC_CACHE=0`.
+`experiments/settings.sh`. A counter-strategy is expanded into at most 1000 counter-plays (the code's default,
+`SPEC_REPAIR_MAX_COUNTER_TRACES`; reached only in guarantee adaptation, on Gyro, PCar and GenBuf). RQ3's cache-off
+runs: `bash experiments/run_cacheoff.sh 8` (every search five times with both caches off, labelled `cacheoff1..5`),
+or one search with `SPEC_REPAIR_SPECTRA_CACHE=0 SPEC_REPAIR_UC_CACHE=0 SPEC_REPAIR_RUN=cacheoff1 experiments/run_search.sh …`.
 
 **Hardware and times of the paper's runs.** Each search ran alone on one dedicated core of an AMD
 EPYC 7742 (Slurm, 48 GB memory limit, 40 GB Java heap). One round of the 110 searches took 14.2 h
 of search time, 9 of them stopping at the 1 h limit (ColorSort and GenBuf with ILASP), so the five
-rounds take about 71 core-hours. The baseline took 13.1 h in all (its core enumeration is capped at
-2 h per benchmark; ColorSort 0, 1, 3, 4 and GenBuf reach the cap) and the final step about 25 min
-per round. Searches need up to 48 GB of memory (ColorSort); most need under 2 GB.
+rounds take about 71 core-hours. The baseline took 1.6 h on the 50 benchmarks where it finishes (ColorSort 0, 1,
+3, 4 take 19–26 min each, the rest at most a few minutes) plus 1 h on each GenBuf trace, where it is stopped at the
+limit (`BASELINE_SECONDS`), so about 6.6 h in all; the final step takes about 25 min per round. Searches need up to 48 GB of memory (ColorSort); most need under 2 GB.
 
 **Comparisons** are exact (Spot, no time limit): an implication between two formula sets is checked
 one formula at a time, skipping formulas both sets share; each check starts from the formulas with the
@@ -113,9 +119,12 @@ same original assumption and adds others only when a counterexample requires it.
 | tab:comparisons (Appendix C.4) | `tables/paper_rows.py` | `results/classes.csv` |
 | tab:summary_fastlas, tab:summary_ilasp (Section 6.2) | `tables/paper_rows.py` | `classes.csv`, `searches.csv`, `rq4.csv` |
 | fig:learner_times | `tables/plot_times.py` | `results/searches.csv` |
+| tab:guarantee_adaptation (Section 6.3) | `tables/fixed_rows.py` | `results/fixed_runs.csv`, `results/fixed_targets.csv` |
 
-`paper_rows.py` prints one block per table, headed `% <label>`. `results/` holds the CSVs of the paper's runs, so the tables can be regenerated without rerunning
-anything: `python tables/paper_rows.py results`.
+`paper_rows.py` prints one block per table, headed `% <label>`. `results/` holds the CSVs of the paper's runs, so the
+tables can be regenerated without rerunning anything: `python tables/paper_rows.py results` and
+`python tables/fixed_rows.py results` (`results/README.md` gives the source of each file). Two columns of tab:searches,
+the times of the tool of Buckworth et al., come from `results/buckworth_times.csv` (data only; without it they are `--`).
 
 The classes of RQ1 and RQ2 (Section 6.1.4) are computed by `tables/classify.py`: the first that
 holds of *success*, *better or equivalent*, *overshoot*, *failure*; `--` means no comparison, because
@@ -127,6 +136,12 @@ RQ2 compares our solutions with those of Buckworth et al. (FormaliSE 2023). Thei
 outputs are **not** part of this artifact. With their outputs in
 `DIR/<case study>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra`, run
 `python experiments/run_comparisons.py --buckworth DIR`; the RQ2 columns are then filled like RQ1's.
+Their tool can write `final.spectra` after its own learning timeout, without checking it; such an answer counts as
+unfinished, like a run stopped at the hour, and is left out (put the tool's console output in the answer's directory
+as `*.log`, where "Timeout after" marks it, or create a file `UNFINISHED` there). The paper's Φ_b then keeps only the
+answers that are solutions of our problem (realisable, admitting the trace, assumptions and guarantees no weaker
+than the original's: `code/scripts/compare_prior_work.py`); the RQ2 classes of `results/classes.csv` are computed
+against those.
 
 ## 6. Section 6.3: guarantee adaptation from fixed assumptions
 
@@ -153,8 +168,11 @@ solutions, class).
 - **Buckworth start** (11 targets): starts from the assumptions of Buckworth et al.'s answer, which this artifact
   does not include (see section 5 of this guide). Give their answer for the target, and the answers to compare with:
   `bash experiments/run_fixed.sh gyro 0 fastlas --theirs DIR/gyro_0_FastLAS/final.spectra DIR/gyro_0_FastLAS*/final.spectra`.
-  The paper compares with every distinct answer of theirs over their five runs that is a solution of our problem
-  (Phi_b, as in RQ2). `run_all_fixed.sh` runs these targets when `BUCKWORTH_DIR` is set (the layout of section 5 of this guide).
+  The paper starts from their first run's answer and compares with every distinct answer of theirs over their five
+  runs that is a solution of our problem (Phi_b, as in RQ2), but only with those whose assumptions are equivalent to the
+  start's: the learned solutions keep the start's assumptions, so only their guarantees are compared
+  (`compare_fixed.py` reports and leaves out the others). `run_all_fixed.sh` runs these targets when `BUCKWORTH_DIR`
+  is set (the layout of section 5 of this guide).
 - **The final step's cores** come from MARCO (`SPEC_REPAIR_TRIVIALGD_CORES=marco`,
   `code/spec_repair/diagnosis/all_unrealisable_cores.py`), as in the paper's Section 6.3 runs. Elsewhere the final
   step and the baseline use Spectra's Punch algorithm, the default (`punch`). On the unions of the 6.3 merges, Punch

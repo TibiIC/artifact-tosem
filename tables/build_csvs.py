@@ -5,6 +5,9 @@ experiments/run_comparisons.py.
 
     python tables/build_csvs.py            # writes results/{searches,classes,rq4}.csv
 
+The runs read are run1..run5 (those present), or the labels in SPEC_REPAIR_RUNS, or, if neither, every label found
+in the output directory except smoke (see run_labels).
+
 searches.csv  per benchmark and learner: status of the first run, unrealisable candidates
               explored (Unreal.), realisable specifications the search returned (Found), search time median/min/max over
               the runs that finished, Sets (FastLAS: distinct sets of specifications it returned
@@ -25,8 +28,21 @@ OUT = os.path.join(ART, "code", "tests", "test_files", "out")
 CS3 = os.path.join(ART, "code", "input-files", "case-studies", "spectra", "case_study_3")
 RES = os.path.join(ART, "results")
 CASES = "amba colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated".split()
-RUNS = [f"run{k}" for k in range(1, 6)]
 BASELINE_RUN = os.environ.get("BASELINE_RUN", "baseline")
+
+
+def run_labels():
+    """The run labels to read: SPEC_REPAIR_RUNS (comma-separated) if set; else run1..run5, those of them that exist;
+    else every label found in the search output directories (rounds run under other SPEC_REPAIR_RUN labels; smoke excluded)."""
+    env = os.environ.get("SPEC_REPAIR_RUNS", "").strip()
+    if env:
+        return [x for x in env.split(",") if x]
+    found = sorted({os.path.basename(d).rsplit("_ogis_", 1)[1] for d in glob.glob(f"{OUT}/case_study_3/*_ogis_*")})
+    paper = [r for r in (f"run{k}" for k in range(1, 6)) if r in found]
+    return paper or [r for r in found if r != "smoke"] or ["run1"]
+
+
+RUNS = run_labels()
 SPEC_RE = re.compile(r"^(assumption|guarantee)\s*--\s*\S+\s*\n\s*(.+?);\s*$", re.M | re.S)
 
 
@@ -52,7 +68,8 @@ def canon_set(d):
 searches = defaultdict(dict)                     # (case, t, learner) -> run -> (secs, rc, n)
 for line in open(f"{OUT}/searches.tsv") if os.path.exists(f"{OUT}/searches.tsv") else []:
     run, learner, case, t, secs, rc, n = line.split()
-    searches[(case, int(t), learner)][run] = (float(secs), int(rc), int(n))
+    if run in RUNS:
+        searches[(case, int(t), learner)][run] = (float(secs), int(rc), int(n))
 baseline = {}
 for line in open(f"{OUT}/baseline.tsv") if os.path.exists(f"{OUT}/baseline.tsv") else []:
     case, t, secs, rc, n = line.split()

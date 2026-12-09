@@ -1,0 +1,111 @@
+case,trace,learner,states,status,unreal,found,runs,time_median,time_min,time_max,sets,numt,baseline_secs,baseline_status
+amba,0,fastlas,6,done,0,21,5,700.2,636.7,759.0,1,1,24,finished
+amba,0,ilasp,6,done,0,21,5,790.8,730.0,835.7,,1,24,finished
+amba,1,fastlas,6,done,0,21,5,821.0,793.4,875.8,2,1,35,finished
+amba,1,ilasp,6,done,0,21,5,791.2,680.9,837.7,,1,35,finished
+amba,2,fastlas,6,done,0,21,5,786.4,686.5,873.3,2,1,36,finished
+amba,2,ilasp,6,done,0,21,5,827.9,791.3,902.4,,1,36,finished
+amba,3,fastlas,6,done,0,21,5,794.3,737.4,852.1,3,1,35,finished
+amba,3,ilasp,6,done,0,21,5,826.1,727.5,948.8,,1,35,finished
+amba,4,fastlas,6,done,0,21,5,789.7,783.9,878.8,2,1,22,finished
+amba,4,ilasp,6,done,0,21,5,2955.6,2714.9,3077.5,,1,22,finished
+colorsort,0,fastlas,5,done,15,6,5,302.5,298.5,339.4,2,69,1397,finished
+colorsort,0,ilasp,5,cap,0,0,0,,,,,69,1397,finished
+colorsort,1,fastlas,5,done,19,2,5,385.5,376.8,434.4,2,129,1532,finished
+colorsort,1,ilasp,5,cap,0,0,0,,,,,129,1532,finished
+colorsort,2,fastlas,4,done,19,2,5,569.0,537.4,613.2,1,12,109,finished
+colorsort,2,ilasp,4,cap,0,0,0,,,,,12,109,finished
+colorsort,3,fastlas,6,done,16,5,5,300.0,292.5,309.4,1,69,1295,finished
+colorsort,3,ilasp,6,cap,0,0,0,,,,,69,1295,finished
+colorsort,4,fastlas,5,done,21,1,5,1477.2,382.5,1608.7,3,129,1168,finished
+colorsort,4,ilasp,5,cap,0,0,0,,,,,129,1168,finished
+elevator,0,fastlas,7,done,0,21,5,22.9,21.7,53.7,2,1,3,finished
+elevator,0,ilasp,7,done,0,16,5,10.6,10.1,10.7,,1,3,finished
+elevator,1,fastlas,7,done,0,21,5,19.0,18.8,19.7,1,1,4,finished
+elevator,1,ilasp,7,done,0,16,5,9.8,9.4,10.3,,1,4,finished
+elevator,2,fastlas,6,done,0,21,5,22.4,20.5,51.0,1,1,3,finished
+elevator,2,ilasp,6,done,0,16,5,9.5,9.1,9.7,,1,3,finished
+elevator,3,fastlas,7,done,0,21,5,19.1,18.8,19.6,1,1,4,finished
+elevator,3,ilasp,7,done,0,16,5,9.9,9.6,10.5,,1,4,finished
+elevator,4,fastlas,6,done,0,21,5,24.9,23.4,52.3,1,1,3,finished
+elevator,4,ilasp,6,done,0,16,5,9.9,9.4,10.1,,1,3,finished
+genbuf,0,fastlas,7,done,21,1,5,232.8,223.8,372.7,3,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,0,ilasp,7,cap,0,0,0,,,,,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,1,fastlas,7,done,16,5,5,114.0,112.5,146.7,3,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,1,ilasp,7,done,18,3,5,946.0,930.0,962.0,,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,2,fastlas,7,done,21,1,5,280.7,273.2,327.5,3,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,2,ilasp,7,cap,0,0,0,,,,,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,3,fastlas,7,done,21,1,5,262.6,259.0,300.2,3,,3601,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,3,ilasp,7,cap,0,0,0,,,,,,3601,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,4,fastlas,7,done,21,1,5,240.3,233.4,243.2,2,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+genbuf,4,ilasp,7,cap,0,0,0,,,,,,3600,no baseline: core enumeration did not finish within the limit (3600s)
+gyro,0,fastlas,7,done,13,8,5,35.9,34.9,39.0,2,3,7,finished
+gyro,0,ilasp,7,done,12,5,5,22.9,21.9,28.3,,3,7,finished
+gyro,1,fastlas,7,done,15,6,5,35.9,35.4,37.0,1,3,6,finished
+gyro,1,ilasp,7,done,13,4,5,21.7,21.2,45.2,,3,6,finished
+gyro,2,fastlas,7,done,12,9,5,39.5,38.2,41.3,1,3,6,finished
+gyro,2,ilasp,7,done,11,6,5,22.9,22.0,36.7,,3,6,finished
+gyro,3,fastlas,7,done,12,9,5,37.0,35.8,38.2,2,3,7,finished
+gyro,3,ilasp,7,done,12,5,5,22.8,22.3,23.3,,3,7,finished
+gyro,4,fastlas,7,done,11,10,5,38.2,37.2,40.2,2,3,6,finished
+gyro,4,ilasp,7,done,12,5,5,22.6,22.0,23.1,,3,6,finished
+lift,0,fastlas,7,done,0,21,5,24.1,22.9,99.9,1,1,7,finished
+lift,0,ilasp,7,done,0,18,5,15.5,13.3,100.9,,1,7,finished
+lift,1,fastlas,7,done,20,1,5,45.1,40.1,52.2,2,10,7,finished
+lift,1,ilasp,7,done,21,1,5,151.4,132.8,167.7,,10,7,finished
+lift,2,fastlas,9,done,0,21,5,77.8,69.2,83.2,1,1,3,finished
+lift,2,ilasp,9,done,0,18,5,14.7,14.4,16.8,,1,3,finished
+lift,3,fastlas,7,done,0,21,5,36.2,32.7,37.9,2,1,3,finished
+lift,3,ilasp,7,done,0,18,5,15.7,15.5,32.4,,1,3,finished
+lift,4,fastlas,12,done,18,1,5,334.0,303.4,348.1,1,14,6,finished
+lift,4,ilasp,12,cap,0,0,0,,,,,14,6,finished
+minepump,0,fastlas,11,done,0,19,5,20.0,18.9,21.0,1,1,4,finished
+minepump,0,ilasp,11,done,0,12,5,9.8,9.4,18.4,,1,4,finished
+minepump,1,fastlas,7,done,21,1,5,36.9,36.0,80.4,1,2,4,finished
+minepump,1,ilasp,7,done,14,1,5,13.4,13.0,37.9,,2,4,finished
+minepump,2,fastlas,7,done,0,19,5,17.1,16.2,17.8,1,1,4,finished
+minepump,2,ilasp,7,done,0,12,5,8.0,7.8,8.5,,1,4,finished
+minepump,3,fastlas,7,done,17,1,5,43.2,40.7,67.3,1,2,4,finished
+minepump,3,ilasp,7,done,20,1,5,83.9,77.9,86.2,,2,4,finished
+minepump,4,fastlas,10,done,0,19,5,17.6,16.9,18.6,1,1,4,finished
+minepump,4,ilasp,10,done,0,12,5,8.8,8.4,9.1,,1,4,finished
+minepump_liveness,0,fastlas,7,done,14,7,5,19.6,18.9,20.0,1,2,4,finished
+minepump_liveness,0,ilasp,7,done,11,4,5,8.5,8.1,8.7,,2,4,finished
+minepump_liveness,1,fastlas,9,done,0,18,5,41.6,38.7,43.0,2,1,5,finished
+minepump_liveness,1,ilasp,9,done,0,15,5,134.3,119.9,158.4,,1,5,finished
+minepump_liveness,2,fastlas,7,done,14,7,5,27.5,26.9,28.7,1,2,4,finished
+minepump_liveness,2,ilasp,7,done,11,4,5,8.7,8.7,8.8,,2,4,finished
+minepump_liveness,3,fastlas,6,done,0,20,5,22.9,20.6,25.8,2,1,4,finished
+minepump_liveness,3,ilasp,6,done,0,15,5,18.4,17.2,19.3,,1,4,finished
+minepump_liveness,4,fastlas,8,done,14,7,5,24.4,24.2,25.8,1,2,4,finished
+minepump_liveness,4,ilasp,8,done,11,4,5,8.7,8.4,9.1,,2,4,finished
+pcar,0,fastlas,6,done,9,12,5,27.0,26.1,29.0,1,2,4,finished
+pcar,0,ilasp,6,done,8,11,5,12.4,11.8,42.7,,2,4,finished
+pcar,1,fastlas,6,done,0,21,5,29.1,28.4,30.4,2,1,4,finished
+pcar,1,ilasp,6,done,0,19,5,13.5,13.1,40.6,,1,4,finished
+pcar,2,fastlas,3,done,10,11,5,18.2,17.4,19.3,2,2,5,finished
+pcar,2,ilasp,3,done,16,5,5,13.4,12.5,14.5,,2,5,finished
+pcar,3,fastlas,6,done,14,7,5,30.5,29.4,37.3,2,2,4,finished
+pcar,3,ilasp,6,done,10,9,5,13.2,12.2,13.3,,2,4,finished
+pcar,4,fastlas,7,done,0,21,5,30.3,29.5,32.4,2,1,4,finished
+pcar,4,ilasp,7,done,0,19,5,16.0,15.2,45.9,,1,4,finished
+traffic_single,0,fastlas,7,done,0,21,5,17.0,16.4,17.5,2,1,4,finished
+traffic_single,0,ilasp,7,done,0,15,5,9.1,8.9,39.3,,1,4,finished
+traffic_single,1,fastlas,7,done,18,3,5,23.0,22.0,24.9,1,1,4,finished
+traffic_single,1,ilasp,7,done,12,3,5,9.3,8.6,9.9,,1,4,finished
+traffic_single,2,fastlas,7,done,0,21,5,20.5,19.5,26.1,1,1,5,finished
+traffic_single,2,ilasp,7,done,0,15,5,8.9,8.9,9.1,,1,5,finished
+traffic_single,3,fastlas,7,done,18,3,5,15.4,14.3,15.9,1,1,4,finished
+traffic_single,3,ilasp,7,done,13,2,5,8.0,8.0,8.5,,1,4,finished
+traffic_single,4,fastlas,7,done,0,21,5,21.3,20.9,22.4,2,1,4,finished
+traffic_single,4,ilasp,7,done,0,15,5,8.8,8.8,8.9,,1,4,finished
+traffic_updated,0,fastlas,7,done,0,21,5,17.6,16.9,18.6,2,1,3,finished
+traffic_updated,0,ilasp,7,done,0,16,5,9.5,9.0,9.7,,1,3,finished
+traffic_updated,1,fastlas,9,done,0,21,5,36.0,34.7,38.6,1,1,4,finished
+traffic_updated,1,ilasp,9,done,0,16,5,11.9,11.4,12.0,,1,4,finished
+traffic_updated,2,fastlas,7,done,0,21,5,17.3,16.7,18.1,1,1,4,finished
+traffic_updated,2,ilasp,7,done,0,16,5,9.6,9.3,9.8,,1,4,finished
+traffic_updated,3,fastlas,7,done,0,20,5,24.8,23.3,26.3,2,1,4,finished
+traffic_updated,3,ilasp,7,done,0,21,5,43.7,42.0,46.0,,1,4,finished
+traffic_updated,4,fastlas,7,done,0,21,5,19.4,18.7,19.9,1,1,5,finished
+traffic_updated,4,ilasp,7,done,0,16,5,9.5,9.2,9.9,,1,5,finished

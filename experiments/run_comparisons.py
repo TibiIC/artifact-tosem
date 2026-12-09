@@ -9,9 +9,12 @@ The paper's comparisons, on the outputs of experiments/run_all.sh.
 2. RQ1: every element of Phi_l against every trivial solution of the baseline.
 3. RQ4: every element of Phi_l(t_i) against every element of Phi_l(t_j), same case study and learner.
 4. RQ2, only with --buckworth DIR: Buckworth et al.'s answers, which this artifact does not
-   include (see QUICKSTART.md). DIR/<case>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra.
+   include (see QUICKSTART.md). DIR/<case>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra; answers their tool wrote
+   without finishing its own checks are left out (see finished()). The paper's Phi_b keeps only the answers that
+   are solutions of our problem (QUICKSTART §5); this script compares with every finished answer.
 
-Every comparison runs to a verdict, with no time limit (scripts/compare_roots.py). Results are
+Runs read: run1..run5 (those present), or SPEC_REPAIR_RUNS=<label>,..., or every label in the output
+directory except smoke. Every comparison runs to a verdict, with no time limit (scripts/compare_roots.py). Results are
 appended to results/comparisons.jsonl (resumable: done keys are skipped).
 """
 import argparse
@@ -31,8 +34,21 @@ CODE = os.path.join(ART, "code")
 OUT = os.path.join(CODE, "tests", "test_files", "out")
 RESULTS = os.path.join(ART, "results", "comparisons.jsonl")
 CASES = "amba colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated".split()
-RUNS = [f"run{k}" for k in range(1, 6)]
 BASELINE_RUN = os.environ.get("BASELINE_RUN", "baseline")
+
+
+def run_labels():
+    """The run labels to read: SPEC_REPAIR_RUNS (comma-separated) if set; else run1..run5, those of them that exist;
+    else every label found in the search output directories (rounds run under other SPEC_REPAIR_RUN labels; smoke excluded)."""
+    env = os.environ.get("SPEC_REPAIR_RUNS", "").strip()
+    if env:
+        return [x for x in env.split(",") if x]
+    found = sorted({os.path.basename(d).rsplit("_ogis_", 1)[1] for d in glob.glob(f"{OUT}/case_study_3/*_ogis_*")})
+    paper = [r for r in (f"run{k}" for k in range(1, 6)) if r in found]
+    return paper or [r for r in found if r != "smoke"] or ["run1"]
+
+
+RUNS = run_labels()
 
 
 def run(cmd, timeout):
@@ -56,6 +72,20 @@ def compare(left, right, right_theirs=False):
 def finals(case, t, learner, run):
     tag = "_fastlas" if learner == "fastlas" else ""
     return sorted(glob.glob(f"{OUT}/case_study_3/{case}_trace{t}{tag}_ogis_{run}/preferred_merged_specs/*.spectra"))
+
+
+def finished(answer):
+    """An answer of Buckworth et al.'s tool counts only if the tool finished its own checks: their tool can write
+    final.spectra after its learning timeout without checking it (it then prints "Timeout after ..." and reports
+    realizable=False). Such answers count as unfinished, like a run stopped at the hour, and are left out of Phi_b.
+    Detected by an UNFINISHED file, or "Timeout after" in a *.log, in the answer's directory."""
+    d = os.path.dirname(answer)
+    if os.path.exists(os.path.join(d, "UNFINISHED")):
+        return False
+    for log in glob.glob(os.path.join(d, "*.log")):
+        if "Timeout after" in open(log, errors="replace").read():
+            return False
+    return True
 
 
 def load_done():
@@ -120,7 +150,7 @@ def main() -> int:
         jobs += [(f"rq1|{key}|{a}|{x}", a, x, False) for a in reps for x in trivial]
         if args.buckworth:
             L = "FastLAS" if learner == "fastlas" else "ILASP"
-            theirs = sorted(glob.glob(f"{args.buckworth}/{case}_{t}_{L}*/final.spectra"))
+            theirs = [f for f in sorted(glob.glob(f"{args.buckworth}/{case}_{t}_{L}*/final.spectra")) if finished(f)]
             jobs += [(f"rq2|{key}|{a}|{x}", a, x, True) for a in reps for x in theirs]
     for case, learner in itertools.product(CASES, ("fastlas", "ilasp")):
         for i, j in itertools.combinations(range(5), 2):
