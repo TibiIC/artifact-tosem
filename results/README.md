@@ -20,7 +20,7 @@ first. On the paper's CSVs, `paper_rows.py` reproduces the four tables of Sectio
 | `colorsort_baseline_2026-12-08/` | ColorSort 0, 1, 3, 4 baseline rerun: `baseline.tsv` (time, NumT) and the 396 trivial solutions (`trivial_solutions.tar.gz`) | artifact c80ad7f on the paper's hardware (Punch, 1 core, 48 GB); the R9 runs had stopped them in an old hitting-set search |
 | `fixed_runs.csv` | Section 6.3, per target and run: status, Found, Preferred, Merged, class on guarantees, time to the first solution | the five runs of the 47 published targets, plus ColorSort 0, 1, 3, 4 (trivial start, 8–9 Dec, no solution) |
 | `fixed_targets.csv` | Section 6.3, per target: guarantees the start solution removes or degrades, of how many | the start: spec_0 of the trivial solutions, or the first answer of Buckworth et al. |
-| `cache_off/` | RQ3's caches-off ablation: `per_run.tsv`, `per_search.tsv` (verdict against the caches-on sets, times) | every search that finished with caches on (p1), five runs each with both caches off; the rest (p2) is added when it finishes |
+| `cache_off/` | RQ3's caches-off ablation: `per_run.tsv`, `per_search.tsv` (verdict against the caches-on sets, times) | all 110 searches, five runs each with both caches off (550 runs; 545 equal to the caches-on sets, 5 a subset at the hour, all AMBA trace 4 with ILASP) |
 
 Notes
 - Section 6.3, RQ2 (Buckworth start): each search is compared only with his answers whose assumptions are equivalent to

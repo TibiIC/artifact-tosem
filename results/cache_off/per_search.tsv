@@ -10,13 +10,15 @@ amba	3	ilasp	5	equal:5	0	0	5	0	1478.0	826.1	1.79	0	1478.0
 amba	4	fastlas	5	equal:5	0	0	5	0	1495.9	789.7	1.89	1	1487.0
 amba	4	ilasp	5	subset+cap:5	0	5	5	0	3621.1	2955.6	1.23	0	3621.1
 colorsort	0	fastlas	5	equal:5	0	0	5	0	322.0	302.5	1.06	1	318.9
-colorsort	0	ilasp	1	equal:1	0	1	1	1	3600.4	3600.4	1.00	1	
+colorsort	0	ilasp	5	equal:5	0	5	1	1	3600.4	3600.4	1.00	5	
 colorsort	1	fastlas	5	equal:5	0	0	5	0	401.8	385.5	1.04	1	408.9
+colorsort	1	ilasp	5	equal:5	0	5	1	1	3600.5	3600.4	1.00	5	
 colorsort	2	fastlas	5	equal:5	0	0	5	0	594.6	569.0	1.04	0	594.6
-colorsort	2	ilasp	1	equal:1	0	1	1	1	3600.4	3600.5	1.00	1	
+colorsort	2	ilasp	5	equal:5	0	5	1	1	3600.4	3600.5	1.00	5	
 colorsort	3	fastlas	5	equal:5	0	0	5	0	312.3	300.0	1.04	1	311.2
+colorsort	3	ilasp	5	equal:5	0	5	1	1	3600.5	3600.7	1.00	5	
 colorsort	4	fastlas	5	equal:5	0	0	5	0	1487.6	1477.2	1.01	1	1483.0
-colorsort	4	ilasp	1	equal:1	0	1	1	1	3600.3	3600.4	1.00	1	
+colorsort	4	ilasp	5	equal:5	0	5	1	1	3600.4	3600.4	1.00	5	
 elevator	0	fastlas	5	equal:5	0	0	5	0	24.2	22.9	1.06	1	24.0
 elevator	0	ilasp	5	equal:5	0	0	5	0	11.3	10.6	1.07	0	11.3
 elevator	1	fastlas	5	equal:5	0	0	5	0	20.7	19.0	1.09	0	20.7
@@ -28,12 +30,15 @@ elevator	3	ilasp	5	equal:5	0	0	5	0	11.2	9.9	1.13	1	11.1
 elevator	4	fastlas	5	equal:5	0	0	5	0	25.9	24.9	1.04	0	25.9
 elevator	4	ilasp	5	equal:5	0	0	5	0	11.2	9.9	1.13	1	11.1
 genbuf	0	fastlas	5	equal:5	0	0	5	0	241.8	232.8	1.04	1	239.8
+genbuf	0	ilasp	5	equal:5	0	5	1	1	3600.5	3600.4	1.00	5	
 genbuf	1	fastlas	5	equal:5	0	0	5	0	119.6	114.0	1.05	1	119.4
 genbuf	1	ilasp	5	equal:5	0	0	5	0	980.6	946.0	1.04	1	979.7
 genbuf	2	fastlas	5	equal:5	0	0	5	0	283.7	280.7	1.01	0	283.7
-genbuf	2	ilasp	1	equal:1	0	1	1	1	3600.4	3600.4	1.00	1	
+genbuf	2	ilasp	5	equal:5	0	5	1	1	3600.4	3600.4	1.00	5	
 genbuf	3	fastlas	5	equal:5	0	0	5	0	264.0	262.6	1.01	0	264.0
+genbuf	3	ilasp	5	equal:5	0	5	1	1	3600.4	3600.4	1.00	5	
 genbuf	4	fastlas	5	equal:5	0	0	5	0	238.9	240.3	0.99	1	239.8
+genbuf	4	ilasp	5	equal:5	0	5	1	1	3600.7	3600.4	1.00	5	
 gyro	0	fastlas	5	equal:5	0	0	5	0	38.7	35.9	1.08	1	38.5
 gyro	0	ilasp	5	equal:5	0	0	5	0	24.1	22.9	1.05	1	24.2
 gyro	1	fastlas	5	equal:5	0	0	5	0	64.8	35.9	1.81	0	64.8
@@ -53,6 +58,7 @@ lift	2	ilasp	5	equal:5	0	0	5	0	17.3	14.7	1.18	0	17.3
 lift	3	fastlas	5	equal:5	0	0	5	0	46.3	36.2	1.28	0	46.3
 lift	3	ilasp	5	equal:5	0	0	5	0	17.8	15.7	1.13	1	17.7
 lift	4	fastlas	5	equal:5	0	0	5	0	320.5	334.0	0.96	0	320.5
+lift	4	ilasp	5	equal:5	0	5	5	5	3600.4	3600.4	1.00	5	
 minepump	0	fastlas	5	equal:5	0	0	5	0	21.1	20.0	1.06	1	21.0
 minepump	0	ilasp	5	equal:5	0	0	5	0	10.0	9.8	1.02	0	10.0
 minepump	1	fastlas	5	equal:5	0	0	5	0	37.6	36.9	1.02	1	37.2
