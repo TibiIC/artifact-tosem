@@ -35,9 +35,9 @@ def rows(name):
 
 
 def num(x):
-    """Three significant figures, as in the paper's tables: 847, 24.1, 9.3."""
+    """One decimal, as in the paper's tables: 847.0, 24.1, 9.3."""
     x = float(x)
-    return f"{x:.0f}" if x >= 100 else f"{x:.1f}" if x >= 10 else f"{x:.1f}"
+    return f"{x:.1f}"
 
 
 

@@ -24,7 +24,7 @@ NAMES = {"colorsort": "ColorSort", "genbuf": "GenBuf", "gyro": "Gyro", "lift": "
 
 
 def num(x):
-    return f"{x:.0f}" if x >= 100 else f"{x:.1f}"
+    return f"{x:.1f}"
 
 
 def count(x):

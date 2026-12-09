@@ -22,7 +22,7 @@ STATUS = {"cap": "cap", "rc=1": "OOM", "no solution": "OOM"}
 
 
 def num(x):
-    return f"{x:.0f}" if x >= 100 else f"{x:.1f}"
+    return f"{x:.1f}"
 
 
 def med(xs):
