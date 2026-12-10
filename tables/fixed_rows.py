@@ -89,6 +89,6 @@ for kind in ("trivial", "theirs"):
         else:
             cells = [count(found), count(sum(pref)), count(sum(merg))] + [str(cls[c]) if cls[c] else "" for c in "SBOF"] \
                 + [med_range(times)]
-        out.append(" & ".join([NAMES[case], traces(x[2] for x in keys), "trivial" if kind == "trivial" else "Buckworth", deg]
+        out.append(" & ".join([NAMES[case], traces(x[2] for x in keys), "trivial" if kind == "trivial" else "prior", deg]
                               + cells) + r" \\")
 print("\n".join(out))

@@ -16,7 +16,7 @@ D = sys.argv[1]
 NAMES = {"arbiter": "Arbiter", "colorsort": "ColorSort", "genbuf": "GenBuf", "gyro": "Gyro", "lift": "Lift",
          "minepump": "Minepump", "minepump_liveness": "Minepump Liv", "pcar": "PCar",
          "traffic_single": "Traffic Single"}
-START = {"trivial": "trivial", "theirs": "Buckworth"}
+START = {"trivial": "trivial", "theirs": "prior"}
 STATUS = {"cap": "cap", "rc=1": "OOM", "no solution": "OOM"}
 
 
