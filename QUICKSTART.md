@@ -119,6 +119,7 @@ same original assumption and adds others only when a counterexample requires it.
 | tab:comparisons (Appendix C.3) | `tables/paper_rows.py` | `results/classes.csv`, `trivial_guarantees.csv` |
 | tab:summary_fastlas, tab:summary_ilasp (Section 6.2) | `tables/paper_rows.py` | `classes.csv`, `searches.csv`, `rq4.csv` |
 | fig:learner_times | `tables/plot_times.py` | `results/searches.csv` |
+| 6.2 RQ3: memory peak, learning and realisability shares | `results/posthoc_2026-12-10/rq3/rq3_60.py` (needs the run logs) | `results/rq3_resources.tsv` |
 | tab:guarantee_adaptation (Section 6.3) | `tables/fixed_rows.py` | `results/fixed_runs.csv`, `fixed_targets.csv`, `fixed_baseline.csv` |
 | tab:searches_ga (Appendix C.3) | `tables/fixed_trace_rows.py` | `results/fixed_runs.csv` |
 | tab:comparisons_ga (Appendix C.3) | `tables/fixed_comparison_rows.py` (run from `tables/`) | `results/fixed_runs.csv`, `fixed_baseline.csv`, `fixed_guarantees.csv` |
