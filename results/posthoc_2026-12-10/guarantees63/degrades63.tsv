@@ -1,0 +1,34 @@
+case	trace	start	min	max	total	initial_in_total	n_trivial	start_spec0_published	source
+colorsort	0	trivial	1	9	52	1	69	1 removed, 0 degraded	exp_2026-12-08_fixed_cs/degrades/t0.txt
+colorsort	1	trivial	1	11	52	1	129	1 removed, 0 degraded	exp_2026-12-08_fixed_cs/degrades/t1.txt
+colorsort	2	trivial	1	8	52	1	12	1 removed, 0 degraded	exp_2026-12-08_fixed_cs/degrades/t2_r9_noini.txt
+colorsort	3	trivial	1	9	52	1	69	1 removed, 0 degraded	exp_2026-12-08_fixed_cs/degrades/t3.txt
+colorsort	4	trivial	1	11	52	1	129	1 removed, 0 degraded	exp_2026-12-08_fixed_cs/degrades/t4.txt
+gyro	0	trivial	1	1	8	1	3	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/gyro_trace0
+gyro	1	trivial	1	1	8	1	3	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/gyro_trace1
+gyro	2	trivial	1	1	8	1	3	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/gyro_trace2
+gyro	3	trivial	1	1	8	1	3	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/gyro_trace3
+gyro	4	trivial	1	1	8	1	3	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/gyro_trace4
+lift	1	trivial	1	3	11	1	10	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv cmp_2026-12-02/data/lift544/trivial/lift_trace1
+lift	4	trivial	1	3	11	1	14	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv cmp_2026-12-02/data/lift544/trivial/lift_trace4
+minepump	1	trivial	1	1	3	1	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/minepump_trace1
+minepump	3	trivial	1	1	3	1	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/minepump_trace3
+minepump_liveness	0	trivial	1	1	5	1	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/minepump_liveness_trace0
+minepump_liveness	2	trivial	1	1	5	1	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/minepump_liveness_trace2
+minepump_liveness	4	trivial	1	1	5	1	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/minepump_liveness_trace4
+pcar	0	trivial	1	1	5	0	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/pcar_trace0
+pcar	2	trivial	1	1	5	0	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/pcar_trace2
+pcar	3	trivial	1	1	5	0	2	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/pcar_trace3
+traffic_single	1	trivial	1	1	2	0	1	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/traffic_single_trace1
+traffic_single	3	trivial	1	1	2	0	1	1 removed, 0 degraded	paper_rows_2026-12-04/timing_2026-12-09/triv_keep_all.tsv exp_2026-11-26_r9/SpecRepair/tests/test_files/out/trivial_solutions/2026-11-26/all/traffic_single_trace3
+genbuf	2	buckworth (FastLAS)	5	5	81		1	0 removed, 5 degraded	cmp_626_all/paper_inputs.md:65 (baseline_change of the start)
+gyro	0	buckworth (FastLAS)	2	2	8		1	0 removed, 2 degraded (semantic, sel_theirs.jsonl)	cmp_626_all/paper_inputs.md:66 (baseline_change of the start)
+gyro	1	buckworth (FastLAS)	2	2	8		1	0 removed, 2 degraded (semantic, sel_theirs.jsonl)	cmp_626_all/paper_inputs.md:69 (baseline_change of the start)
+gyro	2	buckworth (FastLAS)	3	3	8		1	0 removed, 3 degraded (semantic, sel_theirs.jsonl)	cmp_626_all/paper_inputs.md:72 (baseline_change of the start)
+gyro	3	buckworth (ILASP)	2	2	8		1	0 removed, 2 degraded (semantic, sel_theirs.jsonl)	cmp_626_all/paper_inputs.md:76 (baseline_change of the start)
+lift	1	buckworth (FastLAS)	2	2	11		1	0 removed, 2 degraded (semantic, sel_lift1.jsonl)	cmp_626_all/paper_inputs.md:80 (baseline_change of the start)
+minepump	3	buckworth (FastLAS)	1	1	3		1	0 removed, 1 degraded	cmp_626_all/paper_inputs.md:87 (baseline_change of the start)
+minepump	3	buckworth (ILASP)	1	1	3		1	0 removed, 1 degraded	cmp_626_all/paper_inputs.md:89 (baseline_change of the start)
+minepump_liveness	2	buckworth (FastLAS)	1	1	5		1	0 removed, 1 degraded	cmp_626_all/paper_inputs.md:93 (baseline_change of the start)
+minepump_liveness	4	buckworth (FastLAS)	2	2	5		1	0 removed, 2 degraded	cmp_626_all/paper_inputs.md:96 (baseline_change of the start)
+minepump_liveness	4	buckworth (ILASP)	1	1	5		1	0 removed, 1 degraded	cmp_626_all/paper_inputs.md:98 (baseline_change of the start)

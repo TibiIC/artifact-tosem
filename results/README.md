@@ -1,26 +1,31 @@
 # results/
 
-The CSVs behind the paper's tables, as of 9 Dec 2026. Regenerate the tables without rerunning anything:
+The CSVs behind the paper's tables, as of 10 Dec 2026. Regenerate the tables without rerunning anything:
 
 ```
-python tables/paper_rows.py results      # tab:summary_fastlas, tab:summary_ilasp, tab:comparisons, tab:searches
+python tables/paper_rows.py results      # tab:summary_fastlas, tab:summary_ilasp (Section 6.2), tab:comparisons, tab:searches (Appendix C.3)
 python tables/fixed_rows.py results      # tab:guarantee_adaptation (Section 6.3)
 python tables/fixed_trace_rows.py results  # tab:searches_ga (Appendix C.3, the searches of Section 6.3)
+(cd tables && python fixed_comparison_rows.py ../results)  # tab:comparisons_ga (Appendix C.3, the solutions of Section 6.3)
 ```
 
 Your own runs write `searches.csv`, `classes.csv` and `rq4.csv` here too (`tables/build_csvs.py`), so keep a copy of these
-first. On the paper's CSVs, `paper_rows.py` reproduces the four tables of Section 6.2 and Appendix C.4 exactly.
+first. On the paper's CSVs, these scripts reproduce the rows of Tables 2–4 and 10–13 exactly.
 
 | File | What | Source (one line) |
 |---|---|---|
 | `searches.csv` | per benchmark and learner: status, Unreal. and Found (medians of the five runs; a search stopped at the hour in run 1 was not run again), search time median/min/max of the five runs, Sets (no longer in the paper), NumT and baseline time | five runs per search at 544f783 (Lift: corrected Lift); baseline R9, except ColorSort 0, 1, 3, 4, rerun on 8 Dec (below) |
 | `classes.csv` | per benchmark and learner: \|Φ_l\|, RQ1 class, \|Φ_b\|, \|Φ_b\| solutions, RQ2 class | exact comparisons (compare_roots, no time limit); RQ2 as in `rq2_phib.csv` |
 | `rq4.csv` | per pair of traces: equivalent / weaker / incomparable | exact comparisons of Φ_l^i against Φ_l^j |
-| `rq2_phib.csv` | per benchmark and learner: answers of Buckworth et al. over their five runs, those their tool finished, \|Φ_b\| (distinct), solutions, RQ2 class | their tool's outputs (not included); unfinished answers (written after its own learning timeout, unchecked) left out; AMBA FastLAS with our guarantee g40 restored in their answers |
-| `buckworth_times.csv` | run times of their tool, per benchmark and learner (runs that ended, status counts, median/min/max) | srun wall time of their whole tool, same machine and limits; data only, their tool is not included |
+| `rq2_phib.csv` | per benchmark and learner: answers of Buckworth et al. over their five runs, those their tool finished, \|Φ_b\| (distinct), solutions, RQ2 class | their tool's outputs (not included); unfinished answers (written after its own learning timeout, unchecked) left out; AMBA: their tool rerun on the corrected input (g40 equivalent under truncated semantics too, `posthoc_2026-12-10/amba_rerun/`) |
+| `buckworth_times.csv` | run times of their tool, per benchmark and learner: runs, runs that answered before its own learning timeout (kept), status counts, median/min/max over the kept runs | srun wall time of their whole tool, same machine and limits; data only, their tool is not included |
 | `colorsort_baseline_2026-12-08/` | ColorSort 0, 1, 3, 4 baseline rerun: `baseline.tsv` (time, NumT) and the 396 trivial solutions (`trivial_solutions.tar.gz`) | artifact c80ad7f on the paper's hardware (Punch, 1 core, 48 GB); the R9 runs had stopped them in an old hitting-set search |
 | `fixed_runs.csv` | Section 6.3, per target and run: status, Found, Preferred, Merged, class on guarantees, time to the first solution | the five runs of the 47 published targets, plus ColorSort 0, 1, 3, 4 (trivial start, 8–9 Dec, no solution) |
 | `fixed_targets.csv` | Section 6.3, per target: guarantees the start solution removes or degrades, of how many | the start: spec_0 of the trivial solutions, or the first answer of Buckworth et al. |
+| `fixed_baseline.csv` | Section 6.3, per benchmark and start: min/max guarantees the baseline solutions remove or degrade (Degrades of Table 4, Baseline of Table 13) | every trivial solution of the benchmark; the start of each learner for Buckworth et al. |
+| `fixed_guarantees.csv` | Section 6.3, per search over Φ_l: range of guarantees a solution removes and keeps only in degraded forms, solutions changing a guarantee no baseline solution changes (Table 13); `*_text` columns count textual changes | merged solutions of the five runs; a guarantee that keeps its original formula among its forms is not degraded |
+| `trivial_guarantees.csv` | Section 6.2, per benchmark: whether every trivial solution keeps all guarantees (Guarantees of Table 11) | the published trivial solutions |
+| `posthoc_2026-12-10/` | the scripts and outputs behind the four files above, the AMBA rerun of their tool, the bottleneck of the searches stopped at the hour, and the durations of the final steps | read-only analyses of the published runs (paths refer to our cluster) |
 | `cache_off/` | RQ3's caches-off ablation: `per_run.tsv`, `per_search.tsv` (verdict against the caches-on sets, times) | all 110 searches, five runs each with both caches off (550 runs; 545 equal to the caches-on sets, 5 a subset at the hour, all AMBA trace 4 with ILASP) |
 
 Notes

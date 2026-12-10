@@ -7,7 +7,7 @@ pinned to the version the paper's runs used.
 
 | Component | Version | Source | Licence | Used for |
 |---|---|---|---|---|
-| Spectra CLI (SYNTECH, Tel Aviv University) | `spectra-cli.jar` at commit db4ec41 (sha256 checked) | github.com/SpectraSynthesizer/spectra-cli | BSD-3-Clause | realisability, parsing, counter-strategies |
+| Spectra CLI (SYNTECH, Tel Aviv University) | `spectra-cli.jar` at commit db4ec41 (sha256 checked; the same commit as upstream 5e75317, renamed by a later history rewrite; built 13 July 2022) | github.com/SpectraSynthesizer/spectra-cli | BSD-3-Clause | realisability, parsing, counter-strategies |
 | Spectra extensions: unrealisable cores (Punch) | spectra-ext at 0b8d774 (May 2023), `tau.smlab.syntech.cores` | github.com/SpectraSynthesizer/spectra-ext | BSD-3-Clause | unrealisable cores |
 | Spectra synthesiser: ddmin minimisers | spectra-synt at 2a6ac94, `tau.smlab.syntech.checks.ddmin` | github.com/SpectraSynthesizer/spectra-synt | BSD-3-Clause | core minimisation |
 | clingo (Potassco) | 5.7.1 | github.com/potassco/clingo | MIT | ASP solving |

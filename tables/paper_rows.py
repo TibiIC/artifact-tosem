@@ -9,8 +9,9 @@ Reads, in <csv dir>:
                 better or equivalent, overshoot, failure, or empty when one side returned nothing)
   rq4.csv       case,learner,trace_i,trace_j,class   (class: equivalent, weaker, incomparable; one row per trace pair)
   searches.csv  case,trace,learner,states,status,unreal,found,runs,time_median,time_min,time_max,sets,numt,baseline_secs,baseline_status
-and, if present, buckworth_times.csv (case,trace,learner,runs_finished,status_counts,time_median,...: the run times of
-the tool of Buckworth et al., which this artifact does not include; without it, those two columns of tab:searches are --).
+  trivial_guarantees.csv  case,trace,numt,keep_all_guarantees,n_removing   (Guarantees of tab:comparisons)
+and, if present, buckworth_times.csv (case,trace,learner,runs,runs_kept,status_counts,time_median,...: the run times of
+the tool of Buckworth et al., which this artifact does not include; without it, those columns of tab:searches are --).
 
 The summary tables count, per case study, the traces in each class of Section 6.1.4, with two columns for the
 traces that have no comparison: Phi_l = {} (our search returned no learned solution) and Phi_x = {} (the other
@@ -101,42 +102,50 @@ for l, lname in LEARNERS:
         + [f"{t4[k]}/{n4}" for k in RQ4]
     out += [" & ".join(cells) + r" \\", ""]
 
-# 2. tab:comparisons
+# 2. tab:comparisons (Appendix C.3, Table 11): Guarantees of the trivial solutions, then RQ1 and RQ2 per learner
+TG = {(r["case"], int(r["trace"])): r["keep_all_guarantees"] for r in rows("trivial_guarantees.csv")}
+GUAR = {"all": "kept", "none": "removed", "--": "--", "": "--"}
 out += ["% tab:comparisons"]
 for case, cname in CASES:
     for t in range(5):
-        cells = [f"{cname} {t}"]
+        cells = [f"{cname} {t}", GUAR[TG[(case, t)]]]
         for l, _ in LEARNERS:
             r = cls[(case, t, l)]
-            cells += [r["phi_l"] or "0", r["rq1"] or "--", r["phi_b"] or "0", r["rq2"] or "--"]
+            cells += [r["rq1"] or "--", r["rq2"] or "--"]
         out.append(" & ".join(cells) + r" \\")
     out.append(r"\addlinespace[1pt]")
 
-# 3. tab:searches
+# 3. tab:searches (Appendix C.3, Table 10): Found and Time of every tool
 BW = {(r["case"], int(r["trace"]), r["learner"]): r for r in rows("buckworth_times.csv")} \
     if os.path.exists(f"{D}/buckworth_times.csv") else {}
 
 
-def bw_cell(case, t, l):
-    """Median time of the runs of their tool that ended, else cap (all stopped at the hour) or OOM; -- without data."""
+def bw_cells(case, t, l):
+    """Found: distinct solutions among their answers before its own learning timeout, over the five runs (classes.csv);
+    Time: median over the runs that answered before that timeout, else OOM (every run out of memory) or cap."""
+    found = cls[(case, t, l)]["phi_b_solutions"]
     r = BW.get((case, t, l))
     if r is None:
-        return "--"
-    if int(r["runs_finished"]):
-        return num(r["time_median"])
-    return "OOM" if r["status_counts"].startswith("oom") else "cap"
+        return ["--", "--"]
+    if int(r["runs_kept"]):
+        time = num(r["time_median"])
+    else:
+        time = "OOM" if r["status_counts"] == f'oom={r["runs"]}' else "cap"
+    return [found if found not in ("", "0") else "--", time]
+
+
+def ours(r):
+    """Found (median of the five runs; -- for none) and the median search time, or cap/OOM."""
+    time = num(r["time_median"]) if r["status"] == "done" else r["status"]
+    return [r["found"] if r["found"] not in ("", "0") else "--", time]
 
 
 out += ["", "% tab:searches"]
 for case, cname in CASES:
     for t in range(5):
         f, i = srch[(case, t, "fastlas")], srch[(case, t, "ilasp")]
-        def part(r, with_sets):
-            time = f"{num(r['time_median'])} [{num(r['time_min'])}, {num(r['time_max'])}]" if r["time_median"] else "--"
-            cells = [r["status"], r["unreal"] or "--", r["found"] or "0", time]
-            return cells + ([r["sets"] or "--"] if with_sets else [])
         base = [f["numt"] or "--", f["baseline_secs"] if f["baseline_status"] == "finished" else "cap"]
-        theirs = [bw_cell(case, t, l) for l, _ in LEARNERS]
-        out.append(" & ".join([f"{cname} {t}", f["states"]] + part(f, False) + part(i, False) + base + theirs) + r" \\")
+        theirs = bw_cells(case, t, "fastlas") + bw_cells(case, t, "ilasp")
+        out.append(" & ".join([f"{cname} {t}", f["states"]] + ours(f) + ours(i) + base + theirs) + r" \\")
     out.append(r"\midrule")
 print("\n".join(out))

@@ -1,0 +1,1109 @@
+{
+ "amba|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "amba|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/amba_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/amba_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/amba_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/amba_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/amba_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "colorsort|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep1/colorsort_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep2/colorsort_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep4/colorsort_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "colorsort|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep1/colorsort_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep2/colorsort_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep4/colorsort_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "colorsort|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep1/colorsort_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep2/colorsort_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep4/colorsort_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "colorsort|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep1/colorsort_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep2/colorsort_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep4/colorsort_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "colorsort|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep1/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep2/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep2/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep4/colorsort_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "elevator|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/elevator_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/elevator_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/elevator_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/elevator_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/elevator_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "genbuf|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/genbuf_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/genbuf_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep1/genbuf_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep2/genbuf_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep3/genbuf_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r11_rep4/genbuf_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "gyro|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/gyro_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/gyro_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/gyro_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/gyro_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/gyro_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "minepump_liveness|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/minepump_liveness_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/minepump_liveness_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/minepump_liveness_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/minepump_liveness_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/minepump_liveness_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "pcar|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/pcar_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/pcar_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/pcar_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/pcar_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/pcar_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_single|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_single_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_single_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_single_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_single_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_single_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace0_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace0_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace1_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace1_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace2_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace2_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace3_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace3_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace4_fastlas_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "traffic_updated|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in/traffic_updated_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep1/traffic_updated_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep2/traffic_updated_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep3/traffic_updated_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_2026-12-02/data/final_in_r12_rep4/traffic_updated_trace4_ogis_2026-12-01/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ]
+}

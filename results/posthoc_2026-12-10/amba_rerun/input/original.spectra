@@ -1,0 +1,227 @@
+module amba_ahb_realizable_amba_ahb_3
+
+sys boolean btq_state_1_s0;
+sys boolean btq_state_1_s1;
+sys boolean btq_state_2_s0;
+sys boolean btq_state_2_s1;
+sys boolean btq_state_3_s0;
+sys boolean btq_state_3_s1;
+sys boolean btq_state_4_s0;
+sys boolean btq_state_4_s1;
+sys boolean btq_state_5_s0;
+sys boolean btq_state_5_s1;
+sys boolean btq_state_6_s0;
+sys boolean btq_state_6_s1;
+sys boolean decide;
+env boolean hburst_burst4;
+env boolean hburst_single;
+env boolean hbusreq_0;
+env boolean hbusreq_1;
+env boolean hbusreq_2;
+sys boolean hgrant_0;
+sys boolean hgrant_1;
+sys boolean hgrant_2;
+env boolean hlock_0;
+env boolean hlock_1;
+env boolean hlock_2;
+sys boolean hmaster_val0;
+sys boolean hmaster_val1;
+sys boolean hmastlock;
+env boolean hready;
+sys boolean hrcnt_val0;
+sys boolean hrcnt_val1;
+sys boolean hrcnt_val2;
+sys boolean hrcnt_val3;
+sys boolean locked;
+sys boolean start;
+
+
+assumption -- a10_0
+	G((!hburst_burst4&!hburst_single&hmaster_val0&hmastlock)->F((next(!hbusreq_0))));
+
+assumption -- a10_1
+	G((!hburst_burst4&!hburst_single&hmaster_val1&hmastlock)->F((next(!hbusreq_1))));
+
+assumption -- a10_2
+	G((!hburst_burst4&!hburst_single&!hmaster_val0&!hmaster_val1&hmastlock)->F((next(!hbusreq_2))));
+
+assumption -- a20
+	GF(hready=true);
+
+assumption -- a30
+	G((hbusreq_0&hbusreq_1&hbusreq_2)|(hbusreq_0&hbusreq_1&!hlock_2)|(hbusreq_0&hbusreq_2&!hlock_1)|(hbusreq_0&!hlock_1&!hlock_2)|(hbusreq_1&hbusreq_2&!hlock_0)|(hbusreq_1&!hlock_0&!hlock_2)|(hbusreq_2&!hlock_0&!hlock_1)|(!hlock_0&!hlock_1&!hlock_2));
+
+guarantee -- g10
+	G((hready=false->next(start=false)));
+
+guarantee -- g20_0_monitor_init
+	btq_state_1_s0=true;
+
+guarantee -- g20_0_monitor_safety
+	G((!btq_state_1_s0&next(!btq_state_1_s0)&!btq_state_1_s1&next(!btq_state_1_s1))|(btq_state_1_s0&next(btq_state_1_s0)&hburst_burst4&hbusreq_0)|(btq_state_1_s0&next(btq_state_1_s0)&hburst_single&hbusreq_0)|(btq_state_1_s0&next(btq_state_1_s0)&!hbusreq_0&next(!start))|(btq_state_1_s0&next(btq_state_1_s0)&hbusreq_0&!hmaster_val0)|(btq_state_1_s0&next(btq_state_1_s0)&hbusreq_0&!hmastlock)|(btq_state_1_s0&next(btq_state_1_s0)&hbusreq_0&!start)|(next(btq_state_1_s0)&btq_state_1_s1&!hbusreq_0&next(!start))|(btq_state_1_s1&next(btq_state_1_s1)&hbusreq_0&next(!start))|(next(!btq_state_1_s0)&btq_state_1_s1&next(!btq_state_1_s1)&next(start))|(btq_state_1_s0&next(btq_state_1_s0)&hburst_burst4&!hbusreq_0&next(start))|(btq_state_1_s0&next(btq_state_1_s0)&hburst_single&!hbusreq_0&next(start))|(btq_state_1_s0&next(btq_state_1_s0)&!hbusreq_0&!hmaster_val0&next(start))|(btq_state_1_s0&next(btq_state_1_s0)&!hbusreq_0&!hmastlock&next(start))|(btq_state_1_s0&next(btq_state_1_s0)&!hbusreq_0&!start&next(start))|(btq_state_1_s0&next(btq_state_1_s0)&!hburst_burst4&!hburst_single&hmaster_val0&hmastlock&start&next(start))|(btq_state_1_s0&next(btq_state_1_s1)&!hburst_burst4&!hburst_single&hbusreq_0&hmaster_val0&hmastlock&start&next(!start)));
+
+guarantee -- g20_0_monitor_justice
+	GF((btq_state_1_s0=true|btq_state_1_s1=true));
+
+guarantee -- g20_1_monitor_init
+	btq_state_2_s0=true;
+
+guarantee -- g20_1_monitor_safety
+	G((!btq_state_2_s0&next(!btq_state_2_s0)&!btq_state_2_s1&next(!btq_state_2_s1))|(btq_state_2_s0&next(btq_state_2_s0)&hburst_burst4&hbusreq_1)|(btq_state_2_s0&next(btq_state_2_s0)&hburst_single&hbusreq_1)|(btq_state_2_s0&next(btq_state_2_s0)&!hbusreq_1&next(!start))|(btq_state_2_s0&next(btq_state_2_s0)&hbusreq_1&!hmaster_val1)|(btq_state_2_s0&next(btq_state_2_s0)&hbusreq_1&!hmastlock)|(btq_state_2_s0&next(btq_state_2_s0)&hbusreq_1&!start)|(next(btq_state_2_s0)&btq_state_2_s1&!hbusreq_1&next(!start))|(btq_state_2_s1&next(btq_state_2_s1)&hbusreq_1&next(!start))|(next(!btq_state_2_s0)&btq_state_2_s1&next(!btq_state_2_s1)&next(start))|(btq_state_2_s0&next(btq_state_2_s0)&hburst_burst4&!hbusreq_1&next(start))|(btq_state_2_s0&next(btq_state_2_s0)&hburst_single&!hbusreq_1&next(start))|(btq_state_2_s0&next(btq_state_2_s0)&!hbusreq_1&!hmaster_val1&next(start))|(btq_state_2_s0&next(btq_state_2_s0)&!hbusreq_1&!hmastlock&next(start))|(btq_state_2_s0&next(btq_state_2_s0)&!hbusreq_1&!start&next(start))|(btq_state_2_s0&next(btq_state_2_s0)&!hburst_burst4&!hburst_single&hmaster_val1&hmastlock&start&next(start))|(btq_state_2_s0&next(btq_state_2_s1)&!hburst_burst4&!hburst_single&hbusreq_1&hmaster_val1&hmastlock&start&next(!start)));
+
+guarantee -- g20_1_monitor_justice
+	GF((btq_state_2_s0=true|btq_state_2_s1=true));
+
+guarantee -- g20_2_monitor_init
+	btq_state_3_s0=true;
+
+guarantee -- g20_2_monitor_safety
+	G((!btq_state_3_s0&next(!btq_state_3_s0)&!btq_state_3_s1&next(!btq_state_3_s1))|(btq_state_3_s0&next(btq_state_3_s0)&hburst_burst4&hbusreq_2)|(btq_state_3_s0&next(btq_state_3_s0)&hburst_single&hbusreq_2)|(btq_state_3_s0&next(btq_state_3_s0)&!hbusreq_2&next(!start))|(btq_state_3_s0&next(btq_state_3_s0)&hbusreq_2&hmaster_val0)|(btq_state_3_s0&next(btq_state_3_s0)&hbusreq_2&hmaster_val1)|(btq_state_3_s0&next(btq_state_3_s0)&hbusreq_2&!hmastlock)|(btq_state_3_s0&next(btq_state_3_s0)&hbusreq_2&!start)|(next(btq_state_3_s0)&btq_state_3_s1&!hbusreq_2&next(!start))|(btq_state_3_s1&next(btq_state_3_s1)&hbusreq_2&next(!start))|(next(!btq_state_3_s0)&btq_state_3_s1&next(!btq_state_3_s1)&next(start))|(btq_state_3_s0&next(btq_state_3_s0)&hburst_burst4&!hbusreq_2&next(start))|(btq_state_3_s0&next(btq_state_3_s0)&hburst_single&!hbusreq_2&next(start))|(btq_state_3_s0&next(btq_state_3_s0)&!hbusreq_2&hmaster_val0&next(start))|(btq_state_3_s0&next(btq_state_3_s0)&!hbusreq_2&hmaster_val1&next(start))|(btq_state_3_s0&next(btq_state_3_s0)&!hbusreq_2&!hmastlock&next(start))|(btq_state_3_s0&next(btq_state_3_s0)&!hbusreq_2&!start&next(start))|(btq_state_3_s0&next(btq_state_3_s0)&!hburst_burst4&!hburst_single&!hmaster_val0&!hmaster_val1&hmastlock&start&next(start))|(btq_state_3_s0&next(btq_state_3_s1)&!hburst_burst4&!hburst_single&hbusreq_2&!hmaster_val0&!hmaster_val1&hmastlock&start&next(!start)));
+
+guarantee -- g20_2_monitor_justice
+	GF((btq_state_3_s0=true|btq_state_3_s1=true));
+
+guarantee -- g30_monitor_init
+	btq_state_4_s0=true;
+
+guarantee -- g30_monitor_safety
+	G((!btq_state_4_s0&next(!btq_state_4_s0)&!btq_state_4_s1&next(!btq_state_4_s1))|(btq_state_4_s0&next(btq_state_4_s0)&!hburst_burst4&next(hrcnt_val0))|(btq_state_4_s0&next(btq_state_4_s0)&!hburst_burst4&next(hrcnt_val1))|(btq_state_4_s0&next(btq_state_4_s0)&!hburst_burst4&next(hrcnt_val2))|(btq_state_4_s0&next(btq_state_4_s0)&!hburst_burst4&next(hrcnt_val3))|(btq_state_4_s0&next(btq_state_4_s0)&!hmastlock&next(hrcnt_val0))|(btq_state_4_s0&next(btq_state_4_s0)&!hmastlock&next(hrcnt_val1))|(btq_state_4_s0&next(btq_state_4_s0)&!hmastlock&next(hrcnt_val2))|(btq_state_4_s0&next(btq_state_4_s0)&!hmastlock&next(hrcnt_val3))|(btq_state_4_s0&next(btq_state_4_s0)&next(hrcnt_val0)&!start)|(btq_state_4_s0&next(btq_state_4_s0)&next(hrcnt_val1)&!start)|(btq_state_4_s0&next(btq_state_4_s0)&next(hrcnt_val2)&!start)|(btq_state_4_s0&next(btq_state_4_s0)&next(hrcnt_val3)&!start)|(next(!btq_state_4_s0)&btq_state_4_s1&next(!btq_state_4_s1)&next(start))|(btq_state_4_s1&next(btq_state_4_s1)&next(hrcnt_val0)&next(!start))|(btq_state_4_s1&next(btq_state_4_s1)&next(hrcnt_val1)&next(!start))|(btq_state_4_s1&next(btq_state_4_s1)&next(hrcnt_val2)&next(!start))|(btq_state_4_s1&next(btq_state_4_s1)&next(hrcnt_val3)&next(!start))|(btq_state_4_s0&next(btq_state_4_s0)&hburst_burst4&hmastlock&start&next(start))|(btq_state_4_s0&next(btq_state_4_s1)&hburst_burst4&hmastlock&next(hrcnt_val0)&start&next(!start))|(btq_state_4_s0&next(btq_state_4_s1)&hburst_burst4&hmastlock&next(hrcnt_val1)&start&next(!start))|(btq_state_4_s0&next(btq_state_4_s1)&hburst_burst4&hmastlock&next(hrcnt_val2)&start&next(!start))|(btq_state_4_s0&next(btq_state_4_s1)&hburst_burst4&hmastlock&next(hrcnt_val3)&start&next(!start))|(btq_state_4_s0&next(btq_state_4_s0)&next(!hrcnt_val0)&next(!hrcnt_val1)&next(!hrcnt_val2)&next(!hrcnt_val3)&next(!start))|(next(btq_state_4_s0)&btq_state_4_s1&next(!hrcnt_val0)&next(!hrcnt_val1)&next(!hrcnt_val2)&next(!hrcnt_val3)&next(!start))|(btq_state_4_s0&next(btq_state_4_s0)&!hburst_burst4&next(!hrcnt_val0)&next(!hrcnt_val1)&next(!hrcnt_val2)&next(!hrcnt_val3)&next(start))|(btq_state_4_s0&next(btq_state_4_s0)&!hmastlock&next(!hrcnt_val0)&next(!hrcnt_val1)&next(!hrcnt_val2)&next(!hrcnt_val3)&next(start))|(btq_state_4_s0&next(btq_state_4_s0)&next(!hrcnt_val0)&next(!hrcnt_val1)&next(!hrcnt_val2)&next(!hrcnt_val3)&!start&next(start)));
+
+guarantee -- g30_monitor_justice
+	GF((btq_state_4_s0=true|btq_state_4_s1=true));
+
+guarantee -- g40
+	G((!hready)|(!hgrant_0&!hgrant_1&hgrant_2&next(!hmaster_val0)&next(!hmaster_val1))|(!hgrant_0&hgrant_1&!hgrant_2&next(!hmaster_val0)&next(hmaster_val1))|(hgrant_0&!hgrant_1&!hgrant_2&next(hmaster_val0)&next(!hmaster_val1))|(hgrant_0&hgrant_1&!hgrant_2&next(hmaster_val0)&next(hmaster_val1))|(!hgrant_0&!hgrant_1&!hgrant_2&next(hmaster_val0)&next(!hmaster_val0)&next(!hmaster_val1))|(!hgrant_0&!hgrant_1&!hgrant_2&next(!hmaster_val0)&next(hmaster_val1)&next(!hmaster_val1))|(!hgrant_0&hgrant_1&hgrant_2&next(!hmaster_val0)&next(hmaster_val1)&next(!hmaster_val1))|(hgrant_0&!hgrant_1&hgrant_2&next(hmaster_val0)&next(!hmaster_val0)&next(!hmaster_val1))|(hgrant_0&hgrant_1&hgrant_2&next(hmaster_val0)&next(!hmaster_val0)&next(hmaster_val1)&next(!hmaster_val1)));
+
+guarantee -- g50
+	G((hready)->(next(!hmastlock)&!locked)|(next(hmastlock)&locked));
+
+guarantee -- g60
+	G((next(start))|(!hmaster_val0&next(!hmaster_val0)&!hmaster_val1&next(!hmaster_val1))|(!hmaster_val0&next(!hmaster_val0)&hmaster_val1&next(hmaster_val1))|(hmaster_val0&next(hmaster_val0)&!hmaster_val1&next(!hmaster_val1))|(hmaster_val0&next(hmaster_val0)&hmaster_val1&next(hmaster_val1)));
+
+guarantee -- g64
+	G((next(!start))->(!hmastlock&next(!hmastlock))|(hmastlock&next(hmastlock)));
+
+guarantee -- g70
+	G((!decide)|(next(!hgrant_0)&next(!hgrant_1)&next(!hgrant_2))|(!hlock_0&!hlock_1&!hlock_2&next(!locked))|(next(!hgrant_2)&!hlock_0&!hlock_1&next(!locked))|(next(!hgrant_1)&!hlock_0&!hlock_2&next(!locked))|(next(!hgrant_1)&next(!hgrant_2)&!hlock_0&next(!locked))|(hlock_0&hlock_1&hlock_2&next(locked))|(next(!hgrant_2)&hlock_0&hlock_1&next(locked))|(next(!hgrant_1)&hlock_0&hlock_2&next(locked))|(next(!hgrant_1)&next(!hgrant_2)&hlock_0&next(locked))|(next(!hgrant_0)&!hlock_1&!hlock_2&next(!locked))|(next(!hgrant_0)&next(!hgrant_2)&!hlock_1&next(!locked))|(next(!hgrant_0)&hlock_1&hlock_2&next(locked))|(next(!hgrant_0)&next(!hgrant_2)&hlock_1&next(locked))|(next(!hgrant_0)&next(!hgrant_1)&!hlock_2&next(!locked))|(next(!hgrant_0)&next(!hgrant_1)&hlock_2&next(locked)));
+
+guarantee -- g80
+	G((decide)|(!hgrant_0&next(!hgrant_0)&!hgrant_1&next(!hgrant_1)&!hgrant_2&next(!hgrant_2))|(!hgrant_0&next(!hgrant_0)&!hgrant_1&next(!hgrant_1)&hgrant_2&next(hgrant_2))|(!hgrant_0&next(!hgrant_0)&hgrant_1&next(hgrant_1)&!hgrant_2&next(!hgrant_2))|(!hgrant_0&next(!hgrant_0)&hgrant_1&next(hgrant_1)&hgrant_2&next(hgrant_2))|(hgrant_0&next(hgrant_0)&!hgrant_1&next(!hgrant_1)&!hgrant_2&next(!hgrant_2))|(hgrant_0&next(hgrant_0)&!hgrant_1&next(!hgrant_1)&hgrant_2&next(hgrant_2))|(hgrant_0&next(hgrant_0)&hgrant_1&next(hgrant_1)&!hgrant_2&next(!hgrant_2))|(hgrant_0&next(hgrant_0)&hgrant_1&next(hgrant_1)&hgrant_2&next(hgrant_2)));
+
+guarantee -- g84
+	G((!decide)->(!locked&next(!locked))|(locked&next(locked)));
+
+guarantee -- g90_0
+	G((hbusreq_0)->F((!hbusreq_0)|(hmaster_val0)));
+
+guarantee -- g90_1
+	G((hbusreq_1)->F((!hbusreq_1)|(hmaster_val1)));
+
+guarantee -- g90_2_monitor_init
+	btq_state_5_s0=true;
+
+guarantee -- g90_2_monitor_safety
+	G((!btq_state_5_s0&next(!btq_state_5_s0)&!btq_state_5_s1&next(!btq_state_5_s1))|(btq_state_5_s0&next(btq_state_5_s1)&!hbusreq_1&!hgrant_1)|(btq_state_5_s0&next(btq_state_5_s0)&!hbusreq_1&hgrant_1)|(btq_state_5_s0&next(btq_state_5_s0)&hbusreq_1&!hgrant_1)|(btq_state_5_s0&next(btq_state_5_s0)&hbusreq_1&hgrant_1)|(btq_state_5_s1&next(btq_state_5_s1)&!hbusreq_1&!hgrant_1)|(next(btq_state_5_s0)&btq_state_5_s1&hbusreq_1&!hgrant_1)|(next(!btq_state_5_s0)&btq_state_5_s1&next(!btq_state_5_s1)&hgrant_1));
+
+guarantee -- g90_2_monitor_justice
+	GF((btq_state_5_s0=true|btq_state_5_s1=true));
+
+guarantee -- g90_2
+	G((hbusreq_2)->F((!hbusreq_2)|(!hmaster_val0&!hmaster_val1)));
+
+guarantee -- g100_2_monitor_init
+	btq_state_6_s0=true;
+
+guarantee -- g100_2_monitor_safety
+	G((!btq_state_6_s0&next(!btq_state_6_s0)&!btq_state_6_s1&next(!btq_state_6_s1))|(btq_state_6_s0&next(btq_state_6_s1)&!hbusreq_2&!hgrant_2)|(btq_state_6_s0&next(btq_state_6_s0)&!hbusreq_2&hgrant_2)|(btq_state_6_s0&next(btq_state_6_s0)&hbusreq_2&!hgrant_2)|(btq_state_6_s0&next(btq_state_6_s0)&hbusreq_2&hgrant_2)|(btq_state_6_s1&next(btq_state_6_s1)&!hbusreq_2&!hgrant_2)|(next(btq_state_6_s0)&btq_state_6_s1&hbusreq_2&!hgrant_2)|(next(!btq_state_6_s0)&btq_state_6_s1&next(!btq_state_6_s1)&hgrant_2));
+
+guarantee -- g100_2_monitor_justice
+	GF((btq_state_6_s0=true|btq_state_6_s1=true));
+
+guarantee -- g110
+	(hgrant_1=false&hgrant_2=false);
+
+assumption -- a40
+	(((hbusreq_0=false&hlock_0=false)&(hbusreq_1=false&hlock_1=false))&(hbusreq_2=false&hlock_2=false));
+
+guarantee -- gar_anon_1
+	hrcnt_val0=true;
+
+guarantee -- gar_anon_2
+	G(((((hmastlock=true&hburst_burst4=true)&start=true)&hready=false)->next(hrcnt_val0=true)));
+
+guarantee -- gar_anon_3
+	G(((((hmastlock=true&hburst_burst4=true)&start=true)&hready=true)->next(hrcnt_val1=true)));
+
+guarantee -- gar_anon_4
+	G((!hburst_burst4&hready&hrcnt_val0)|(!hburst_burst4&hready&hrcnt_val1)|(!hburst_burst4&hready&hrcnt_val2)|(!hburst_burst4&hready&hrcnt_val3)|(!hmastlock&hready&hrcnt_val0)|(!hmastlock&hready&hrcnt_val1)|(!hmastlock&hready&hrcnt_val2)|(!hmastlock&hready&hrcnt_val3)|(hready&hrcnt_val0&!start)|(hready&hrcnt_val1&!start)|(hready&hrcnt_val2&!start)|(hready&hrcnt_val3&!start)->(hrcnt_val0&next(hrcnt_val1))|(hrcnt_val1&next(hrcnt_val2))|(hrcnt_val2&next(hrcnt_val3))|(next(!hrcnt_val0)&next(!hrcnt_val1)&next(!hrcnt_val2)&hrcnt_val3&next(!hrcnt_val3)));
+
+guarantee -- gar_anon_5
+	G((!hburst_burst4&hready&!hrcnt_val0&!hrcnt_val1&!hrcnt_val2&!hrcnt_val3)|(!hmastlock&hready&!hrcnt_val0&!hrcnt_val1&!hrcnt_val2&!hrcnt_val3)|(hready&!hrcnt_val0&!hrcnt_val1&!hrcnt_val2&!hrcnt_val3&!start)->(next(!hrcnt_val0)&next(!hrcnt_val1)&next(!hrcnt_val2)&next(!hrcnt_val3)));
+
+guarantee -- gar_anon_6
+	G((!hburst_burst4&!hready)|(!hmastlock&!hready)|(!hready&!start)->(hrcnt_val0&next(hrcnt_val0))|(hrcnt_val1&next(hrcnt_val1))|(hrcnt_val2&next(hrcnt_val2))|(hrcnt_val3&next(hrcnt_val3))|(!hrcnt_val0&next(!hrcnt_val0)&!hrcnt_val1&next(!hrcnt_val1)&!hrcnt_val2&next(!hrcnt_val2)&!hrcnt_val3&next(!hrcnt_val3)));
+
+guarantee -- gar_anon_7
+	decide=true;
+
+guarantee -- gar_anon_8
+	start=true;
+
+guarantee -- gar_anon_9
+	locked=false;
+
+guarantee -- gar_anon_10
+	hmaster_val0=true;
+
+guarantee -- gar_anon_11
+	hmastlock=false;
+
+guarantee -- gar_anon_12
+	hgrant_0=true;
+
+assumption -- asm_anon_1
+	hready=false;
+
+assumption -- hburst_mutual_exclusion
+	G((!hburst_burst4)|(!hburst_single));
+
+guarantee -- hmaster_mutual_exclusion
+	G((!hmaster_val0)|(!hmaster_val1));
+
+guarantee -- hready_counter_mutual_exclusion_1
+	G((!hrcnt_val0)|(!hrcnt_val1));
+
+guarantee -- hready_counter_mutual_exclusion_2
+	G((!hrcnt_val0)|(!hrcnt_val2));
+
+guarantee -- hready_counter_mutual_exclusion_3
+	G((!hrcnt_val0)|(!hrcnt_val3));
+
+guarantee -- hready_counter_mutual_exclusion_4
+	G((!hrcnt_val1)|(!hrcnt_val2));
+
+guarantee -- hready_counter_mutual_exclusion_5
+	G((!hrcnt_val1)|(!hrcnt_val3));
+
+guarantee -- hready_counter_mutual_exclusion_6
+	G((!hrcnt_val2)|(!hrcnt_val3));
+
+guarantee -- btq_state_1_mutual_exclusion
+	G((!btq_state_1_s0)|(!btq_state_1_s1));
+
+guarantee -- btq_state_2_mutual_exclusion
+	G((!btq_state_2_s0)|(!btq_state_2_s1));
+
+guarantee -- btq_state_3_mutual_exclusion
+	G((!btq_state_3_s0)|(!btq_state_3_s1));
+
+guarantee -- btq_state_4_mutual_exclusion
+	G((!btq_state_4_s0)|(!btq_state_4_s1));
+
+guarantee -- btq_state_5_mutual_exclusion
+	G((!btq_state_5_s0)|(!btq_state_5_s1));
+
+guarantee -- btq_state_6_mutual_exclusion
+	G((!btq_state_6_s0)|(!btq_state_6_s1));
+
