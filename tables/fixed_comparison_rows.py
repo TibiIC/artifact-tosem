@@ -14,7 +14,7 @@ import csv, sys
 from fixed_trace_rows import NAMES, START, runs_by_search, search_keys
 
 D = sys.argv[1]
-CLASS = {"S": "success", "B": "better or eq.", "O": "overshoot", "F": "failure", "--": "--"}
+CLASS = {"S": "S", "B": "B", "O": "O", "F": "F", "--": "--"}
 
 
 def rng(a, b):
