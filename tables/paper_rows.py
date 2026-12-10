@@ -147,5 +147,5 @@ for case, cname in CASES:
         base = [f["numt"] or "--", f["baseline_secs"] if f["baseline_status"] == "finished" else "cap"]
         theirs = bw_cells(case, t, "fastlas") + bw_cells(case, t, "ilasp")
         out.append(" & ".join([f"{cname} {t}", f["states"]] + ours(f) + ours(i) + base + theirs) + r" \\")
-    out.append(r"\midrule")
+    out.append(r"\addlinespace[1pt]")
 print("\n".join(out))
