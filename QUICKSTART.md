@@ -15,7 +15,7 @@ artifact-tosem/
 ├── Dockerfile            builds every dependency from its official source
 ├── requirements.txt      Python packages, pinned
 ├── code/                 our implementation (spec_repair/, main/), its entry points (scripts/, tests/test_main/),
-│   └── input-files/case-studies/spectra/case_study_3/   the 11 specifications and 55 violation traces
+│   └── input-files/case-studies/spectra/case_study_3/   the 12 specifications and 60 violation traces (Arbiter: its assumption strengthened to G(a), Appendix C.1)
 ├── java/                 our Java classes for Spectra (compiled at build time)
 ├── experiments/          run scripts: smoke test, one search, baseline, final step, everything, comparisons, adapt,
 │                         and Section 6.3 (run_fixed.sh, run_all_fixed.sh, fixed_targets.tsv, smoke_test_fixed.sh)
