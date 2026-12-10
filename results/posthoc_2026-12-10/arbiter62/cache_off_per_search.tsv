@@ -1,0 +1,11 @@
+case	trace	learner	off_runs	off_verdicts	off_caps	on_runs	on_caps	median_off_s	median_on_s	off_over_on
+arbiter	0	fastlas	5	equal:5	0	5	0	22.7	22.4	1.01
+arbiter	1	fastlas	5	equal:5	0	5	0	25.6	24.7	1.04
+arbiter	2	fastlas	5	equal:5	0	5	0	29.0	28.6	1.01
+arbiter	3	fastlas	5	equal:5	0	5	0	23.6	23.2	1.02
+arbiter	4	fastlas	5	equal:5	0	5	0	20.9	19.9	1.05
+arbiter	0	ilasp	5	equal:5	0	5	0	10.8	11.1	0.97
+arbiter	1	ilasp	5	equal:5	0	5	0	10.3	9.9	1.04
+arbiter	2	ilasp	5	equal:5	0	5	0	9.7	9.3	1.04
+arbiter	3	ilasp	5	equal:5	0	5	0	10.0	9.7	1.03
+arbiter	4	ilasp	5	equal:5	0	5	0	9.5	9.5	1.00

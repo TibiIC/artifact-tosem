@@ -1,0 +1,179 @@
+% tab:summary_fastlas
+AMBA & 5 &  &  &  &  &  &  &  &  & 5 & $778\pm46$ & 0 & 0 & 10 \\
+Arbiter & 5 &  &  &  &  & 3 &  &  & 2 &  & $23.8\pm3.2$ & 0 & 0 & 10 \\
+ColorSort & 1 &  &  &  & 4 &  &  &  & 2 & 3 & $607\pm499$ & 0 & 0 & 10 \\
+Elevator & 5 &  &  &  &  & 5 &  &  &  &  & $21.7\pm2.6$ & 0 & 0 & 10 \\
+GenBuf &  &  &  &  & 5 & 1 &  &  & 1 & 3 & $226\pm65$ & 0 & 0 & 10 \\
+Gyro & 5 &  &  &  &  & 1 &  &  & 4 &  & $37.3\pm1.6$ & 1 & 2 & 7 \\
+Lift & 5 &  &  &  &  & 2 &  &  & 3 &  & $103\pm130$ & 0 & 0 & 10 \\
+Minepump & 5 &  &  &  &  & 5 &  &  &  &  & $27.0\pm12.2$ & 0 & 0 & 10 \\
+Minepump Liv & 5 &  &  &  &  & 5 &  &  &  &  & $27.2\pm8.5$ & 3 & 0 & 7 \\
+PCar & 5 &  &  &  &  & 3 &  &  & 2 &  & $27.0\pm5.1$ & 0 & 0 & 10 \\
+Traffic Single & 5 &  &  &  &  & 4 &  &  & 1 &  & $19.4\pm3.1$ & 0 & 0 & 10 \\
+Traffic Updated & 5 &  &  &  &  & 5 &  &  &  &  & $23.0\pm7.9$ & 0 & 0 & 10 \\
+\midrule
+Total & 51/51 &  &  &  & 9/60 & 34/49 &  &  & 15/49 & 11/60 & $160\pm284$ & 4/120 & 2/120 & 114/120 \\
+
+% tab:summary_ilasp
+AMBA & 5 &  &  &  &  &  &  &  &  & 5 & $1238\pm960$ & 0 & 0 & 10 \\
+Arbiter & 5 &  &  &  &  & 4 &  &  & 1 &  & $9.9\pm0.7$ & 1 & 1 & 8 \\
+ColorSort &  &  &  &  & 5 &  &  &  &  & 5 & -- & -- & -- & -- \\
+Elevator & 5 &  &  &  &  & 3 &  &  & 2 &  & $9.9\pm0.4$ & 0 & 0 & 10 \\
+GenBuf &  &  &  &  & 5 &  &  &  &  & 5 & 946 & -- & -- & -- \\
+Gyro & 5 &  &  &  &  & 4 &  &  & 1 &  & $22.6\pm0.5$ & 3 & 0 & 7 \\
+Lift & 4 &  &  &  & 1 & 2 &  &  & 1 & 2 & $49.3\pm68.1$ & 0 & 0 & 6 \\
+Minepump & 5 &  &  &  &  & 5 &  &  &  &  & $24.8\pm33.1$ & 0 & 0 & 10 \\
+Minepump Liv & 5 &  &  &  &  & 4 &  &  & 1 &  & $35.7\pm55.3$ & 3 & 0 & 7 \\
+PCar & 5 &  &  &  &  & 3 &  &  & 2 &  & $13.7\pm1.4$ & 0 & 0 & 10 \\
+Traffic Single & 5 &  &  &  &  & 5 &  &  &  &  & $8.8\pm0.5$ & 0 & 0 & 10 \\
+Traffic Updated & 5 &  &  &  &  & 5 &  &  &  &  & $16.8\pm15.1$ & 0 & 0 & 10 \\
+\midrule
+Total & 49/49 &  &  &  & 11/60 & 35/43 &  &  & 8/43 & 17/60 & $161\pm474$ & 7/96 & 1/96 & 88/96 \\
+
+% tab:comparisons
+AMBA 0 & 1 & success & 1 & -- & 1 & success & 0 & -- \\
+AMBA 1 & 2 & success & 1 & -- & 1 & success & 0 & -- \\
+AMBA 2 & 2 & success & 1 & -- & 1 & success & 0 & -- \\
+AMBA 3 & 3 & success & 1 & -- & 1 & success & 0 & -- \\
+AMBA 4 & 2 & success & 1 & -- & 1 & success & 0 & -- \\
+\addlinespace[1pt]
+Arbiter 0 & 1 & success & 1 & success & 1 & success & 2 & failure \\
+Arbiter 1 & 1 & success & 2 & failure & 1 & success & 1 & success \\
+Arbiter 2 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Arbiter 3 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Arbiter 4 & 1 & success & 1 & failure & 1 & success & 1 & success \\
+\addlinespace[1pt]
+ColorSort 0 & 2 & -- & 1 & failure & 0 & -- & 0 & -- \\
+ColorSort 1 & 2 & -- & 1 & failure & 0 & -- & 0 & -- \\
+ColorSort 2 & 1 & success & 0 & -- & 0 & -- & 0 & -- \\
+ColorSort 3 & 1 & -- & 0 & -- & 0 & -- & 0 & -- \\
+ColorSort 4 & 3 & -- & 0 & -- & 0 & -- & 0 & -- \\
+\addlinespace[1pt]
+Elevator 0 & 2 & success & 1 & success & 1 & success & 1 & success \\
+Elevator 1 & 1 & success & 1 & success & 1 & success & 1 & failure \\
+Elevator 2 & 1 & success & 1 & success & 1 & success & 1 & failure \\
+Elevator 3 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Elevator 4 & 1 & success & 1 & success & 1 & success & 1 & success \\
+\addlinespace[1pt]
+GenBuf 0 & 3 & -- & 0 & -- & 0 & -- & 0 & -- \\
+GenBuf 1 & 3 & -- & 0 & -- & 1 & -- & 0 & -- \\
+GenBuf 2 & 3 & -- & 5 & success & 0 & -- & 0 & -- \\
+GenBuf 3 & 3 & -- & 2 & failure & 0 & -- & 0 & -- \\
+GenBuf 4 & 2 & -- & 0 & -- & 0 & -- & 0 & -- \\
+\addlinespace[1pt]
+Gyro 0 & 1 & success & 2 & failure & 1 & success & 3 & failure \\
+Gyro 1 & 1 & success & 4 & failure & 1 & success & 2 & success \\
+Gyro 2 & 1 & success & 4 & success & 1 & success & 2 & success \\
+Gyro 3 & 1 & success & 2 & failure & 1 & success & 4 & success \\
+Gyro 4 & 1 & success & 3 & failure & 1 & success & 2 & success \\
+\addlinespace[1pt]
+Lift 0 & 1 & success & 1 & success & 1 & success & 1 & failure \\
+Lift 1 & 2 & success & 4 & failure & 1 & success & 1 & -- \\
+Lift 2 & 1 & success & 1 & failure & 1 & success & 1 & success \\
+Lift 3 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Lift 4 & 1 & success & 3 & failure & 0 & -- & 0 & -- \\
+\addlinespace[1pt]
+Minepump 0 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Minepump 1 & 1 & success & 2 & success & 1 & success & 1 & success \\
+Minepump 2 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Minepump 3 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Minepump 4 & 1 & success & 1 & success & 1 & success & 1 & success \\
+\addlinespace[1pt]
+Minepump Liv 0 & 1 & success & 3 & success & 1 & success & 4 & failure \\
+Minepump Liv 1 & 1 & success & 3 & success & 1 & success & 1 & success \\
+Minepump Liv 2 & 1 & success & 5 & success & 1 & success & 1 & success \\
+Minepump Liv 3 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Minepump Liv 4 & 1 & success & 5 & success & 1 & success & 3 & success \\
+\addlinespace[1pt]
+PCar 0 & 1 & success & 1 & success & 1 & success & 1 & success \\
+PCar 1 & 1 & success & 1 & success & 1 & success & 1 & success \\
+PCar 2 & 2 & success & 3 & success & 1 & success & 2 & failure \\
+PCar 3 & 1 & success & 4 & failure & 1 & success & 1 & failure \\
+PCar 4 & 2 & success & 1 & failure & 1 & success & 1 & success \\
+\addlinespace[1pt]
+Traffic Single 0 & 2 & success & 1 & success & 1 & success & 1 & success \\
+Traffic Single 1 & 1 & success & 1 & failure & 1 & success & 1 & success \\
+Traffic Single 2 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Traffic Single 3 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Traffic Single 4 & 1 & success & 1 & success & 1 & success & 1 & success \\
+\addlinespace[1pt]
+Traffic Updated 0 & 2 & success & 1 & success & 1 & success & 1 & success \\
+Traffic Updated 1 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Traffic Updated 2 & 1 & success & 1 & success & 1 & success & 1 & success \\
+Traffic Updated 3 & 2 & success & 1 & success & 1 & success & 1 & success \\
+Traffic Updated 4 & 1 & success & 1 & success & 1 & success & 1 & success \\
+\addlinespace[1pt]
+
+% tab:searches
+AMBA 0 & 6 & done & 0 & 21 & 700 [637, 759] & 1 & done & 0 & 21 & 791 [730, 836] & 1 & 24 \\
+AMBA 1 & 6 & done & 0 & 21 & 821 [793, 876] & 2 & done & 0 & 21 & 791 [681, 838] & 1 & 35 \\
+AMBA 2 & 6 & done & 0 & 21 & 786 [686, 873] & 2 & done & 0 & 21 & 828 [791, 902] & 1 & 36 \\
+AMBA 3 & 6 & done & 0 & 21 & 794 [737, 852] & 3 & done & 0 & 21 & 826 [728, 949] & 1 & 35 \\
+AMBA 4 & 6 & done & 0 & 21 & 790 [784, 879] & 2 & done & 0 & 21 & 2956 [2715, 3078] & 1 & 22 \\
+\midrule
+Arbiter 0 & 6 & done & 11 & 10 & 22.4 [21.7, 22.6] & 1 & done & 10 & 6 & 11.1 [10.0, 45.6] & 2 & 8.3 \\
+Arbiter 1 & 6 & done & 12 & 9 & 24.7 [24.4, 25.3] & 1 & done & 11 & 5 & 9.9 [9.6, 10.0] & 2 & 4.6 \\
+Arbiter 2 & 6 & done & 9 & 12 & 28.6 [27.9, 33.6] & 1 & done & 9 & 7 & 9.3 [9.2, 10.7] & 2 & 4.4 \\
+Arbiter 3 & 6 & done & 11 & 10 & 23.2 [22.6, 23.6] & 1 & done & 9 & 7 & 9.7 [9.2, 9.9] & 2 & 6.1 \\
+Arbiter 4 & 6 & done & 13 & 8 & 19.9 [19.8, 37.4] & 1 & done & 10 & 6 & 9.5 [9.0, 10.0] & 2 & 4.6 \\
+\midrule
+ColorSort 0 & 5 & done & 15 & 6 & 302 [298, 339] & 2 & cap & 0 & 0 & -- & -- & cap \\
+ColorSort 1 & 5 & done & 19 & 2 & 386 [377, 434] & 2 & cap & 0 & 0 & -- & -- & cap \\
+ColorSort 2 & 4 & done & 19 & 2 & 569 [537, 613] & 1 & cap & 0 & 0 & -- & 12 & 109 \\
+ColorSort 3 & 6 & done & 16 & 5 & 300 [292, 309] & 1 & cap & 0 & 0 & -- & -- & cap \\
+ColorSort 4 & 5 & done & 21 & 1 & 1477 [382, 1609] & 3 & cap & 0 & 0 & -- & -- & cap \\
+\midrule
+Elevator 0 & 7 & done & 0 & 21 & 22.9 [21.7, 53.7] & 2 & done & 0 & 16 & 10.6 [10.1, 10.7] & 1 & 3 \\
+Elevator 1 & 7 & done & 0 & 21 & 19.0 [18.8, 19.7] & 1 & done & 0 & 16 & 9.8 [9.4, 10.3] & 1 & 4 \\
+Elevator 2 & 6 & done & 0 & 21 & 22.4 [20.5, 51.0] & 1 & done & 0 & 16 & 9.5 [9.1, 9.7] & 1 & 3 \\
+Elevator 3 & 7 & done & 0 & 21 & 19.1 [18.8, 19.6] & 1 & done & 0 & 16 & 9.9 [9.6, 10.5] & 1 & 4 \\
+Elevator 4 & 6 & done & 0 & 21 & 24.9 [23.4, 52.3] & 1 & done & 0 & 16 & 9.9 [9.4, 10.1] & 1 & 3 \\
+\midrule
+GenBuf 0 & 7 & done & 21 & 1 & 233 [224, 373] & 3 & cap & 0 & 0 & -- & -- & cap \\
+GenBuf 1 & 7 & done & 16 & 5 & 114 [112, 147] & 3 & done & 18 & 3 & 946 [930, 962] & -- & cap \\
+GenBuf 2 & 7 & done & 21 & 1 & 281 [273, 328] & 3 & cap & 0 & 0 & -- & -- & cap \\
+GenBuf 3 & 7 & done & 21 & 1 & 263 [259, 300] & 3 & cap & 0 & 0 & -- & -- & cap \\
+GenBuf 4 & 7 & done & 21 & 1 & 240 [233, 243] & 2 & cap & 0 & 0 & -- & -- & cap \\
+\midrule
+Gyro 0 & 7 & done & 13 & 8 & 35.9 [34.9, 39.0] & 2 & done & 12 & 5 & 22.9 [21.9, 28.3] & 3 & 7 \\
+Gyro 1 & 7 & done & 15 & 6 & 35.9 [35.4, 37.0] & 1 & done & 13 & 4 & 21.7 [21.2, 45.2] & 3 & 6 \\
+Gyro 2 & 7 & done & 12 & 9 & 39.5 [38.2, 41.3] & 1 & done & 11 & 6 & 22.9 [22.0, 36.7] & 3 & 6 \\
+Gyro 3 & 7 & done & 12 & 9 & 37.0 [35.8, 38.2] & 2 & done & 12 & 5 & 22.8 [22.3, 23.3] & 3 & 7 \\
+Gyro 4 & 7 & done & 11 & 10 & 38.2 [37.2, 40.2] & 2 & done & 12 & 5 & 22.6 [22.0, 23.1] & 3 & 6 \\
+\midrule
+Lift 0 & 7 & done & 0 & 21 & 24.1 [22.9, 99.9] & 1 & done & 0 & 18 & 15.5 [13.3, 101] & 1 & 7 \\
+Lift 1 & 7 & done & 20 & 1 & 45.1 [40.1, 52.2] & 2 & done & 21 & 1 & 151 [133, 168] & 10 & 7 \\
+Lift 2 & 9 & done & 0 & 21 & 77.8 [69.2, 83.2] & 1 & done & 0 & 18 & 14.7 [14.4, 16.8] & 1 & 3 \\
+Lift 3 & 7 & done & 0 & 21 & 36.2 [32.7, 37.9] & 2 & done & 0 & 18 & 15.7 [15.5, 32.4] & 1 & 3 \\
+Lift 4 & 12 & done & 18 & 1 & 334 [303, 348] & 1 & cap & 0 & 0 & -- & 14 & 6 \\
+\midrule
+Minepump 0 & 11 & done & 0 & 19 & 20.0 [18.9, 21.0] & 1 & done & 0 & 12 & 9.8 [9.4, 18.4] & 1 & 4 \\
+Minepump 1 & 7 & done & 21 & 1 & 36.9 [36.0, 80.4] & 1 & done & 14 & 1 & 13.4 [13.0, 37.9] & 2 & 4 \\
+Minepump 2 & 7 & done & 0 & 19 & 17.1 [16.2, 17.8] & 1 & done & 0 & 12 & 8.0 [7.8, 8.5] & 1 & 4 \\
+Minepump 3 & 7 & done & 17 & 1 & 43.2 [40.7, 67.3] & 1 & done & 20 & 1 & 83.9 [77.9, 86.2] & 2 & 4 \\
+Minepump 4 & 10 & done & 0 & 19 & 17.6 [16.9, 18.6] & 1 & done & 0 & 12 & 8.8 [8.4, 9.1] & 1 & 4 \\
+\midrule
+Minepump Liv 0 & 7 & done & 14 & 7 & 19.6 [18.9, 20.0] & 1 & done & 11 & 4 & 8.5 [8.1, 8.7] & 2 & 4 \\
+Minepump Liv 1 & 9 & done & 0 & 18 & 41.6 [38.7, 43.0] & 2 & done & 0 & 15 & 134 [120, 158] & 1 & 5 \\
+Minepump Liv 2 & 7 & done & 14 & 7 & 27.5 [26.9, 28.7] & 1 & done & 11 & 4 & 8.7 [8.7, 8.8] & 2 & 4 \\
+Minepump Liv 3 & 6 & done & 0 & 20 & 22.9 [20.6, 25.8] & 2 & done & 0 & 15 & 18.4 [17.2, 19.3] & 1 & 4 \\
+Minepump Liv 4 & 8 & done & 14 & 7 & 24.4 [24.2, 25.8] & 1 & done & 11 & 4 & 8.7 [8.4, 9.1] & 2 & 4 \\
+\midrule
+PCar 0 & 6 & done & 9 & 12 & 27.0 [26.1, 29.0] & 1 & done & 8 & 11 & 12.4 [11.8, 42.7] & 2 & 4 \\
+PCar 1 & 6 & done & 0 & 21 & 29.1 [28.4, 30.4] & 2 & done & 0 & 19 & 13.5 [13.1, 40.6] & 1 & 4 \\
+PCar 2 & 3 & done & 10 & 11 & 18.2 [17.4, 19.3] & 2 & done & 16 & 5 & 13.4 [12.5, 14.5] & 2 & 5 \\
+PCar 3 & 6 & done & 14 & 7 & 30.5 [29.4, 37.3] & 2 & done & 10 & 9 & 13.2 [12.2, 13.3] & 2 & 4 \\
+PCar 4 & 7 & done & 0 & 21 & 30.3 [29.5, 32.4] & 2 & done & 0 & 19 & 16.0 [15.2, 45.9] & 1 & 4 \\
+\midrule
+Traffic Single 0 & 7 & done & 0 & 21 & 17.0 [16.4, 17.5] & 2 & done & 0 & 15 & 9.1 [8.9, 39.3] & 1 & 4 \\
+Traffic Single 1 & 7 & done & 18 & 3 & 23.0 [22.0, 24.9] & 1 & done & 12 & 3 & 9.3 [8.6, 9.9] & 1 & 4 \\
+Traffic Single 2 & 7 & done & 0 & 21 & 20.5 [19.5, 26.1] & 1 & done & 0 & 15 & 8.9 [8.9, 9.1] & 1 & 5 \\
+Traffic Single 3 & 7 & done & 18 & 3 & 15.4 [14.3, 15.9] & 1 & done & 13 & 2 & 8.0 [8.0, 8.5] & 1 & 4 \\
+Traffic Single 4 & 7 & done & 0 & 21 & 21.3 [20.9, 22.4] & 2 & done & 0 & 15 & 8.8 [8.8, 8.9] & 1 & 4 \\
+\midrule
+Traffic Updated 0 & 7 & done & 0 & 21 & 17.6 [16.9, 18.6] & 2 & done & 0 & 16 & 9.5 [9.0, 9.7] & 1 & 3 \\
+Traffic Updated 1 & 9 & done & 0 & 21 & 36.0 [34.7, 38.6] & 1 & done & 0 & 16 & 11.9 [11.4, 12.0] & 1 & 4 \\
+Traffic Updated 2 & 7 & done & 0 & 21 & 17.3 [16.7, 18.1] & 1 & done & 0 & 16 & 9.6 [9.3, 9.8] & 1 & 4 \\
+Traffic Updated 3 & 7 & done & 0 & 20 & 24.8 [23.3, 26.3] & 2 & done & 0 & 21 & 43.7 [42.0, 46.0] & 1 & 4 \\
+Traffic Updated 4 & 7 & done & 0 & 21 & 19.4 [18.7, 19.9] & 1 & done & 0 & 16 & 9.5 [9.2, 9.9] & 1 & 5 \\
+\midrule

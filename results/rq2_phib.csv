@@ -109,3 +109,13 @@ traffic_updated,3,fastlas,5,5,1,1,success,published
 traffic_updated,3,ilasp,5,5,1,1,success,published
 traffic_updated,4,fastlas,5,5,1,1,success,published
 traffic_updated,4,ilasp,5,5,1,1,success,published
+arbiter,0,fastlas,5,5,1,1,success,arbiter_2026-12-10
+arbiter,0,ilasp,5,5,2,2,failure,arbiter_2026-12-10
+arbiter,1,fastlas,5,5,2,2,failure,arbiter_2026-12-10
+arbiter,1,ilasp,5,5,1,1,success,arbiter_2026-12-10
+arbiter,2,fastlas,5,5,1,1,success,arbiter_2026-12-10
+arbiter,2,ilasp,5,5,1,1,success,arbiter_2026-12-10
+arbiter,3,fastlas,5,5,1,1,success,arbiter_2026-12-10
+arbiter,3,ilasp,5,5,1,1,success,arbiter_2026-12-10
+arbiter,4,fastlas,5,5,1,1,failure,arbiter_2026-12-10
+arbiter,4,ilasp,5,5,1,1,success,arbiter_2026-12-10

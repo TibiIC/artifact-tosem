@@ -23,7 +23,7 @@ import csv, statistics, sys
 from collections import Counter, defaultdict
 
 D = sys.argv[1]
-CASES = [("amba", "AMBA"), ("colorsort", "ColorSort"), ("elevator", "Elevator"), ("genbuf", "GenBuf"),
+CASES = [("amba", "AMBA"), ("arbiter", "Arbiter"), ("colorsort", "ColorSort"), ("elevator", "Elevator"), ("genbuf", "GenBuf"),
          ("gyro", "Gyro"), ("lift", "Lift"), ("minepump", "Minepump"), ("minepump_liveness", "Minepump Liv"),
          ("pcar", "PCar"), ("traffic_single", "Traffic Single"), ("traffic_updated", "Traffic Updated")]
 LEARNERS = [("fastlas", "FastLAS"), ("ilasp", "ILASP")]

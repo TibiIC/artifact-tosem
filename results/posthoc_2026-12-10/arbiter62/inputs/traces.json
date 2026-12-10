@@ -1,0 +1,195 @@
+{
+  "case_study": "arbiter",
+  "spec_sha256": "80e0faf0f17c93ca0b6af7dcc48c58d66ef6e702e61f58bee28021293c6e4824",
+  "candidate_targets": [
+    "a_always"
+  ],
+  "provenance": {
+    "commit": "544f7836ed7f6ec9b91997197fe8cceb2e561ce1",
+    "uncommitted_changes": " M input-files/case-studies/spectra/case_study_2/arbiter/original.spectra (the strong spec, case_study_1/arbiter/strong.spectra, sha256 80e0faf0f17c93ca0b6af7dcc48c58d66ef6e702e61f58bee28021293c6e4824, substituted for the GF(a) source, Tibi 9 Dec; added by hand after generation, because the script records git status only for the generator and itself, scripts/generate_case_study_3.py:61; the file as generated is traces.json.as_generated)",
+    "generator": "spec_repair/diagnosis/controller_trace_generation.py",
+    "generator_blob": "1461806d8d26e97e409a6e1232ec258d49f71a72",
+    "script": "scripts/generate_case_study_3.py",
+    "script_blob": "5e0d5a8432061e68aba36b8aa610c9a6cbd01dde",
+    "clingo": "clingo version 5.7.1",
+    "java": "openjdk version \"23.0.2\" 2025-01-21",
+    "spectra_cli_jar_sha256": "a1d39f80536af75197c5aa155e17f56f0cfd249a49a47834167fb3dfec3d215b",
+    "spectra_executor_jar_sha256": "b9e36ad25ba9f8ee01d93104a97fb3f37f6e7105fbda77cee852f988998b402b",
+    "python": "3.10.11",
+    "host": "gpu27",
+    "limits": {
+      "MAX_PLAN_HORIZON": 6,
+      "MAX_REPLANS": 5,
+      "ASP_MODELS_PER_STEP": 8
+    },
+    "host_note": "a DoC lab machine (gpu27), not dipper as for the other 55 traces; clingo, Java and Python as recorded, the same versions"
+  },
+  "traces": [
+    {
+      "trace": 0,
+      "seed": 0,
+      "target": "a_always",
+      "preferred_target": "a_always",
+      "target_order": [
+        "a_always"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "a_always"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "a_always"
+      ],
+      "steps": 6,
+      "sha256": "af4921091a5b7509a83e395c327d773afcbccbc26a023fa88fc440e3bfa7c95e",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 1,
+      "seed": 1,
+      "target": "a_always",
+      "preferred_target": "a_always",
+      "target_order": [
+        "a_always"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "a_always"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "a_always"
+      ],
+      "steps": 6,
+      "sha256": "64a0f8befba9dd32c6e12d44ba6b3426ebe3524383c18f47f1228878b47c90f4",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 2,
+      "seed": 2,
+      "target": "a_always",
+      "preferred_target": "a_always",
+      "target_order": [
+        "a_always"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "a_always"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "a_always"
+      ],
+      "steps": 6,
+      "sha256": "b1a9bf007ea8309c35cce0641d811cbb48c1f5a56932382a489acfa3da41b0c9",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 3,
+      "seed": 3,
+      "target": "a_always",
+      "preferred_target": "a_always",
+      "target_order": [
+        "a_always"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "a_always"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "a_always"
+      ],
+      "steps": 6,
+      "sha256": "635c218256af0bd83f29506b75e87dd527f6073d5a8cf407952d1db7829aee0f",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    },
+    {
+      "trace": 4,
+      "seed": 4,
+      "target": "a_always",
+      "preferred_target": "a_always",
+      "target_order": [
+        "a_always"
+      ],
+      "fallbacks_tried": [],
+      "episodes_for_target": [
+        {
+          "targets": [
+            "a_always"
+          ],
+          "prefix_steps": 5,
+          "plan_requests": 1,
+          "outcome": "trace"
+        }
+      ],
+      "episode": 1,
+      "prefix_steps": 5,
+      "plan_requests": 1,
+      "violated": [
+        "a_always"
+      ],
+      "steps": 6,
+      "sha256": "34f301be362fec68f46927d0cbda17ad1e4d3fafad7ebe24ec19da4ce5af16f6",
+      "compliant_steps": 5,
+      "max_random_steps": 40,
+      "max_random_steps_used": false,
+      "attempts": 25,
+      "max_targets": 1
+    }
+  ],
+  "not_generated": []
+}

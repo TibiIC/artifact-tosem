@@ -1,0 +1,61 @@
+case_study,trace,seed,target,violated,steps,compliant_steps,max_random_steps,attempts,max_targets,trace_sha256
+amba,0,0,a30,a30,6,5,40,25,1,b520657507b0a15a
+amba,1,1,hburst_mutual_exclusion,hburst_mutual_exclusion,6,5,40,25,1,5c2c35e6f14ff9a6
+amba,2,2,hburst_mutual_exclusion,hburst_mutual_exclusion,6,5,40,25,1,e357c2fb2c44d4a7
+amba,3,3,hburst_mutual_exclusion,hburst_mutual_exclusion,6,5,40,25,1,74920bee06e6f92a
+amba,4,4,a30,a30 hburst_mutual_exclusion,6,5,40,25,1,a01cd7a8e65aa816
+arbiter,0,0,a_always,a_always,6,5,40,25,1,af4921091a5b7509
+arbiter,1,1,a_always,a_always,6,5,40,25,1,64a0f8befba9dd32
+arbiter,2,2,a_always,a_always,6,5,40,25,1,b1a9bf007ea8309c
+arbiter,3,3,a_always,a_always,6,5,40,25,1,635c218256af0bd8
+arbiter,4,4,a_always,a_always,6,5,40,25,1,34f301be362fec68
+colorsort,0,0,color_mutual_exclusion_1,color_mutual_exclusion_1 color_mutual_exclusion_2 color_mutual_exclusion_3 color_mutual_exclusion_5 color_mutual_exclusion_6 color_mutual_exclusion_8 detect_mutual_exclusion_9,5,5,40,25,1,d3a1939c71354a66
+colorsort,1,1,color_mutual_exclusion_1,color_mutual_exclusion_1 color_mutual_exclusion_2 color_mutual_exclusion_3 color_mutual_exclusion_5 color_mutual_exclusion_6 color_mutual_exclusion_8 detect_mutual_exclusion_10 detect_mutual_exclusion_3 detect_mutual_exclusion_4,5,5,40,25,1,8201778c441f18da
+colorsort,2,2,color_mutual_exclusion_10,color_mutual_exclusion_1 color_mutual_exclusion_10 color_mutual_exclusion_2 color_mutual_exclusion_3 color_mutual_exclusion_4 color_mutual_exclusion_5 color_mutual_exclusion_6 color_mutual_exclusion_7 color_mutual_exclusion_8 color_mutual_exclusion_9 detect_mutual_exclusion_1 detect_mutual_exclusion_10 detect_mutual_exclusion_2 detect_mutual_exclusion_3 detect_mutual_exclusion_4 detect_mutual_exclusion_5 detect_mutual_exclusion_6 detect_mutual_exclusion_7 detect_mutual_exclusion_8 detect_mutual_exclusion_9,4,5,40,25,1,75a261a34e20f938
+colorsort,3,3,color_mutual_exclusion_2,color_mutual_exclusion_2 color_mutual_exclusion_3 color_mutual_exclusion_8 detect_mutual_exclusion_4,6,5,40,25,1,ee47a6ff8c749195
+colorsort,4,4,color_mutual_exclusion_3,color_mutual_exclusion_1 color_mutual_exclusion_2 color_mutual_exclusion_3 color_mutual_exclusion_5 color_mutual_exclusion_6 color_mutual_exclusion_8 detect_mutual_exclusion_10 detect_mutual_exclusion_3 detect_mutual_exclusion_4,5,5,40,25,1,16d039fb65f70375
+elevator,0,0,floor_mutual_exclusion,floor_mutual_exclusion,7,5,40,25,1,4a34133a6a04d543
+elevator,1,1,stopped_implies_floor_known,stopped_implies_floor_known,7,5,40,25,1,a69545a48536c484
+elevator,2,2,floor_mutual_exclusion,floor_mutual_exclusion,6,5,40,25,1,38d08f8f33c5f5e0
+elevator,3,3,floor_mutual_exclusion,floor_mutual_exclusion,7,5,40,25,1,83715d751e852f48
+elevator,4,4,floor_mutual_exclusion,floor_mutual_exclusion,6,5,40,25,1,bcbc365607d1f51d
+genbuf,0,0,unnamed_assumption_10,unnamed_assumption_10 unnamed_assumption_26,7,5,40,25,1,c1401960fc0f9be1
+genbuf,1,1,unnamed_assumption_12,unnamed_assumption_12 unnamed_assumption_26,7,5,40,25,1,a3f4a57a29b21d04
+genbuf,2,2,unnamed_assumption_12,unnamed_assumption_12 unnamed_assumption_26,7,5,40,25,1,154870df4705b2d4
+genbuf,3,3,unnamed_assumption_14,unnamed_assumption_14 unnamed_assumption_26,7,5,40,25,1,663a602a4e125f44
+genbuf,4,4,unnamed_assumption_14,unnamed_assumption_14 unnamed_assumption_26,7,5,40,25,1,bb62a777499d79a8
+gyro,0,0,ready_stays_ready,ready_stays_ready,7,5,40,25,1,640f7829a8f159dd
+gyro,1,1,ready_stays_ready,ready_stays_ready,7,5,40,25,1,70428ec3b4cbdd16
+gyro,2,2,ready_stays_ready,ready_stays_ready,7,5,40,25,1,e91ef373d177f005
+gyro,3,3,ready_stays_ready,ready_stays_ready,7,5,40,25,1,b7afd34c2fb72305
+gyro,4,4,ready_stays_ready,ready_stays_ready,7,5,40,25,1,5626f3a7e8c32260
+lift,0,0,button1_off_at_floor1,button1_off_at_floor1,7,5,40,25,1,7e87680be5844af9
+lift,1,1,button1_stays_on,button1_stays_on button2_off_at_floor2,7,5,40,25,1,9788c39221005cca
+lift,2,2,button2_off_at_floor2,button2_off_at_floor2,9,5,40,25,1,c0651c8cd3bf074d
+lift,3,3,button2_stays_on,button2_stays_on,7,5,40,25,1,61f3c199f4ac3ca1
+lift,4,4,button3_off_at_floor3,button1_stays_on button2_stays_on button3_off_at_floor3,12,5,40,25,1,59d3249b6c71715d
+minepump,0,0,assumption1_1,assumption1_1,11,5,40,25,1,30b71c0145f513b8
+minepump,1,1,assumption2_1,assumption2_1,7,5,40,25,1,95d9c9545f4373dd
+minepump,2,2,assumption1_1,assumption1_1,7,5,40,25,1,c9bb3f55c67d9a04
+minepump,3,3,assumption2_1,assumption1_1 assumption2_1,7,5,40,25,1,386263ffc233d00d
+minepump,4,4,assumption1_1,assumption1_1,10,5,40,25,1,303c36e968ef2e86
+minepump_liveness,0,0,assumption1_1,assumption1_1,7,5,40,25,1,2da64eceda4a732f
+minepump_liveness,1,1,assumption3_1,assumption3_1,9,5,40,25,1,9d8a93f6a702b767
+minepump_liveness,2,2,assumption1_1,assumption1_1,7,5,40,25,1,dc7a00edafe5ee29
+minepump_liveness,3,3,assumption3_1,assumption3_1,6,5,40,25,1,c06c87f4dfcf59c8
+minepump_liveness,4,4,assumption1_1,assumption1_1,8,5,40,25,1,4b247dabac03fc25
+pcar,0,0,obstacle_mutual_exclusion,obstacle_mutual_exclusion,6,5,40,25,1,e4b398cbb87b6454
+pcar,1,1,sideSense_mutual_exclusion,sideSense_mutual_exclusion,6,5,40,25,1,fcbd93c46d0e959c
+pcar,2,2,unnamed_assumption_1,sideSense_mutual_exclusion unnamed_assumption_1,3,5,40,25,1,155e8863c5a10554
+pcar,3,3,obstacle_mutual_exclusion,obstacle_mutual_exclusion,6,5,40,25,1,31c0dece9095520c
+pcar,4,4,sideSense_mutual_exclusion,sideSense_mutual_exclusion,7,5,40,25,1,de3831c165ecbc50
+traffic_single,0,0,car_idle_when_red,car_idle_when_red,7,5,40,25,1,bd7b6a28e33eabe1
+traffic_single,1,1,car_moves_when_green,car_moves_when_green,7,5,40,25,1,6c3c46c892268779
+traffic_single,2,2,car_idle_when_red,car_idle_when_red,7,5,40,25,1,38f3324e45934343
+traffic_single,3,3,car_moves_when_green,car_moves_when_green,7,5,40,25,1,23e4e894d3be8447
+traffic_single,4,4,car_idle_when_red,car_idle_when_red,7,5,40,25,1,3b27a164875e82d2
+traffic_updated,0,0,carA_idle_when_red,carA_idle_when_red,7,5,40,25,1,04b6a34ce3e8d6d0
+traffic_updated,1,1,carA_moves_when_green,carA_moves_when_green,9,5,40,25,1,1dcd5f413d10d019
+traffic_updated,2,2,carB_idle_when_red,carB_idle_when_red,7,5,40,25,1,de4ccd09f9c59353
+traffic_updated,3,3,carB_moves_when_green,carA_idle_when_red carB_moves_when_green,7,5,40,25,1,389940311e1e2b37
+traffic_updated,4,4,carA_idle_when_red,carA_idle_when_red,7,5,40,25,1,d285dbe477fefa38

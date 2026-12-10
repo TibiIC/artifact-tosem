@@ -1,0 +1,11 @@
+case	trace	learner	runs	n_kept	kept_median	kept_min	kept_max	n_kept_realisable	kept_realisable_median	kept_realisable_min	kept_realisable_max	n_kept_gave_up	kept_gave_up_secs	n_timeout	timeout_secs	n_limit	n_oom	n_error	n_no_answer	all_runs
+arbiter	0	fastlas	5	5	8.8	8.4	9.9	5	8.8	8.4	9.9	0		0		0	0	0	0	bw_r1:8.8:kept_realisable;bw_r2:8.8:kept_realisable;bw_r3:8.4:kept_realisable;bw_r4:9.9:kept_realisable;bw_r5:9.1:kept_realisable
+arbiter	0	ilasp	5	5	94.1	91.5	143.5	5	94.1	91.5	143.5	0		0		0	0	0	0	bw_r1:143.5:kept_realisable;bw_r2:91.5:kept_realisable;bw_r3:92.0:kept_realisable;bw_r4:94.1:kept_realisable;bw_r5:94.5:kept_realisable
+arbiter	1	fastlas	5	5	12.9	12.7	12.9	5	12.9	12.7	12.9	0		0		0	0	0	0	bw_r1:12.7:kept_realisable;bw_r2:12.9:kept_realisable;bw_r3:12.9:kept_realisable;bw_r4:12.8:kept_realisable;bw_r5:12.9:kept_realisable
+arbiter	1	ilasp	5	5	106.8	70.9	139.7	5	106.8	70.9	139.7	0		0		0	0	0	0	bw_r1:106.8:kept_realisable;bw_r2:71.8:kept_realisable;bw_r3:70.9:kept_realisable;bw_r4:139.7:kept_realisable;bw_r5:114.6:kept_realisable
+arbiter	2	fastlas	5	5	9.1	8.8	9.4	5	9.1	8.8	9.4	0		0		0	0	0	0	bw_r1:9.2:kept_realisable;bw_r2:8.8:kept_realisable;bw_r3:9.1:kept_realisable;bw_r4:9.1:kept_realisable;bw_r5:9.4:kept_realisable
+arbiter	2	ilasp	5	5	60.0	59.6	62.2	5	60.0	59.6	62.2	0		0		0	0	0	0	bw_r1:60.4:kept_realisable;bw_r2:59.7:kept_realisable;bw_r3:59.6:kept_realisable;bw_r4:62.2:kept_realisable;bw_r5:60.0:kept_realisable
+arbiter	3	fastlas	5	5	9.0	8.4	32.6	5	9.0	8.4	32.6	0		0		0	0	0	0	bw_r1:8.4:kept_realisable;bw_r2:9.0:kept_realisable;bw_r3:32.6:kept_realisable;bw_r4:9.2:kept_realisable;bw_r5:8.7:kept_realisable
+arbiter	3	ilasp	5	5	91.0	58.1	102.6	5	91.0	58.1	102.6	0		0		0	0	0	0	bw_r1:59.6:kept_realisable;bw_r2:102.6:kept_realisable;bw_r3:102.0:kept_realisable;bw_r4:58.1:kept_realisable;bw_r5:91.0:kept_realisable
+arbiter	4	fastlas	5	5	9.0	8.4	25.8	5	9.0	8.4	25.8	0		0		0	0	0	0	bw_r1:25.8:kept_realisable;bw_r2:8.4:kept_realisable;bw_r3:8.9:kept_realisable;bw_r4:9.0:kept_realisable;bw_r5:9.2:kept_realisable
+arbiter	4	ilasp	5	5	54.6	53.3	55.6	5	54.6	53.3	55.6	0		0		0	0	0	0	bw_r1:54.5:kept_realisable;bw_r2:53.3:kept_realisable;bw_r3:55.6:kept_realisable;bw_r4:54.8:kept_realisable;bw_r5:54.6:kept_realisable

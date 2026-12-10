@@ -1,0 +1,11 @@
+case,trace,learner,provenance
+arbiter,0,fastlas,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['left']"
+arbiter,0,ilasp,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['incomparable', 'left']"
+arbiter,1,fastlas,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['incomparable']"
+arbiter,1,ilasp,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['left']"
+arbiter,2,fastlas,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['left']"
+arbiter,2,ilasp,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['left']"
+arbiter,3,fastlas,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['left']"
+arbiter,3,ilasp,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['left']"
+arbiter,4,fastlas,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['incomparable']"
+arbiter,4,ilasp,"wave A main_r1-5 (a125330), final_step62.sh, compare_roots c80ad7f; RQ1 rel ['left']; RQ2 rel ['left']"

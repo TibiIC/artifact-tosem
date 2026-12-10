@@ -1,0 +1,13 @@
+case_study,env_vars,sys_vars,non_boolean_vars,asm_initial,asm_invariant,asm_justice,asm_responses,gar_initial,gar_invariant,gar_justice,gar_responses,assumptions,guarantees,spec_sha256
+amba,9,25,0,2,5,1,3,14,35,6,3,8,55,e9b91b6dd21f9648
+arbiter,3,2,0,0,1,0,0,0,4,0,2,1,4,80e0faf0f17c93ca
+colorsort,16,23,0,0,24,1,3,1,51,0,1,25,52,69978328160d32c9
+elevator,3,2,0,0,2,0,0,1,1,3,0,2,5,0cafa2c992952d73
+genbuf,9,15,0,9,17,2,0,15,60,6,0,28,81,af26ad8b4c6e727e
+gyro,2,4,0,1,2,1,1,1,6,1,0,4,8,15a3e4257a44e636
+lift,4,3,0,1,6,0,0,1,10,0,3,7,11,958d326faf50a04e
+minepump,2,1,0,1,2,0,0,1,2,0,0,3,3,7f84b1f88d3385b5
+minepump_liveness,2,2,0,1,2,1,0,1,3,1,0,4,5,79a70939421e35a5
+pcar,4,4,0,0,4,0,1,0,4,1,0,4,5,a0d8106f35c741a7
+traffic_single,3,1,0,0,2,1,0,0,1,1,1,3,2,e4d2d394d1526652
+traffic_updated,3,2,0,0,4,1,0,0,4,0,2,5,4,c5d6be652c477fc1

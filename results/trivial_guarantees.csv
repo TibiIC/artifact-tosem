@@ -54,3 +54,8 @@ traffic_updated,1,1,all,0
 traffic_updated,2,1,all,0
 traffic_updated,3,1,all,0
 traffic_updated,4,1,all,0
+arbiter,0,2,none,2
+arbiter,1,2,none,2
+arbiter,2,2,none,2
+arbiter,3,2,none,2
+arbiter,4,2,none,2

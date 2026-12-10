@@ -1,0 +1,11 @@
+case,trace,learner,states,status,unreal,found,runs,time_median,time_min,time_max,sets,numt,baseline_secs,baseline_status,unreal_med,found_med,unreal_runs,found_runs,status_runs,n_runs,status_differs
+arbiter,0,fastlas,6,done,11,10,5,22.4,21.7,22.6,1,2,8.3,finished,11,10,"11,11,11,11,11","10,10,10,10,10","done,done,done,done,done",5,
+arbiter,0,ilasp,6,done,10,6,5,11.1,10.0,45.6,,2,8.3,finished,10,6,"10,10,10,10,10","6,6,6,6,6","done,done,done,done,done",5,
+arbiter,1,fastlas,6,done,12,9,5,24.7,24.4,25.3,1,2,4.6,finished,12,9,"12,12,12,12,12","9,9,9,9,9","done,done,done,done,done",5,
+arbiter,1,ilasp,6,done,11,5,5,9.9,9.6,10.0,,2,4.6,finished,11,5,"11,11,11,11,11","5,5,5,5,5","done,done,done,done,done",5,
+arbiter,2,fastlas,6,done,9,12,5,28.6,27.9,33.6,1,2,4.4,finished,9,12,"9,9,9,9,9","12,12,12,12,12","done,done,done,done,done",5,
+arbiter,2,ilasp,6,done,9,7,5,9.3,9.2,10.7,,2,4.4,finished,9,7,"9,9,9,9,9","7,7,7,7,7","done,done,done,done,done",5,
+arbiter,3,fastlas,6,done,11,10,5,23.2,22.6,23.6,1,2,6.1,finished,11,10,"11,11,11,11,11","10,10,10,10,10","done,done,done,done,done",5,
+arbiter,3,ilasp,6,done,9,7,5,9.7,9.2,9.9,,2,6.1,finished,9,7,"9,9,9,9,9","7,7,7,7,7","done,done,done,done,done",5,
+arbiter,4,fastlas,6,done,13,8,5,19.9,19.8,37.4,1,2,4.6,finished,13,8,"13,13,13,13,13","8,8,8,8,8","done,done,done,done,done",5,
+arbiter,4,ilasp,6,done,10,6,5,9.5,9.0,10.0,,2,4.6,finished,10,6,"10,10,10,10,10","6,6,6,6,6","done,done,done,done,done",5,

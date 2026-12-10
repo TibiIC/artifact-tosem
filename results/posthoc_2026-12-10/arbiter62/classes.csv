@@ -1,0 +1,11 @@
+case,trace,learner,phi_l,rq1,phi_b,phi_b_solutions,rq2
+arbiter,0,fastlas,1,success,1,1,success
+arbiter,0,ilasp,1,success,2,2,failure
+arbiter,1,fastlas,1,success,2,2,failure
+arbiter,1,ilasp,1,success,1,1,success
+arbiter,2,fastlas,1,success,1,1,success
+arbiter,2,ilasp,1,success,1,1,success
+arbiter,3,fastlas,1,success,1,1,success
+arbiter,3,ilasp,1,success,1,1,success
+arbiter,4,fastlas,1,success,1,1,failure
+arbiter,4,ilasp,1,success,1,1,success

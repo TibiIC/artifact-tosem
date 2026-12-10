@@ -1,0 +1,122 @@
+{
+ "arbiter|0|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace0_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace0_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace0_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace0_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace0_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace0_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|0|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace0_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace0_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace0_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace0_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace0_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace0_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|1|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace1_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace1_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace1_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace1_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace1_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace1_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|1|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace1_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace1_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace1_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace1_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace1_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace1_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|2|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace2_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace2_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace2_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace2_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace2_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace2_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|2|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace2_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace2_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace2_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace2_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace2_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace2_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|3|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace3_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace3_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace3_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace3_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace3_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace3_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|3|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace3_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace3_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace3_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace3_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace3_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace3_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|4|fastlas": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace4_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace4_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace4_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace4_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace4_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace4_fastlas_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ],
+ "arbiter|4|ilasp": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace4_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r1/arbiter_trace4_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r2/arbiter_trace4_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r3/arbiter_trace4_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r4/arbiter_trace4_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/final_in_r5/arbiter_trace4_ogis_2026-12-10/preferred_merged_specs/spec_0.spectra"
+   ]
+  }
+ ]
+}
