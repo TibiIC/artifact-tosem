@@ -1,0 +1,56 @@
+case	trace	start	learner	n_phi_l_semantic	n_phi_l_textual	classes_with_several_members	r_min	r_max	d_min	d_max	changed_min	changed_max	outside	with_original_solutions	d_strict_min	d_strict_max	changed_strict_min	changed_strict_max	outside_strict	rd_differ	rd_strict_differ	outside_differ	outside_strict_differ	baseline_changed	orig_name_check
+colorsort	0	trivial	fastlas	0	0																				
+colorsort	0	trivial	ilasp	0	0																				
+colorsort	1	trivial	fastlas	0	0																				
+colorsort	1	trivial	ilasp	0	0																				
+colorsort	2	trivial	fastlas	0	0																				
+colorsort	2	trivial	ilasp	0	0																				
+colorsort	3	trivial	fastlas	0	0																				
+colorsort	3	trivial	ilasp	0	0																				
+colorsort	4	trivial	fastlas	0	0																				
+colorsort	4	trivial	ilasp	0	0																				
+genbuf	2	theirs	fastlas	0	0																				
+gyro	0	theirs	fastlas	9	25	6	0	1	2	2	2	3	9	9	0	1	1	2	4	0	0	0	0	goal_of_gyro,not_ready_implies_stopped	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/theirs_gyro_0_fastlas/intermediate.spectra
+gyro	0	trivial	fastlas	4	4	4	0	1	2	2	2	3	0	4	0	1	1	1	0	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_0_fastlas/intermediate.spectra
+gyro	0	trivial	ilasp	14	16	14	0	1	2	2	2	3	6	14	0	1	1	2	6	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_0_ilasp/intermediate.spectra
+gyro	1	theirs	fastlas	9	19	7	0	1	2	2	2	3	9	9	0	1	1	2	4	0	0	0	0	goal_of_gyro,not_ready_implies_stopped	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/theirs_gyro_1_fastlas/intermediate.spectra
+gyro	1	trivial	fastlas	4	4	4	0	1	2	2	2	3	0	4	0	1	1	1	0	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_1_fastlas/intermediate.spectra
+gyro	1	trivial	ilasp	14	16	14	0	1	2	2	2	3	6	14	0	1	1	2	6	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_1_ilasp/intermediate.spectra
+gyro	2	theirs	fastlas	4	4	4	0	1	2	2	2	3	1	4	0	1	1	1	1	0	0	0	0	balancer_mutual_exclusion,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/theirs_gyro_2_fastlas/intermediate.spectra
+gyro	2	trivial	fastlas	4	4	4	0	1	2	2	2	3	0	4	0	1	1	1	0	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_2_fastlas/intermediate.spectra
+gyro	2	trivial	ilasp	14	16	5	0	1	2	2	2	3	6	14	0	1	1	2	6	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_2_ilasp/intermediate.spectra
+gyro	3	theirs	ilasp	14	18	14	0	1	2	2	2	3	14	14	0	1	1	2	7	0	0	0	0	goal_of_gyro,not_ready_implies_stopped	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/theirs_gyro_3_ilasp/intermediate.spectra
+gyro	3	trivial	fastlas	4	4	4	0	1	2	2	2	3	0	4	0	1	1	1	0	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_3_fastlas/intermediate.spectra
+gyro	3	trivial	ilasp	14	16	14	0	1	2	2	2	3	6	14	0	1	1	2	6	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_3_ilasp/intermediate.spectra
+gyro	4	trivial	fastlas	4	4	4	0	1	2	2	2	3	0	4	0	1	1	1	0	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_4_fastlas/intermediate.spectra
+gyro	4	trivial	ilasp	14	14	14	0	1	2	2	2	3	6	14	0	1	1	2	6	0	0	0	0	goal_of_gyro,not_ready_implies_stopped,safety_requirement	8 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_gyro_4_ilasp/intermediate.spectra
+lift	1	theirs	fastlas	16	24	13	0	3	3	4	4	7	16	16	0	3	1	3	15	0	0	0	0	button1_answered,move_one_max2	11 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_lift_rep1/out/theirs_lift_1_fastlas/intermediate.spectra
+lift	1	trivial	fastlas	43	58	43	0	3	3	4	4	7	0	41	0	4	1	5	0	0	0	0	0	button1_answered,button2_answered,button3_answered,move_one_max1,move_one_max2,move_one_max3,one_floor_only1,one_floor_only2,one_floor_only3	11 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_lift_rep1/out/trivial_lift_1_fastlas/intermediate.spectra
+lift	1	trivial	ilasp	0	0																				
+lift	4	trivial	fastlas	63	111	33	0	3	3	4	4	7	0	53	0	4	1	5	0	0	0	0	0	button1_answered,button2_answered,button3_answered,move_one_max1,move_one_max2,move_one_max3,one_floor_only1,one_floor_only2,one_floor_only3	11 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_lift_rep1/out/trivial_lift_4_fastlas/intermediate.spectra
+lift	4	trivial	ilasp	0	0																				
+minepump	1	trivial	fastlas	128	246	94	0	0	2	2	2	2	0	14	1	2	1	2	0	0	0	0	0	guarantee1_1,guarantee2_1	3 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_1_fastlas/intermediate.spectra
+minepump	1	trivial	ilasp	162	418	102	0	0	2	2	2	2	0	7	1	2	1	2	0	0	0	0	0	guarantee1_1,guarantee2_1	3 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_1_ilasp/intermediate.spectra
+minepump	3	theirs	fastlas	148	367	100	0	0	2	2	2	2	148	12	1	2	1	2	143	0	0	0	0	guarantee1_1	3 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/theirs_minepump_3_fastlas/intermediate.spectra
+minepump	3	theirs	ilasp	179	390	130	0	0	2	2	2	2	179	6	1	2	1	2	177	0	0	0	0	guarantee1_1	3 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/theirs_minepump_3_ilasp/intermediate.spectra
+minepump	3	trivial	fastlas	219	495	152	0	0	2	2	2	2	0	15	1	2	1	2	0	0	0	0	0	guarantee1_1,guarantee2_1	3 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_3_fastlas/intermediate.spectra
+minepump	3	trivial	ilasp	65	190	65	0	0	2	2	2	2	0	4	1	2	1	2	0	0	0	0	0	guarantee1_1,guarantee2_1	3 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_3_ilasp/intermediate.spectra
+minepump_liveness	0	trivial	fastlas	159	295	121	0	2	2	2	2	4	134	33	1	2	1	4	134	0	0	0	0	guarantee3_1,guarantee4_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_liveness_0_fastlas/intermediate.spectra
+minepump_liveness	0	trivial	ilasp	39	56	39	0	2	2	2	2	4	27	17	1	2	1	4	27	0	0	0	0	guarantee3_1,guarantee4_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_liveness_0_ilasp/intermediate.spectra
+minepump_liveness	2	theirs	fastlas	127	245	95	0	2	2	2	2	4	127	38	1	2	1	4	124	0	0	0	0	guarantee3_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/theirs_minepump_liveness_2_fastlas/intermediate.spectra
+minepump_liveness	2	trivial	fastlas	182	293	131	0	2	2	2	2	4	155	36	1	2	1	4	155	0	0	0	0	guarantee3_1,guarantee4_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_liveness_2_fastlas/intermediate.spectra
+minepump_liveness	2	trivial	ilasp	39	56	39	0	2	2	2	2	4	27	17	1	2	1	4	27	0	0	0	0	guarantee3_1,guarantee4_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_liveness_2_ilasp/intermediate.spectra
+minepump_liveness	4	theirs	fastlas	190	276	181	0	2	2	2	2	4	160	37	1	2	1	4	160	0	0	0	0	guarantee3_1,guarantee4_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/theirs_minepump_liveness_4_fastlas/intermediate.spectra
+minepump_liveness	4	theirs	ilasp	53	73	53	0	2	2	2	2	4	53	17	1	2	1	4	51	0	0	0	0	guarantee3_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/theirs_minepump_liveness_4_ilasp/intermediate.spectra
+minepump_liveness	4	trivial	fastlas	181	319	90	0	2	2	2	2	4	154	36	1	2	1	4	154	0	0	0	0	guarantee3_1,guarantee4_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_liveness_4_fastlas/intermediate.spectra
+minepump_liveness	4	trivial	ilasp	39	56	39	0	2	2	2	2	4	27	17	1	2	1	4	27	0	0	0	0	guarantee3_1,guarantee4_1	5 names from /vol/bitbucket/tg4018/exp_2026-12-05_dlfix_rep1/out/trivial_minepump_liveness_4_ilasp/intermediate.spectra
+pcar	0	trivial	fastlas	8	8	8	0	1	2	2	2	3	3	7	1	2	1	3	3	0	0	0	0	unnamed_guarantee_1,unnamed_guarantee_3	5 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_0_fastlas/intermediate.spectra
+pcar	0	trivial	ilasp	6	6	6	0	1	2	2	2	3	1	6	1	1	1	2	1	0	0	0	0	unnamed_guarantee_1,unnamed_guarantee_3	5 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_0_ilasp/intermediate.spectra
+pcar	2	trivial	fastlas	41	110	32	0	2	2	2	2	4	23	41	1	1	1	3	23	0	0	0	0	unnamed_guarantee_1,unnamed_guarantee_3	5 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_2_fastlas/intermediate.spectra
+pcar	2	trivial	ilasp	18	38	17	0	2	2	2	2	4	9	18	1	1	1	3	9	0	0	0	0	unnamed_guarantee_1,unnamed_guarantee_3	5 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_2_ilasp/intermediate.spectra
+pcar	3	trivial	fastlas	8	13	8	0	1	2	2	2	3	3	7	1	2	1	3	3	0	0	0	0	unnamed_guarantee_1,unnamed_guarantee_3	5 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/intermediate.spectra
+pcar	3	trivial	ilasp	6	6	6	0	1	2	2	2	3	1	6	1	1	1	2	1	0	0	0	0	unnamed_guarantee_1,unnamed_guarantee_3	5 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_ilasp/intermediate.spectra
+traffic_single	1	trivial	fastlas	61	82	22	0	0	2	2	2	2	61	20	1	2	1	2	41	0	0	0	0	no_car_often	2 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_traffic_single_1_fastlas/intermediate.spectra
+traffic_single	1	trivial	ilasp	72	84	62	0	0	2	2	2	2	72	10	1	2	1	2	62	0	0	0	0	no_car_often	2 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_traffic_single_1_ilasp/intermediate.spectra
+traffic_single	3	trivial	fastlas	35	57	34	0	0	2	2	2	2	35	10	1	2	1	2	25	0	0	0	0	no_car_often	2 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_traffic_single_3_fastlas/intermediate.spectra
+traffic_single	3	trivial	ilasp	72	84	62	0	0	2	2	2	2	72	10	1	2	1	2	62	0	0	0	0	no_car_often	2 names from /vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_traffic_single_3_ilasp/intermediate.spectra

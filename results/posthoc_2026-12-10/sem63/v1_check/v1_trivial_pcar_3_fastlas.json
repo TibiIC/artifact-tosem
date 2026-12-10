@@ -1,0 +1,394 @@
+{
+ "id": "trivial_pcar_3_fastlas",
+ "runs": {
+  "1": {
+   "dir": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas",
+   "merged": 8,
+   "textual": 8,
+   "semantic": 8,
+   "merge_line": "MERGE inputs=16 union_unrealisable=1 trivial_gd_specs=8 outputs=8",
+   "preferred": 16,
+   "learned": 40,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas",
+   "merged": 8,
+   "textual": 8,
+   "semantic": 8,
+   "merge_line": "MERGE inputs=16 union_unrealisable=1 trivial_gd_specs=8 outputs=8",
+   "preferred": 16,
+   "learned": 39,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas",
+   "merged": 8,
+   "textual": 8,
+   "semantic": 8,
+   "merge_line": "MERGE inputs=16 union_unrealisable=1 trivial_gd_specs=8 outputs=8",
+   "preferred": 16,
+   "learned": 40,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    }
+   ]
+  },
+  "4": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas",
+   "merged": 8,
+   "textual": 8,
+   "semantic": 8,
+   "merge_line": "MERGE inputs=16 union_unrealisable=1 trivial_gd_specs=8 outputs=8",
+   "preferred": 16,
+   "learned": 39,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    }
+   ]
+  },
+  "5": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas",
+   "merged": 8,
+   "textual": 8,
+   "semantic": 8,
+   "merge_line": "MERGE inputs=16 union_unrealisable=1 trivial_gd_specs=8 outputs=8",
+   "preferred": 16,
+   "learned": 40,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    }
+   ]
+  }
+ },
+ "phi_l_semantic": 8,
+ "phi_l_textual_guarantee_sets": null,
+ "phi_l_classes": [
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_1.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_2.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_3.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_4.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_6.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/exp_2026-12-02_fixed/out/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_pcar_3_fastlas/preferred_merged_specs/spec_7.spectra"
+   ]
+  }
+ ],
+ "start_asm_sets": [
+  "G((!(sideSense_clear) | !(sideSense_p_o)))|G((((throttle_fwd & (!steer_right & !steer_left)) & (!sideSense_clear & !sideSense_p_o)) -> F(sideSense_clear)))|G((throttle_bwd -> X(obstacle_clear)))"
+ ],
+ "stats": {
+  "checks": 312,
+  "check_seconds": 75.62003350257874,
+  "max_check_seconds": 0.45619773864746094,
+  "slow_checks": []
+ },
+ "seconds": 77.1
+}

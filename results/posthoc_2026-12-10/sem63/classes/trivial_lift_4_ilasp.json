@@ -1,0 +1,18 @@
+{
+ "id": "trivial_lift_4_ilasp",
+ "runs": {},
+ "phi_l_semantic": 0,
+ "phi_l_textual": 0,
+ "phi_l_classes": [],
+ "asm_sets": 0,
+ "stats": {
+  "checks": 0,
+  "check_seconds": 0.0,
+  "max_check_seconds": 0.0,
+  "slow_checks": [],
+  "filtered_pairs": 0,
+  "pool_words": 0
+ },
+ "seconds": 0.0,
+ "method": "sem63v2"
+}

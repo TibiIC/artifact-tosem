@@ -6,7 +6,8 @@ one row per benchmark and start.
 
 Reads fixed_runs.csv (the class on guarantees of every run, class_g), fixed_baseline.csv (the guarantees that the
 baseline solutions remove or degrade: every trivial solution for a trivial start, that learner's start otherwise) and
-fixed_guarantees.csv (over Phi_l, the syntactically distinct merged solutions of the five runs: the range of the
+fixed_guarantees.csv (over Phi_l, the semantically distinct merged solutions of the five runs, one representative per
+class from results/posthoc_2026-12-10/sem63; the *_syntactic columns keep the earlier textual counts: the range of the
 guarantees a solution removes and keeps only in degraded forms, and how many solutions change a guarantee that no
 baseline solution of the row changes).
 """

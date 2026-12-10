@@ -1,0 +1,3368 @@
+{
+ "id": "trivial_minepump_1_fastlas",
+ "runs": {
+  "1": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas",
+   "merge_line": "MERGE inputs=22 union_unrealisable=1 trivial_gd_specs=34 outputs=34",
+   "preferred": 22,
+   "learned": 614,
+   "merged": 33,
+   "textual": 33,
+   "semantic": 33,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas",
+   "merge_line": "MERGE inputs=38 union_unrealisable=1 trivial_gd_specs=79 outputs=79",
+   "preferred": 38,
+   "learned": 622,
+   "merged": 78,
+   "textual": 78,
+   "semantic": 78,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas",
+   "merge_line": "MERGE inputs=41 union_unrealisable=1 trivial_gd_specs=93 outputs=93",
+   "preferred": 41,
+   "learned": 626,
+   "merged": 92,
+   "textual": 92,
+   "semantic": 92,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_3.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_3.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_85.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_85.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_86.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_86.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_87.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_87.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_88.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_88.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_89.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_89.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_90.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_90.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_91.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_91.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_92.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_92.spectra"
+     ]
+    }
+   ]
+  },
+  "4": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas",
+   "merge_line": "MERGE inputs=40 union_unrealisable=1 trivial_gd_specs=85 outputs=85",
+   "preferred": 40,
+   "learned": 833,
+   "merged": 84,
+   "textual": 84,
+   "semantic": 84,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra"
+     ]
+    }
+   ]
+  },
+  "5": {
+   "dir": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas",
+   "merge_line": "MERGE inputs=42 union_unrealisable=1 trivial_gd_specs=93 outputs=93",
+   "preferred": 42,
+   "learned": 889,
+   "merged": 92,
+   "textual": 92,
+   "semantic": 92,
+   "classes": [
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_3.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_3.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_85.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_85.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_86.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_86.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_87.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_87.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_88.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_88.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_89.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_89.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_90.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_90.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_91.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_91.spectra"
+     ]
+    },
+    {
+     "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_92.spectra",
+     "members": [
+      "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_92.spectra"
+     ]
+    }
+   ]
+  }
+ },
+ "phi_l_semantic": 128,
+ "phi_l_textual": 246,
+ "phi_l_classes": [
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_0.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_89.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_88.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_80.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_86.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_86.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_1.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep1d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_15.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_17.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_19.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_2.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_24.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_25.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_27.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_28.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_29.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_30.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_31.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_32.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_34.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_35.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_37.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_38.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_40.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_41.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_42.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_45.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_47.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_48.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_49.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_5.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_4.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_50.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_44.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_51.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_52.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_54.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_56.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_64.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_57.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_59.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_58.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_60.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_61.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_62.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_55.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_65.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_63.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_66.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_74.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_7.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_71.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_83.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_72.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_85.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_85.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_90.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_89.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_92.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_92.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_8.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_6.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep2d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_9.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_10.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_13.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_12.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_14.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_20.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_18.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_22.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_16.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_23.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_3.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_3.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_3.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_36.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_21.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_39.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_43.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_26.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_46.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_33.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_67.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_77.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_69.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_78.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_70.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_81.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_75.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_87.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_87.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_87.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_79.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_88.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_88.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_90.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_91.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep3d/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_91.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep5m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_91.spectra",
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_84.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_11.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_53.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_68.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_73.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_76.spectra"
+   ]
+  },
+  {
+   "rep": "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra",
+   "members": [
+    "/vol/bitbucket/tg4018/cmp_626_all/ftm_rep4m/merge/trivial_minepump_1_fastlas/preferred_merged_specs/spec_82.spectra"
+   ]
+  }
+ ],
+ "asm_sets": 1,
+ "stats": {
+  "checks": 160,
+  "check_seconds": 84.1237120628357,
+  "max_check_seconds": 2.420661687850952,
+  "slow_checks": [],
+  "filtered_pairs": 30703,
+  "pool_words": 42
+ },
+ "seconds": 104.8,
+ "method": "sem63v2"
+}
