@@ -16,8 +16,9 @@ fixed assumptions of Section 6.3. To use the tool on your own specification, see
 - *Run labels*: `run1` … `run5` are the five runs of every search, `smoke` the smoke test, `cacheoff1` … `cacheoff5`
   the runs with the caches off (RQ3).
 
-**Code blocks.** A command to run is headed by where to run it, *On your machine* or *Inside the container*. A block
-headed *Output* shows what a command prints, and is not run.
+**Code blocks.** A block headed *Run on your machine* holds commands you type in a terminal on your machine. A block
+headed *Run in the container* holds commands you type in the shell that the `docker run … bash` of §3 opens.
+A block headed *Output* shows what a command prints; you do not type it.
 
 ```text
 artifact-tosem/
@@ -48,7 +49,7 @@ artifact-tosem/
 
 ## 1. Install
 
-On your machine:
+Run on your machine:
 
 ```sh
 docker build --platform linux/amd64 -t spec-repair-tosem .
@@ -58,7 +59,7 @@ docker build --platform linux/amd64 -t spec-repair-tosem .
 
 ## 2. Smoke test (a few minutes)
 
-On your machine:
+Run on your machine:
 
 ```sh
 docker run --platform linux/amd64 --rm spec-repair-tosem bash experiments/smoke_test.sh
@@ -93,7 +94,7 @@ candidates can differ by a few on other machines. The verdicts should not differ
 
 ## 3. The full evaluation
 
-On your machine:
+Run on your machine:
 
 ```sh
 docker run --platform linux/amd64 --rm -it \
@@ -102,12 +103,13 @@ docker run --platform linux/amd64 --rm -it \
     spec-repair-tosem bash
 ```
 
-The searches write to `out/` on your machine. `spec-repair-results` is a Docker volume, which Docker fills with the
+This opens a shell in the container, where you type the commands of the next block. The searches write to `out/` on
+your machine. `spec-repair-results` is a Docker volume, which Docker fills with the
 paper's `results/` the first time. The runs overwrite there only the CSVs they regenerate, and the table scripts
 still find the files they do not regenerate, such as `buckworth_times.csv`. The volume keeps your results between
 containers.
 
-Inside the container:
+Run in the container:
 
 ```sh
 bash experiments/run_all.sh 8           # every search 5 times, the baseline, the final step; 8 in parallel
@@ -129,7 +131,7 @@ The comparisons are exact (Spot, no time limit), and most take seconds.
 ## 4. Tables and figure
 
 `results/` holds the files of the paper's runs, so every table can be regenerated without rerunning anything. Run the
-scripts inside the container, as in §3, or in a fresh one, e.g. on your machine:
+scripts in the container of §3, or run one in a fresh container from your machine, e.g.
 
 ```sh
 docker run --platform linux/amd64 --rm spec-repair-tosem python tables/fixed_rows.py results
@@ -152,7 +154,7 @@ Table 10 with the times of Buckworth et al.'s tool come from `buckworth_times.cs
 The memory peaks and the shares of learning and realisability checks in Section 6.2 (RQ3) come from the log lines
 in `results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz`. This gives `results/rq3_resources.tsv` byte for byte.
 
-Inside the container:
+Run in the container:
 
 ```sh
 python results/posthoc_2026-12-10/rq3/rq3_from_extract.py results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz out.tsv
@@ -182,7 +184,7 @@ learner) in `experiments/fixed_targets.tsv`, the search starts from the assumpti
 original guarantees, and runs only the guarantee loop of Algorithm 3 (`code/scripts/run_fixed_assumptions.py`). Its
 learned solutions are compared with that baseline on guarantees only (`experiments/compare_fixed.py`).
 
-Inside the container (§3):
+Run in the container (§3):
 
 ```sh
 bash experiments/run_baseline.sh gyro 0                 # the trivial solutions of the trace, if not made yet
