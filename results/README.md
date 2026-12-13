@@ -10,7 +10,8 @@ python tables/fixed_comparison_rows.py results   # Table 13 (Appendix C.3, the s
 ```
 
 On these files, the scripts reproduce the rows of Tables 2–4 and 10–13 exactly. Your own runs write `searches.csv`,
-`classes.csv` and `rq4.csv` here too (`tables/build_csvs.py`). [QUICKSTART §3](../QUICKSTART.md#3-the-full-evaluation) keeps them in a Docker volume, apart from these.
+`classes.csv` and `rq4.csv` (`tables/build_csvs.py`) into the copy of this folder in their output folder
+([QUICKSTART §3](../QUICKSTART.md#3-the-full-evaluation)).
 
 The paper's searches ran with our code at commit 544f783, which this artifact's `code/` extends with the evaluation
 scripts. Later analyses ran with the artifact code at commit c80ad7f of github.com/TibiIC/artifact-tosem.

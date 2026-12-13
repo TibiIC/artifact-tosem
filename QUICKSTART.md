@@ -16,14 +16,15 @@ fixed assumptions of Section 6.3. To use the tool on your own specification, see
 - *Run labels*: `run1` … `run5` are the five runs of every search, `smoke` the smoke test, `cacheoff1` … `cacheoff5`
   the runs with the caches off (RQ3).
 
-**Code blocks.** A block headed *Run on your machine* holds commands you type in a terminal on your machine. A block
-headed *Run in the container* holds commands you type in the shell that the `docker run … bash` of [§3](#3-the-full-evaluation) opens.
-A block headed *Output* shows what a command prints; you do not type it.
+**Code blocks.** A block headed *Run on your machine* holds commands you type in a terminal, in this folder. A block
+headed *Output* shows what a command prints; you do not type it.
 
 ```text
 artifact-tosem/
 ├── QUICKSTART.md         this file
 ├── USAGE.md              using the tool on your own specification and trace
+├── evaluate.sh           runs the paper's experiments in one command (§3)
+├── experiments.conf      its settings, the paper's by default
 ├── spec-repair.sh        the script USAGE.md describes
 ├── SOURCES.md            where each specification comes from
 ├── THIRD_PARTY.md        the tools the Dockerfile fetches, with versions and licences
@@ -92,50 +93,52 @@ The searches find 19 and 12 realisable candidates, and the final step turns each
 guarantees, so it is preferred (RQ1 class *success*). FastLAS breaks ties nondeterministically, so the number of
 candidates can differ by a few on other machines. The verdicts should not differ.
 
+`./evaluate.sh smoke` ([§3](#3-the-full-evaluation)) runs the same test and keeps its outputs in `evaluation/out/`.
+
 ## 3. The full evaluation
 
 Run on your machine:
 
 ```sh
-docker run --platform linux/amd64 --rm -it \
-    -v "$PWD/out:/opt/artifact/code/tests/test_files/out" \
-    -v spec-repair-results:/opt/artifact/results \
-    spec-repair-tosem bash
+./evaluate.sh
 ```
 
-This opens a shell in the container, where you type the commands of the next block. The searches write to `out/` on
-your machine. `spec-repair-results` is a Docker volume, which Docker fills with the
-paper's `results/` the first time. The runs overwrite there only the CSVs they regenerate, and the table scripts
-still find the files they do not regenerate, such as `buckworth_times.csv`. The volume keeps your results between
-containers.
+It runs the experiments of `experiments.conf`, Section 6.2 and then Section 6.3, with the paper's settings. To change
+what runs and how, edit that file; its comments explain each setting.
 
-Run in the container:
+- `EXPERIMENTS`: any of `smoke`, `smoke-6.3`, `6.2`, `cacheoff` (RQ3's runs with both caches off), `6.3` and `tables`.
+  `./evaluate.sh 6.2` runs only the ones it names, whatever the file says.
+- `OUTPUT` (default `evaluation/`): `out/` gets the outputs of every search, `results/` the CSVs (the paper's files
+  at first, then those your runs regenerate), and `tables/` the tables and Figure 3
+  ([§4](#4-tables-and-figure)). A copy of the settings is kept there as `experiments.conf`. Running again with the
+  same folder adds to it.
+- `JOBS`: searches in parallel. Choose it by memory, since a search may use up to 48 GB on ColorSort (40 GB Java heap).
+- `CASES`, `TRACES`, `LEARNERS`, `ROUNDS`: the benchmarks, and how many times every search runs. The paper's 120
+  searches (12 specifications × 5 traces × 2 learners) run five times each. The tables need every benchmark, so with
+  fewer, Section 6.2 writes only the CSVs.
+- `SEARCH_SECONDS`, `BASELINE_SECONDS`, `FIXED_MERGE_SECONDS`: the time limits, 0 for none.
+- `BUCKWORTH_DIR`: Buckworth et al.'s answers ([§5](#5-rq2-needs-the-tool-of-buckworth-et-al)).
+- `./evaluate.sh -c FILE` reads another settings file, so several can sit side by side.
 
-```sh
-bash experiments/run_all.sh 8           # every search 5 times, the baseline, the final step; 8 in parallel
-python experiments/run_comparisons.py --jobs 8
-python tables/build_csvs.py             # results/searches.csv, classes.csv, rq4.csv
-python tables/paper_rows.py results > results/rows.tex
-python tables/plot_times.py             # results/learner_times.pdf
-```
-
-- `run_all.sh` runs the 120 searches (12 specifications × 5 traces × 2 learners) five times each, with the paper's
-  1 h limit, then the baseline on the 60 case studies and the final step on every search that found solutions.
-- Choose the number of parallel jobs by memory. Each search may use up to 48 GB on ColorSort (40 GB Java heap).
-- One search: `experiments/run_search.sh <case study> <trace> <fastlas|ilasp>`.
-- The settings (the 1 h limit, the FastLAS hypothesis cap, the caches, the Java heap) are in `experiments/settings.sh`.
-- RQ3's runs with both caches off: `bash experiments/run_cacheoff.sh 8`.
+Section 6.2 runs every search, then the baseline on the 60 case studies, the final step on every search that found
+solutions, the comparisons, and the tables. The settings the file does not list (the FastLAS hypothesis cap, the
+caches) are the paper's, in `experiments/settings.sh`.
 
 The comparisons are exact (Spot, no time limit), and most take seconds.
 
 ## 4. Tables and figure
 
-`results/` holds the files of the paper's runs, so every table can be regenerated without rerunning anything. Run the
-scripts in the container of [§3](#3-the-full-evaluation), or run one in a fresh container from your machine, e.g.
+`results/` holds the files of the paper's runs, so every table can be regenerated without rerunning anything.
+
+Run on your machine:
 
 ```sh
-docker run --platform linux/amd64 --rm spec-repair-tosem python tables/fixed_rows.py results
+./evaluate.sh tables
 ```
+
+It writes `tables_6.2.tex` (Tables 2, 3, 10, 11), `tables_6.3.tex` (Tables 4, 12, 13) and `learner_times.pdf`
+(Figure 3) to `evaluation/tables/`. With a new output folder, it builds them from the paper's
+files, and after your runs of [§3](#3-the-full-evaluation), from yours.
 
 | Paper | Generated by | From |
 |---|---|---|
@@ -154,10 +157,11 @@ Table 10 with the times of Buckworth et al.'s tool come from `buckworth_times.cs
 The memory peaks and the shares of learning and realisability checks in Section 6.2 (RQ3) come from the log lines
 in `results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz`. This gives `results/rq3_resources.tsv` byte for byte.
 
-Run in the container:
+Run on your machine:
 
 ```sh
-python results/posthoc_2026-12-10/rq3/rq3_from_extract.py results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz out.tsv
+docker run --platform linux/amd64 --rm -v "$PWD:/host" spec-repair-tosem python \
+    results/posthoc_2026-12-10/rq3/rq3_from_extract.py results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz /host/rq3_resources.tsv
 ```
 
 The classes of RQ1 and RQ2 (Section 6.1.4) are computed by `tables/classify.py`: *success* or else *better or
@@ -167,8 +171,8 @@ side returned no specification.
 ## 5. RQ2 needs the tool of Buckworth et al.
 
 RQ2 compares our solutions with those of Buckworth et al. (SEAMS 2023). Their tool and its outputs are **not** part
-of this artifact. With their outputs in `DIR/<case study>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra`, run
-`python experiments/run_comparisons.py --buckworth DIR`, and the RQ2 columns are filled like RQ1's.
+of this artifact. With their outputs in `DIR/<case study>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra`, set
+`BUCKWORTH_DIR=DIR` in `experiments.conf`, and Section 6.2 fills the RQ2 columns like RQ1's.
 
 - Their tool can write `final.spectra` after its own learning timeout, without checking it. Such an answer counts as
   unfinished, like a run stopped at the hour, and is left out. Put the tool's console output in the answer's
@@ -184,33 +188,30 @@ learner) in `experiments/fixed_targets.tsv`, the search starts from the assumpti
 original guarantees, and runs only the guarantee loop of Algorithm 3 (`code/scripts/run_fixed_assumptions.py`). Its
 learned solutions are compared with that baseline on guarantees only (`experiments/compare_fixed.py`).
 
-Run in the container ([§3](#3-the-full-evaluation)):
+Run on your machine:
 
 ```sh
-bash experiments/run_baseline.sh gyro 0                 # the trivial solutions of the trace, if not made yet
-bash experiments/run_fixed.sh gyro 0 fastlas            # one target, from the first trivial solution
-bash experiments/run_all_fixed.sh 4                     # every target, five times, 4 in parallel
-bash experiments/smoke_test_fixed.sh                    # PCar trace 0 end to end in about 10 minutes
+./evaluate.sh smoke-6.3    # PCar trace 0 end to end, in about 10 minutes
+./evaluate.sh 6.3          # every target of experiments/fixed_targets.tsv, with the settings of experiments.conf
 ```
 
-Each target writes `code/tests/test_files/out/fixed_assumptions/<kind>_<case>_<trace>_<learner>_<run>/` and one
-line of `code/tests/test_files/out/fixed.tsv`: search time and exit code, realisable candidates, learned solutions
-and class. The paper's results are in `results/fixed_*.csv` (see `results/README.md`).
+Each target writes `out/fixed_assumptions/<kind>_<case>_<trace>_<learner>_<run>/` and one line of `out/fixed.tsv` in
+the output folder: search time and exit code, realisable candidates, learned solutions and class. The paper's
+results are in `results/fixed_*.csv` (see `results/README.md`), which Tables 4, 12 and 13 are built from. We
+aggregated those files from the runs on our cluster, and `./evaluate.sh tables` does not rebuild them from your runs,
+so compare your `fixed.tsv` with `results/fixed_runs.csv`.
 
-- **From a trivial solution** (54 targets): needs only this artifact and the trace's baseline (`run_baseline.sh`).
-  It is compared with every trivial solution of the trace (RQ1).
+- **From a trivial solution** (54 targets): needs only this artifact and the trace's baseline, which is made first
+  when missing. It is compared with every trivial solution of the trace (RQ1).
 - **From prior work** (11 targets): starts from the assumptions of Buckworth et al.'s answer, which this artifact does
-  not include ([§5](#5-rq2-needs-the-tool-of-buckworth-et-al)). Give their answer for the target and the answers to
-  compare with, e.g.
-  `bash experiments/run_fixed.sh gyro 0 fastlas --theirs DIR/gyro_0_FastLAS/final.spectra DIR/gyro_0_FastLAS*/final.spectra`.
-  As in the paper, the comparison keeps only the answers in Φ_b whose assumptions are equivalent to the start's.
-  `run_all_fixed.sh` runs these targets when `BUCKWORTH_DIR` is set, with the layout of [§5](#5-rq2-needs-the-tool-of-buckworth-et-al).
+  not include ([§5](#5-rq2-needs-the-tool-of-buckworth-et-al)). `./evaluate.sh 6.3` runs these targets when `BUCKWORTH_DIR` is set, with the layout of
+  [§5](#5-rq2-needs-the-tool-of-buckworth-et-al). As in the paper, the comparison keeps only the answers in Φ_b whose assumptions are equivalent to the start's.
 - **The final step** enumerates unrealisable cores with MARCO here, as in the paper's Section 6.3 runs, where
   Spectra's Punch can miss cores. Elsewhere it uses Punch, except the baseline on GenBuf, which uses MARCO.
 - **Arbiter with FastLAS**: the five merges did not finish in more than 40 h, so Merged carries a dagger in the paper.
   Each run's class is decided without the merge, and every trace is a success in its best run (details in
   `results/arbiter63/README.md`). The final step has no time limit by default, as in the paper. Set
-  `FIXED_MERGE_SECONDS` (e.g. 3600) to stop each final step at that limit.
+  `FIXED_MERGE_SECONDS` (e.g. 3600) in `experiments.conf` to stop each final step at that limit.
 
 ## 7. Regenerating the traces (optional)
 
@@ -241,4 +242,5 @@ To use the tool on your own Spectra specification and violation trace, see [USAG
 | `SPEC_REPAIR_JVM` | the `libjvm.so` of a Java 23 or later |
 | `SPEC_REPAIR_LTLFILT` | Spot's `ltlfilt` |
 
-The scripts of [§2](#2-smoke-test-a-few-minutes) to [§7](#7-regenerating-the-traces-optional) and `spec-repair.sh` then run as they are, without the `docker run` prefix.
+`evaluate.sh` and `spec-repair.sh` then run without Docker, and so do the scripts of `experiments/` and `tables/`.
+Without Docker, `evaluate.sh` writes to this folder's `code/tests/test_files/out/`, `results/` and `tables/out/`.

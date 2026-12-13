@@ -8,10 +8,11 @@
 # A single search: SPEC_REPAIR_SPECTRA_CACHE=0 SPEC_REPAIR_UC_CACHE=0 SPEC_REPAIR_RUN=cacheoff1 \
 #                  experiments/run_search.sh <case study> <trace> <fastlas|ilasp>
 source "$(dirname "$0")/settings.sh"
-JOBS=${1:-1} ROUNDS=${2:-5}
-CASES="amba arbiter colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated"
+JOBS=${1:-1} ROUNDS=${2:-${ROUNDS:-5}}
+CASES=${CASES:-amba arbiter colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated}
+TRACES=${TRACES:-0 1 2 3 4} LEARNERS=${LEARNERS:-fastlas ilasp}
 for k in $(seq 1 "$ROUNDS"); do
-    for c in $CASES; do for t in 0 1 2 3 4; do for l in fastlas ilasp; do
+    for c in $CASES; do for t in $TRACES; do for l in $LEARNERS; do
         echo "SPEC_REPAIR_SPECTRA_CACHE=0 SPEC_REPAIR_UC_CACHE=0 SPEC_REPAIR_RUN=cacheoff$k $HERE/run_search.sh $c $t $l"
     done; done; done
 done | xargs -P "$JOBS" -I{} bash -c '{}'
