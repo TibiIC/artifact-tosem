@@ -58,21 +58,26 @@ docker run --platform linux/amd64 --rm spec-repair-tosem bash experiments/smoke_
 ```
 
 It runs one case study end to end with both learners: the searches on Minepump, trace 0, with FastLAS and with
-ILASP, their final steps, the baseline, and the RQ1 comparisons. The output ends with:
+ILASP, their final steps, the baseline, and the RQ1 comparisons. It prints:
 
 ```
-minepump t0 fastlas: rc=0 (finished) …s, 19 realisable candidate(s) in …
-minepump t0 ilasp: rc=0 (finished) …s, 12 realisable candidate(s) in …
+== 1/5 search: minepump trace 0, FastLAS
+minepump t0 fastlas: rc=0 (finished) …s, 19 realisable candidate(s) in /opt/artifact/code/tests/test_files/out/case_study_3/minepump_trace0_fastlas_ogis_smoke
+== 2/5 search: minepump trace 0, ILASP
+minepump t0 ilasp: rc=0 (finished) …s, 12 realisable candidate(s) in /opt/artifact/code/tests/test_files/out/case_study_3/minepump_trace0_ogis_smoke
+== 3/5 final step: merge(filterPreferred)
 final step minepump_trace0_fastlas_ogis_smoke: rc=0, 1 learned solution(s)
 final step minepump_trace0_ogis_smoke: rc=0, 1 learned solution(s)
-baseline minepump t0: rc=0, 1 trivial solution(s) in …
+== 4/5 baseline: trivial solutions
+baseline minepump t0: rc=0, 1 trivial solution(s) in /opt/artifact/code/tests/test_files/out/trivial_solutions/smoke/all/minepump_trace0
+== 5/5 RQ1: each learned solution vs each trivial solution
    FastLAS spec_0.spectra vs trivial spec_0.spectra: A < G = -> left
    ILASP spec_0.spectra vs trivial spec_0.spectra: A < G = -> left
 == done in … s
 SMOKE TEST PASSED: with both learners, the learned solution is preferred to every trivial solution
 ```
 
-The searches find 19 and 12 realisable candidates, and the final step turns each set into 1 learned solution.
+It took 206 s on an Apple M-series laptop, under emulation. The searches find 19 and 12 realisable candidates, and the final step turns each set into 1 learned solution.
 `A < G =` means the learned solution has strictly stronger assumptions than the trivial solution and equivalent
 guarantees, so it is preferred (RQ1 class *success*). FastLAS breaks ties nondeterministically, so the number of
 candidates can differ by a few on other machines. The verdicts should not.
