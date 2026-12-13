@@ -17,7 +17,7 @@ fixed assumptions of Section 6.3. To use the tool on your own specification, see
   the runs with the caches off (RQ3).
 
 **Code blocks.** A block headed *Run on your machine* holds commands you type in a terminal on your machine. A block
-headed *Run in the container* holds commands you type in the shell that the `docker run … bash` of §3 opens.
+headed *Run in the container* holds commands you type in the shell that the `docker run … bash` of [§3](#3-the-full-evaluation) opens.
 A block headed *Output* shows what a command prints; you do not type it.
 
 ```text
@@ -131,7 +131,7 @@ The comparisons are exact (Spot, no time limit), and most take seconds.
 ## 4. Tables and figure
 
 `results/` holds the files of the paper's runs, so every table can be regenerated without rerunning anything. Run the
-scripts in the container of §3, or run one in a fresh container from your machine, e.g.
+scripts in the container of [§3](#3-the-full-evaluation), or run one in a fresh container from your machine, e.g.
 
 ```sh
 docker run --platform linux/amd64 --rm spec-repair-tosem python tables/fixed_rows.py results
@@ -184,7 +184,7 @@ learner) in `experiments/fixed_targets.tsv`, the search starts from the assumpti
 original guarantees, and runs only the guarantee loop of Algorithm 3 (`code/scripts/run_fixed_assumptions.py`). Its
 learned solutions are compared with that baseline on guarantees only (`experiments/compare_fixed.py`).
 
-Run in the container (§3):
+Run in the container ([§3](#3-the-full-evaluation)):
 
 ```sh
 bash experiments/run_baseline.sh gyro 0                 # the trivial solutions of the trace, if not made yet
@@ -204,7 +204,7 @@ and class. The paper's results are in `results/fixed_*.csv` (see `results/README
   compare with, e.g.
   `bash experiments/run_fixed.sh gyro 0 fastlas --theirs DIR/gyro_0_FastLAS/final.spectra DIR/gyro_0_FastLAS*/final.spectra`.
   As in the paper, the comparison keeps only the answers in Φ_b whose assumptions are equivalent to the start's.
-  `run_all_fixed.sh` runs these targets when `BUCKWORTH_DIR` is set, with the layout of §5.
+  `run_all_fixed.sh` runs these targets when `BUCKWORTH_DIR` is set, with the layout of [§5](#5-rq2-needs-the-tool-of-buckworth-et-al).
 - **The final step** enumerates unrealisable cores with MARCO here, as in the paper's Section 6.3 runs, where
   Spectra's Punch can miss cores. Elsewhere it uses Punch, except the baseline on GenBuf, which uses MARCO.
 - **Arbiter with FastLAS**: the five merges did not finish in more than 40 h, so Merged carries a dagger in the paper.
@@ -241,4 +241,4 @@ To use the tool on your own Spectra specification and violation trace, see [USAG
 | `SPEC_REPAIR_JVM` | the `libjvm.so` of a Java 23 or later |
 | `SPEC_REPAIR_LTLFILT` | Spot's `ltlfilt` |
 
-The scripts of §2 to §7 and `spec-repair.sh` then run as they are, without the `docker run` prefix.
+The scripts of [§2](#2-smoke-test-a-few-minutes) to [§7](#7-regenerating-the-traces-optional) and `spec-repair.sh` then run as they are, without the `docker run` prefix.
