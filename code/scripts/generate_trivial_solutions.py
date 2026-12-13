@@ -54,8 +54,8 @@ TRIVIAL_ROOT = os.path.join(REPO_ROOT, "tests", "test_files", "out", "trivial_so
 # have one numbered trace per run.
 SETUPS = {
     "case_study_1": {"spec": "strong.spectra", "traces": "violation_trace.txt"},
-    "case_study_2": {"spec": "original.spectra", "traces": "violation_trace_*.txt"},
-    "case_study_3": {"spec": "original.spectra", "traces": "violation_trace_*.txt"},
+    "case_study_3": {"spec": "original.spectra", "traces": "violation_trace_*.txt",
+                     "dir": os.path.join(REPO_ROOT, "case-studies")},
 }
 
 TRACE_ID_RE = re.compile(r"violation_trace_(\d+)\.txt$")
@@ -85,7 +85,7 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
 
     setup = SETUPS[args.setup]
-    root = os.path.join(SPECTRA_CASE_STUDIES, args.setup)
+    root = setup.get("dir") or os.path.join(SPECTRA_CASE_STUDIES, args.setup)
     case_studies = ([args.case_study] if args.case_study
                     else sorted(d for d in os.listdir(root)
                                 if os.path.isdir(os.path.join(root, d))))

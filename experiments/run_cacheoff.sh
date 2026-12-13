@@ -9,7 +9,7 @@
 #                  experiments/run_search.sh <case study> <trace> <fastlas|ilasp>
 source "$(dirname "$0")/settings.sh"
 JOBS=${1:-1} ROUNDS=${2:-5}
-CASES="amba colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated"
+CASES="amba arbiter colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated"
 for k in $(seq 1 "$ROUNDS"); do
     for c in $CASES; do for t in 0 1 2 3 4; do for l in fastlas ilasp; do
         echo "SPEC_REPAIR_SPECTRA_CACHE=0 SPEC_REPAIR_UC_CACHE=0 SPEC_REPAIR_RUN=cacheoff$k $HERE/run_search.sh $c $t $l"

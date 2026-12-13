@@ -25,7 +25,7 @@ sys.path.insert(0, HERE)
 from classify import classify  # noqa: E402
 
 OUT = os.path.join(ART, "code", "tests", "test_files", "out")
-CS3 = os.path.join(ART, "code", "input-files", "case-studies", "spectra", "case_study_3")
+CS3 = os.path.join(ART, "code", "case-studies")
 RES = os.path.join(ART, "results")
 CASES = "amba arbiter colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated".split()
 BASELINE_RUN = os.environ.get("BASELINE_RUN", "baseline")

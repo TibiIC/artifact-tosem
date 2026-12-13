@@ -53,7 +53,7 @@ from tests.test_main.test_case_study_1 import learner_suffix, run_label, save_la
 
 CASE_STUDIES_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
-    "input-files", "case-studies", "spectra", "case_study_3")
+    "case-studies")
 
 ORIGINAL_SPEC = "original.spectra"
 TRACE_RE = re.compile(r"^violation_trace_(\d+)\.txt$")

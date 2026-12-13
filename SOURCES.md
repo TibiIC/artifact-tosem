@@ -1,9 +1,8 @@
 # Sources of the case studies
 
-The 11 specifications are in `code/input-files/case-studies/spectra/case_study_3/<case study>/original.spectra`,
-each with its 5 violation traces `violation_trace_0.txt` … `violation_trace_4.txt` (55 in all) and
-`traces.json` (how each trace was generated). `case_study_2/<case study>/original.spectra` is the same
-specification; the trace generator (`code/scripts/generate_case_study_3.py`) copies it from there.
+The 12 specifications are in `code/case-studies/<case study>/original.spectra`,
+each with its 5 violation traces `violation_trace_0.txt` … `violation_trace_4.txt` (60 in all) and
+`traces.json` (how each trace was generated).
 
 | Case study | Source | Our changes |
 |---|---|---|

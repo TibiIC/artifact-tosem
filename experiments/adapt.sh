@@ -2,7 +2,7 @@
 # Adapt any specification to a violation trace: the search of Algorithm 3 with the paper's settings
 # and 1 h limit, then the final step merge(filterPreferred).
 #   experiments/adapt.sh --spec S.spectra --trace T.txt --learner fastlas|ilasp --out DIR
-# The trace is a list of holds_at/not_holds_at facts, as in input-files/case-studies/spectra/case_study_3.
+# The trace is a list of holds_at/not_holds_at facts, as in code/case-studies.
 # Output: DIR/final_specs/ (realisable candidates), DIR/preferred_merged_specs/ (the learned solutions),
 # DIR/log.txt, DIR/search.log, DIR/final_step.log.
 source "$(dirname "$0")/settings.sh"

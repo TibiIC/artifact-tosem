@@ -27,7 +27,7 @@ from spec_repair.ltl_types import GR1FormulaType  # noqa: E402
 from spec_repair.model.spectra_specification import SpectraSpecification  # noqa: E402
 from spec_repair.util.file_util import read_file_lines  # noqa: E402
 
-CASES = os.path.join(REPO_ROOT, "input-files", "case-studies", "spectra", "case_study_3")
+CASES = os.path.join(REPO_ROOT, "case-studies")
 
 
 def main() -> int:

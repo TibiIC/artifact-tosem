@@ -24,8 +24,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ART = os.path.dirname(HERE)
 CSV = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ART, "results", "searches.csv")
 PDF = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ART, "results", "learner_times.pdf")
-CS3 = os.path.join(ART, "code", "input-files", "case-studies", "spectra", "case_study_3")
-NAMES = {"amba": "AMBA", "colorsort": "ColorSort", "elevator": "Elevator", "genbuf": "GenBuf", "gyro": "Gyro",
+CS3 = os.path.join(ART, "code", "case-studies")
+NAMES = {"amba": "AMBA", "arbiter": "Arbiter", "colorsort": "ColorSort", "elevator": "Elevator", "genbuf": "GenBuf", "gyro": "Gyro",
          "lift": "Lift", "minepump": "Minepump", "minepump_liveness": "Minepump Liv", "pcar": "PCar",
          "traffic_single": "Traffic Single", "traffic_updated": "Traffic Updated"}
 

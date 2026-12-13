@@ -7,7 +7,7 @@
 # with fewer cores or less memory, run fewer jobs in parallel. Expected time: see QUICKSTART.md.
 source "$(dirname "$0")/settings.sh"
 JOBS=${1:-1}
-CASES="amba colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated"
+CASES="amba arbiter colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated"
 for k in 1 2 3 4 5; do
     for c in $CASES; do for t in 0 1 2 3 4; do for l in fastlas ilasp; do
         echo "SPEC_REPAIR_RUN=run$k $HERE/run_search.sh $c $t $l"

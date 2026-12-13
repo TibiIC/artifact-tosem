@@ -1,7 +1,7 @@
 # Quickstart
 
-This artifact reproduces the evaluation of the paper (Section 6 and Appendix C.3): the searches of
-Algorithm 3 with both learners on the 55 benchmarks (11 case studies × 5 violation traces), the
+This artifact reproduces the evaluation results of the paper (Section 6 and Appendix C.3): the searches of
+Algorithm 3 with both learners on the 60 benchmarks (12 case studies × 5 violation traces), the
 baseline, the final step merge(filterPreferred), the comparisons (RQ1, RQ4, and RQ2 if you have the
 tool of Buckworth et al.), the tables and the figure, and the guarantee adaptation from fixed
 assumptions of Section 6.3.
@@ -9,40 +9,37 @@ assumptions of Section 6.3.
 ```
 artifact-tosem/
 ├── QUICKSTART.md         this file
+├── USAGE.md              using the tool on your own specification and trace
+├── spec-repair.sh        the script USAGE.md describes
 ├── SOURCES.md            where each specification comes from
 ├── THIRD_PARTY.md        the tools the Dockerfile fetches, with versions and licences
 ├── code/LICENSE.txt      our code's licence (MIT)
 ├── Dockerfile            builds every dependency from its official source
-├── requirements.txt      Python packages, pinned
+├── requirements.txt      dependencies (Python packages, etc.)
 ├── code/                 our implementation (spec_repair/, main/), its entry points (scripts/, tests/test_main/),
-│   └── input-files/case-studies/spectra/case_study_3/   the 12 specifications and 60 violation traces (Arbiter: its assumption strengthened to G(a), Appendix C.1)
+│   └── case-studies/   the 12 specifications and 60 violation traces
 ├── java/                 our Java classes for Spectra (compiled at build time)
-├── experiments/          run scripts: smoke test, one search, baseline, final step, everything, comparisons, adapt,
-│                         and Section 6.3 (run_fixed.sh, run_all_fixed.sh, fixed_targets.tsv, smoke_test_fixed.sh)
-├── tables/               CSV builder, LaTeX row generator, figure
+├── experiments/          run scripts
+├── tables/               CSV & figure builders
 └── results/              the result CSVs of the paper's runs
 ```
 
-## 1. Install
+## 0. Prerequisites
 
-You need Docker (tested with Docker 29.10) and about 6 GB of disk; the image is about 2 GB.
+- **Docker** (tested with Docker 29.10) and about 6 GB of disk. The image is about 2 GB.
+- **Build time.** The build compiles clingo, FastLAS and Spot from source. It took 26 min on an Apple M-series
+  laptop, where Docker builds the amd64 image under emulation. On an x86-64 machine it should be faster (not measured).
+- **The full evaluation** needs up to 48 GB of memory for a search (ColorSort), and under 2 GB for most. The
+  hardware and times of the paper's runs are in [§3](#3-the-full-evaluation).
+- **To run without Docker**, see [§9](#9-without-docker).
+
+## 1. Install
 
 ```
 docker build --platform linux/amd64 -t spec-repair-tosem .
 ```
 
-The build compiles clingo, FastLAS and Spot from source. Measured: 26 min on an Apple M-series laptop,
-where Docker builds the amd64 image under emulation; on an x86-64 machine it should be faster (not measured).
 `--build-arg JOBS=<n>` sets the number of parallel compile jobs (default 4).
-
-Without Docker: install the tools of `THIRD_PARTY.md` at the versions given, following the Dockerfile
-step by step, then set `SPEC_REPAIR_TOOLS` (a directory with `spectra-cli/…/spectra-cli.jar`,
-`spectra_toolbox.jar`, `bin/ILASP`, `bin/FastLAS-multi`), `SPEC_REPAIR_FASTLAS_BIN`, `SPEC_REPAIR_JVM`
-(the `libjvm.so` of a Java 23+) and `SPEC_REPAIR_LTLFILT`, and `pip install -r requirements.txt`
-for Python 3.10 (the paper's runs used 3.10.11). Two more requirements: Spot's Python bindings must be importable
-(`python -c "import spot"`; every search imports them), and ILASP needs `libpython3.10.so.1.0` on the loader path
-(it is linked against it; check with `ldd $SPEC_REPAIR_TOOLS/bin/ILASP`): build Python with `--enable-shared`, or
-add its `lib/` to `LD_LIBRARY_PATH`. The scripts below then run as they are.
 
 ## 2. Smoke test (a few minutes)
 
@@ -65,12 +62,9 @@ SMOKE TEST PASSED: with both learners, the learned solution is preferred to ever
 ```
 
 The searches return 19 and 12 realisable candidates (the paper's *Found*), and the final step
-merge(filterPreferred) turns each set into 1 learned solution. `A < G =` means the learned solution has strictly stronger assumptions than the trivial solution
-and equivalent guarantees, so it is preferred (RQ1 class *success*). FastLAS breaks ties
-nondeterministically, so the number of realisable candidates can differ by a few on other machines;
-the verdicts should not. On Apple Silicon, Docker runs the amd64 image under emulation, several times
-slower than natively. Measured for the FastLAS part alone: 207 s in the container on an Apple M-series
-laptop; 62 s with the same tools installed natively.
+merge(filterPreferred) turns each set into 1 learned solution. `A < G =` means the learned solution has strictly stronger assumptions than the trivial solution and equivalent guarantees, so it is preferred (RQ1 class *success*).
+FastLAS breaks ties nondeterministically, so the number of realisable candidates can differ by a few on other machines;
+the verdicts should not differ.
 
 ## 3. The full evaluation
 
@@ -91,9 +85,9 @@ python tables/paper_rows.py results > results/rows.tex
 python tables/plot_times.py             # results/learner_times.pdf
 ```
 
-`run_all.sh` runs the 110 searches (11 case studies × 5 traces × 2 learners) five times each, each
-with the paper's 1 h limit, then the baseline for the 55 benchmarks and the final step on every
-search that returned solutions. A single search: `experiments/run_search.sh <case study> <trace> <fastlas|ilasp>`; on any specification and trace: §7.
+`run_all.sh` runs the 120 searches (12 case studies × 5 traces × 2 learners) five times each, each
+with the paper's 1 h limit, then the baseline for the 60 benchmarks and the final step on every
+search that returned solutions. A single search: `experiments/run_search.sh <case study> <trace> <fastlas|ilasp>`; on any specification and trace: [USAGE.md](USAGE.md).
 The settings (the 1 h limit, the FastLAS hypothesis cap, the caches, the Java heap) are in
 `experiments/settings.sh`. A counter-strategy is expanded into at most 1000 counter-plays (the code's default,
 `SPEC_REPAIR_MAX_COUNTER_TRACES`; reached only in guarantee adaptation, on Gyro, PCar and GenBuf). RQ3's cache-off
@@ -101,9 +95,9 @@ runs: `bash experiments/run_cacheoff.sh 8` (every search five times with both ca
 or one search with `SPEC_REPAIR_SPECTRA_CACHE=0 SPEC_REPAIR_UC_CACHE=0 SPEC_REPAIR_RUN=cacheoff1 experiments/run_search.sh …`.
 
 **Hardware and times of the paper's runs.** Each search ran alone on one dedicated core of an AMD
-EPYC 7742 (Slurm, 48 GB memory limit, 40 GB Java heap). One round of the 110 searches took 14.2 h
+EPYC 7742 (Slurm, 48 GB memory limit, 40 GB Java heap). One round of the 110 searches of the other 11 case studies took 14.2 h
 of search time, 9 of them stopping at the 1 h limit (ColorSort and GenBuf with ILASP), so the five
-rounds take about 71 core-hours. The baseline took 1.6 h on the 50 benchmarks where it finishes (ColorSort 0, 1,
+rounds take about 71 core-hours. The 10 searches of Arbiter take under a minute each. The baseline took 1.6 h on the 55 benchmarks where it finishes (ColorSort 0, 1,
 3, 4 take 19–26 min each, the rest at most a few minutes) plus 1 h on each GenBuf trace, where it is stopped at the
 limit (`BASELINE_SECONDS`), so about 6.6 h in all; the final step takes about 25 min per round. Searches need up to 48 GB of memory (ColorSort); most need under 2 GB.
 
@@ -196,21 +190,30 @@ solutions, class).
 
 ## 7. Regenerating the traces (optional)
 
-The 55 traces are included. To regenerate them, build `java/executor` (SpectraSynthesizer/spectra-executor
+The 60 traces are included. To regenerate them, build `java/executor` (SpectraSynthesizer/spectra-executor
 at 4643fe6 with `java/executor/controller.patch`) into `code/easy-downloads/spectra-executor.jar`
 and run `python code/scripts/generate_case_study_3.py --traces 5 --compliant-steps 5 --attempts 25 --max-targets 1`.
 Regenerated traces can differ from the included ones; the generator is not deterministic.
 
 ## 8. Your own specification
 
-`experiments/adapt.sh` runs the search and the final step on any Spectra specification and violation trace,
-with the paper's settings and 1 h limit:
+To use the tool on your own Spectra specification and violation trace, see [USAGE.md](USAGE.md).
 
-```
-docker run --platform linux/amd64 --rm -v "$PWD/mine:/mine" spec-repair-tosem \
-    bash experiments/adapt.sh --spec /mine/S.spectra --trace /mine/T.txt --learner fastlas --out /mine/out
-```
+## 9. Without Docker
 
-The trace is a list of `holds_at`/`not_holds_at` facts, in the format of the traces in
-`code/input-files/case-studies/spectra/case_study_3/`. The learned solutions are written to
-`out/preferred_merged_specs/`, the search's realisable candidates to `out/final_specs/`, and the logs to `out/`.
+1. Install the tools of `THIRD_PARTY.md` at the versions given, following the `Dockerfile` step by step.
+2. Install Python 3.10 (the paper's runs used 3.10.11), built with `--enable-shared`, then
+   `pip install -r requirements.txt`.
+3. Check that Spot's Python bindings import, since every search imports them: `python -c "import spot"`.
+4. Check that ILASP finds `libpython3.10.so.1.0`, since it is linked against it:
+   `ldd $SPEC_REPAIR_TOOLS/bin/ILASP`. If it does not, add the `lib/` of your Python to `LD_LIBRARY_PATH`.
+5. Set these environment variables (the `Dockerfile` sets the same ones):
+
+| Variable | Value |
+|---|---|
+| `SPEC_REPAIR_TOOLS` | a directory with `spectra-cli/…/spectra-cli.jar`, `spectra_toolbox.jar`, `bin/ILASP` and `bin/FastLAS-multi` |
+| `SPEC_REPAIR_FASTLAS_BIN` | the FastLAS binary, `$SPEC_REPAIR_TOOLS/bin/FastLAS-multi` |
+| `SPEC_REPAIR_JVM` | the `libjvm.so` of a Java 23 or later |
+| `SPEC_REPAIR_LTLFILT` | Spot's `ltlfilt` |
+
+The scripts of §2 to §7 and `spec-repair.sh` then run as they are, without the `docker run` prefix.

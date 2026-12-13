@@ -10,9 +10,9 @@ trace is genuine controller output, and only the environment is adversarial.
     python scripts/generate_case_study_3.py minepump lift    # just these
     python scripts/generate_case_study_3.py --traces 5 --compliant-steps 5
 
-Each case study gets `original.spectra` copied from case_study_2 and
-`violation_trace_<n>.txt` per seed, so the layout matches case_study_2 exactly
-and the existing runner, pipeline and precondition assertions apply unchanged.
+Each case study keeps its `original.spectra` and gets `violation_trace_<n>.txt`
+per seed, so the existing runner, pipeline and precondition assertions apply
+unchanged.
 
 Traces that do not satisfy the repair's preconditions are not written: a case
 study is only useful if its trace violates at least one non-initial assumption;
@@ -103,9 +103,8 @@ def _recorded_targeted_inputs(spec, states, env_domains, variables, repairable, 
 ctg._run_episode = _recorded_run_episode
 ctg._targeted_inputs = _recorded_targeted_inputs
 
-SPECTRA = os.path.join(REPO_ROOT, "input-files", "case-studies", "spectra")
-SOURCE = os.path.join(SPECTRA, "case_study_2")
-TARGET = os.path.join(SPECTRA, "case_study_3")
+SOURCE = os.path.join(REPO_ROOT, "case-studies")
+TARGET = SOURCE
 
 
 def case_studies_available():
@@ -118,7 +117,8 @@ def generate_for(case_study: str, traces: int, compliant_steps: int,
     src_spec = os.path.join(SOURCE, case_study, "original.spectra")
     out_dir = os.path.join(TARGET, case_study)
     os.makedirs(out_dir, exist_ok=True)
-    shutil.copyfile(src_spec, os.path.join(out_dir, "original.spectra"))
+    if os.path.realpath(src_spec) != os.path.realpath(os.path.join(out_dir, "original.spectra")):
+        shutil.copyfile(src_spec, os.path.join(out_dir, "original.spectra"))
 
     # Each trace gets its own assumption to aim at, cycling through them, and
     # assumptions already covered are tried last on the fallbacks. Coverage of
@@ -222,7 +222,7 @@ def generate_for(case_study: str, traces: int, compliant_steps: int,
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("case_studies", nargs="*", help="default: all of case_study_2")
+    parser.add_argument("case_studies", nargs="*", help="default: all of case-studies/")
     parser.add_argument("--traces", type=int, default=5)
     parser.add_argument("--compliant-steps", type=int, default=5,
                         help="N: steps the environment respects the assumptions")

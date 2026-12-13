@@ -33,7 +33,7 @@ ART = os.path.dirname(HERE)
 CODE = os.path.join(ART, "code")
 OUT = os.path.join(CODE, "tests", "test_files", "out")
 RESULTS = os.path.join(ART, "results", "comparisons.jsonl")
-CASES = "amba colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated".split()
+CASES = "amba arbiter colorsort elevator genbuf gyro lift minepump minepump_liveness pcar traffic_single traffic_updated".split()
 BASELINE_RUN = os.environ.get("BASELINE_RUN", "baseline")
 
 

@@ -10,8 +10,7 @@ from spec_repair.diagnosis.trivial_solution import _non_initial
 from spec_repair.model.spectra_specification import SpectraSpecification
 from spec_repair.util.set_util import all_minimal_hitting_sets
 
-MINEPUMP = os.path.join(os.path.dirname(__file__), "..", "..", "input-files", "case-studies", "spectra",
-                        "case_study_2", "minepump", "original.spectra")
+MINEPUMP = os.path.join(os.path.dirname(__file__), "..", "..", "case-studies", "minepump", "original.spectra")
 INI = "initial_guarantee"
 GARS = [INI, "guarantee1_1", "guarantee2_1"]
 
