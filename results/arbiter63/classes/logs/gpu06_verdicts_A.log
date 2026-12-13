@@ -1,0 +1,8 @@
+bash: /vol/bitbucket/tg4018/anaconda3/envs/logic/lib/libtinfo.so.6: no version information available (required by bash)
+JVM started successfully
+VERDICT {"id": "run3_trivial_arbiter_0_fastlas", "trace": 0, "verdict": "not decided", "preferred": 101, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 102, "seconds": 229}
+VERDICT {"id": "run3_trivial_arbiter_4_fastlas", "trace": 4, "verdict": "not decided", "preferred": 71, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 72, "seconds": 42}
+VERDICT {"id": "run4_trivial_arbiter_4_fastlas", "trace": 4, "verdict": "not decided", "preferred": 80, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 81, "seconds": 48}
+Shutting down JVM...
+JVM shutdown initiated...
+JVM shutdown complete.

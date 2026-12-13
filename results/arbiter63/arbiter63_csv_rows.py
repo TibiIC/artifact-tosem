@@ -7,6 +7,7 @@ from the files of this directory:
   runs.tsv      per run, trace and learner: status, final specs (Found), preferred, merged, RQ1 class, time to the first
                 valid solution (scripts/arbiter_rows63.py). ILASP: every column. FastLAS: the merges did not finish, so
                 preferred, merged and class are empty there.
+  classes/      the FastLAS class of every run, decided exactly without the merges (classes/README.md): classes.tsv.
   stage1/       per FastLAS search, the stage 0 and stage 1 lines of filter_then_merge.py (Preferred of FastLAS): runs 1
                 and 2 from the post-processing lanes, runs 3 to 5 from scripts/stage1_only.py (stages 0 and 1 only).
   table13.tsv   per trace and learner over Phi_l: removes, degrades (strict: not equivalent to the original formula),
@@ -15,14 +16,16 @@ from the files of this directory:
   degrades.tsv  per trace: min and max of the guarantees the trivial solutions remove, of how many.
 
 A FastLAS run keeps an empty merged column: its search found solutions, its merge did not finish (the dagger of the paper's
-tables). Status OOM (run 5, trace 4, ILASP: stopped at 48 GiB after 3,502 s, its 170 solutions post-processed as usual)
-is written rc=1, as fixed_runs.csv records running out of memory.
+tables); its class is that of classes/classes.tsv. Status OOM (run 5, trace 4, ILASP: stopped at 48 GiB after 3,502 s,
+its 170 solutions post-processed as usual) is written rc=1, as fixed_runs.csv records running out of memory.
 """
 import csv, re, sys
 
 D = sys.argv[1]
 CLASS = {"failure": "F", "success": "S", "better or equivalent": "B", "overshoot": "O"}
 runs = list(csv.DictReader(open(f"{D}/runs.tsv"), delimiter="\t"))
+# FastLAS classes per run, decided without the merges (classes/README.md)
+fcls = {(r["run"], r["trace"]): r["class"] for r in csv.DictReader(open(f"{D}/classes/classes.tsv"), delimiter="\t")}
 t13 = {(r["trace"], r["learner"]): r for r in csv.DictReader(open(f"{D}/table13.tsv"), delimiter="\t")}
 deg = {r["trace"]: r for r in csv.DictReader(open(f"{D}/degrades.tsv"), delimiter="\t")}
 
@@ -38,7 +41,8 @@ for r in sorted(runs, key=lambda r: (int(r["trace"]), r["learner"], int(r["run"]
     if r["learner"] == "fastlas":
         preferred, on_disk = stage1(r["run"], r["trace"])
         assert on_disk == r["final_specs"], (r, on_disk)
-        merged, cls = "", ""
+        merged, cls = "", fcls[(r["run"], r["trace"])]
+        assert cls in ("S", "B", "O", "F"), (r, cls)
     else:
         preferred, merged, cls = r["preferred"], r["merged"], CLASS[r["rq1_class"]]
     print(",".join(["trivial", "arbiter", r["trace"], r["learner"], r["run"], status, r["valid_found"] or r["final_specs"],

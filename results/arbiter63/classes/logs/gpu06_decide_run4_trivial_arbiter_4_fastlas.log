@@ -1,0 +1,8 @@
+bash: /vol/bitbucket/tg4018/anaconda3/envs/logic/lib/libtinfo.so.6: no version information available (required by bash)
+JVM started successfully
+PART {"id": "run4_trivial_arbiter_4_fastlas", "x": "spec_0.spectra", "asm_U_vs_x": "=", "i_U_implies_x": true, "i_first_failing_g": null, "W_size": 43, "W_realisable": true, "first_h_keeping_W_realisable": {"name": "guarantee3_1_0", "formula": "G((!a -> F((!g1 & !g2))))"}, "W_is_MSS": false}
+PART {"id": "run4_trivial_arbiter_4_fastlas", "x": "spec_1.spectra", "asm_U_vs_x": "=", "i_U_implies_x": false, "i_first_failing_g": "G(a | !truncated_path_alive | (!g1 & !g2))", "W_size": 55, "W_realisable": true, "first_h_keeping_W_realisable": {"name": "guarantee2_1_5", "formula": "G((r2 -> F((g2 | (!a & !g1)))))"}, "W_is_MSS": false}
+DECIDE {"id": "run4_trivial_arbiter_4_fastlas", "trace": 4, "U_guarantees": 78, "x": {"spec_0.spectra": {"asm_U_vs_x": "=", "i_U_implies_x": true, "i_first_failing_g": null, "W_size": 43, "W_realisable": true, "first_h_keeping_W_realisable": {"name": "guarantee3_1_0", "formula": "G((!a -> F((!g1 & !g2))))"}, "W_is_MSS": false}, "spec_1.spectra": {"asm_U_vs_x": "=", "i_U_implies_x": false, "i_first_failing_g": "G(a | !truncated_path_alive | (!g1 & !g2))", "W_size": 55, "W_realisable": true, "first_h_keeping_W_realisable": {"name": "guarantee2_1_5", "formula": "G((r2 -> F((g2 | (!a & !g1)))))"}, "W_is_MSS": false}}, "class": "failure", "seconds": 743}
+Shutting down JVM...
+JVM shutdown initiated...
+JVM shutdown complete.

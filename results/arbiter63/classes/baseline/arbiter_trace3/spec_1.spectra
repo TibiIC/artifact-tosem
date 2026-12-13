@@ -1,0 +1,15 @@
+module Arbiter
+
+env boolean a;
+sys boolean g1;
+sys boolean g2;
+env boolean r1;
+env boolean r2;
+
+
+guarantee -- guarantee3_1
+	G((a=false->(g1=false&g2=false)));
+
+guarantee -- guarantee4
+	G((g1=false|g2=false));
+

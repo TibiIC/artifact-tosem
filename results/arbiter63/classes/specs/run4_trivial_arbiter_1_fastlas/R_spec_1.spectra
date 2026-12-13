@@ -1,0 +1,120 @@
+module Arbiter
+
+env boolean a;
+sys boolean g1;
+sys boolean g2;
+env boolean r1;
+env boolean r2;
+
+
+guarantee -- guarantee3_1_0
+	G((a=false->F((g1=false&g2=false))));
+
+guarantee -- guarantee3_1_1
+	G(((a=false&PREV(g2=false))->((g1=false&g2=false)|PREV(r1=true))));
+
+guarantee -- guarantee4_0
+	G((g1=false|g2=false));
+
+guarantee -- guarantee3_1_2
+	G(((a=false&PREV((g2=false&g1=true)))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_3
+	G((((a=false&PREV(g2=false))&g1=true)->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_4
+	G((((a=false&PREV(a=false))&next(g1=true))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_5
+	G(((a=false&g1=false)->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_6
+	G((((a=false&PREV(r2=false))&r2=true)->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_7
+	G((((a=false&g1=false)&next(g1=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_8
+	G((((a=false&g1=false)&PREV(g1=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_9
+	G(((a=false&PREV(g1=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_10
+	G((((a=false&PREV(g1=false))&next(r2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_11
+	G(((a=false&PREV(g2=true))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_12
+	G(((a=false&PREV(g1=false))->((g1=false&g2=false)|(g2=true&a=false))));
+
+guarantee -- guarantee3_1_13
+	G(((a=false&PREV((g1=false&g2=false)))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_14
+	G((((a=false&PREV(g1=false))&next(g1=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_15
+	G(((a=false&PREV(r2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_16
+	G((((a=false&PREV(g1=false))&next(g2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_17
+	G((((a=false&PREV(r1=false))&next(g2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_18
+	G(((a=false&PREV(r1=false))->((g1=false&g2=false)|r1=false)));
+
+guarantee -- guarantee3_1_19
+	G((((a=false&PREV(r1=false))&g2=false)->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_20
+	G(((a=false&PREV(r1=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_21
+	G(((a=false&PREV(g2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_22
+	G((((a=false&r1=false)&next(g2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_23
+	G((((a=false&r1=false)&PREV(r1=true))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_24
+	G((a=false->(((g1=false&g2=false)|g2=false)|PREV(r2=true))));
+
+guarantee -- guarantee3_1_25
+	G(((a=false&PREV(a=true))->((g1=false&g2=false)|r2=false)));
+
+guarantee -- guarantee3_1_26
+	G(((a=false&next(g2=true))->((g1=false&g2=false)|r2=false)));
+
+guarantee -- guarantee3_1_27
+	G(((a=false&next(g1=true))->((g1=false&g2=false)|r2=false)));
+
+guarantee -- guarantee3_1_28
+	G((a=false->((g1=false&g2=false)|r2=false)));
+
+guarantee -- guarantee3_1_29
+	G((((a=false&PREV(r2=false))&next(g1=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_30
+	G((a=false->((g1=false&g2=false)|(g1=true&r1=true))));
+
+guarantee -- guarantee3_1_31
+	G((((a=false&PREV(g2=false))&next(r2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_32
+	G((((a=false&PREV(g2=false))&next(g2=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_33
+	G((((a=false&PREV(g2=false))&next(g1=false))->(g1=false&g2=false)));
+
+guarantee -- guarantee3_1_34
+	G(((a=false&PREV(g2=false))->((g1=false&g2=false)|(a=false&r2=false))));
+
+guarantee -- guarantee3_1_35
+	G(((a=false&PREV((g2=false&a=true)))->(g1=false&g2=false)));
+

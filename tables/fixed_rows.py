@@ -11,8 +11,8 @@ Reads, in <csv dir>:
 A row groups the targets of one case study and start (trivial, Buckworth). Found, Preferred, Merged: per target the
 median of its five runs, summed over the row (-- when no run found a solution); Merged takes a dagger when a target of
 the row found solutions but has no merged count, its merge not having finished (Arbiter with FastLAS), and then sums
-the other targets only. S/B/O/F: the targets of the row in each class (every target has the same class in
-each run; a target whose runs disagree is reported on stderr and counted by its run-1 class). Time: median and
+the other targets only. S/B/O/F: the targets of the row in each class (a target whose runs differ in class is counted in the class of
+its best run, in the order S, B, O, F, and reported on stderr). Time: median and
 (min--max) range, over the targets of the row that found solutions, of the median time of their runs to the first
 solution.
 """
@@ -22,6 +22,9 @@ from collections import Counter, defaultdict
 D = sys.argv[1]
 NAMES = {"arbiter": "Arbiter", "colorsort": "ColorSort", "genbuf": "GenBuf", "gyro": "Gyro", "lift": "Lift", "minepump": "Minepump",
          "minepump_liveness": "Minepump Liv", "pcar": "PCar", "traffic_single": "Traffic Single"}
+
+
+BEST = ("S", "B", "O", "F")     # a target whose runs differ in class counts in the class of its best run
 
 
 def num(x):
@@ -65,10 +68,11 @@ for kind in ("trivial", "theirs"):
         cls, times, pref, merg, unfinished = Counter(), [], [], [], False
         for x in keys:
             cs = [r["class_g"] for r in sorted(runs[x], key=lambda r: int(r["run"]))]
+            best = min((c for c in cs if c in BEST), key=BEST.index, default=cs[0])
             if len(set(cs)) > 1:
-                print(f"{x}: classes differ over the runs {cs}; counted as run 1's", file=sys.stderr)
-            if cs[0] in ("S", "B", "O", "F"):
-                cls[cs[0]] += 1
+                print(f"{x}: classes differ over the runs {cs}; counted in its best run's class, {best}", file=sys.stderr)
+            if best in BEST:
+                cls[best] += 1
             ft = [float(r["first_solution_s"]) for r in runs[x] if r["first_solution_s"]]
             if ft:
                 times.append(statistics.median(ft))

@@ -1,0 +1,10 @@
+bash: /vol/bitbucket/tg4018/anaconda3/envs/logic/lib/libtinfo.so.6: no version information available (required by bash)
+JVM started successfully
+VERDICT {"id": "run3_trivial_arbiter_2_fastlas", "trace": 2, "verdict": "not decided", "preferred": 126, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 127, "seconds": 235}
+VERDICT {"id": "run4_trivial_arbiter_2_fastlas", "trace": 2, "verdict": "not decided", "preferred": 79, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 80, "seconds": 48}
+VERDICT {"id": "run5_trivial_arbiter_1_fastlas", "trace": 1, "verdict": "not decided", "preferred": 81, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 82, "seconds": 49}
+VERDICT {"id": "run4_trivial_arbiter_0_fastlas", "trace": 0, "verdict": "not decided", "preferred": 71, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 72, "seconds": 43}
+VERDICT {"id": "run5_trivial_arbiter_3_fastlas", "trace": 3, "verdict": "not decided", "preferred": 71, "baseline": 2, "kept": 2, "left_out": [], "witnesses": {"spec_0.spectra": "spec_0.spectra"}, "no_witness": ["spec_1.spectra"], "witness_realisable": {"spec_0.spectra": true}, "comparisons": 72, "seconds": 43}
+Shutting down JVM...
+JVM shutdown initiated...
+JVM shutdown complete.

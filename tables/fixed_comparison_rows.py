@@ -10,13 +10,15 @@ fixed_guarantees.csv (over Phi_l, the semantically distinct merged solutions of 
 class from results/posthoc_2026-12-10/sem63; the *_syntactic columns keep the earlier textual counts: the range of the
 guarantees a solution removes and keeps only in degraded forms, and how many solutions change a guarantee that no
 baseline solution of the row changes). A search whose runs found solutions but whose merges did not finish (Arbiter
-with FastLAS: no merged count in fixed_runs.csv) has a dagger in all five cells.
+with FastLAS: no merged count in fixed_runs.csv) has a dagger in the four Phi_l cells, and in Class unless its runs
+have a class. A search whose runs differ in class is reported in the class of its best run (S, B, O, F, in that order).
 """
 import csv, sys
 from fixed_trace_rows import NAMES, START, runs_by_search, search_keys
 
 D = sys.argv[1]
 CLASS = {"S": "S", "B": "B", "O": "O", "F": "F", "--": "--"}
+BEST = ("S", "B", "O", "F")     # a search whose runs differ in class is reported in the class of its best run
 
 
 def rng(a, b):
@@ -38,16 +40,18 @@ def baseline(c, t, k, learners):
 def cells(c, t, k, l, rs):
     if not rs:
         return [""] * 5
-    classes = {r["class_g"] for r in rs}
-    if len(classes) != 1:
-        print(f"warning: {c} {t} {k} {l}: classes differ over the runs: {classes}", file=sys.stderr)
+    classes = [r["class_g"] for r in rs]
+    best = min((x for x in classes if x in BEST), key=BEST.index, default=rs[0]["class_g"])
+    if len(set(classes)) != 1:
+        print(f"warning: {c} {t} {k} {l}: classes differ over the runs: {classes}; the best run's, {best}", file=sys.stderr)
     g = guar[(c, t, k, l)]
     if not any(r["merged"] for r in rs) and any(int(r["found"] or 0) for r in rs):
-        return [r"\dag"] * 5        # solutions found, merges not finished (Arbiter with FastLAS)
+        # solutions found, merges not finished (Arbiter with FastLAS): no Phi_l; the class when the runs have one
+        return [r"\dag"] * 4 + [CLASS[best] if best else r"\dag"]
     if not int(g["phi_l"] or 0):
-        return ["--"] * 4 + [CLASS[rs[0]["class_g"]]]
+        return ["--"] * 4 + [CLASS[best]]
     return [g["phi_l"], rng(g["removes_min"], g["removes_max"]), rng(g["degrades_min"], g["degrades_max"]),
-            g["outside"], CLASS[rs[0]["class_g"]]]
+            g["outside"], CLASS[best]]
 
 
 runs = runs_by_search(D)

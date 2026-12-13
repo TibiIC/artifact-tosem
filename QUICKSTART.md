@@ -186,8 +186,10 @@ solutions, class).
 - **Arbiter** (10 trivial-start targets, traces 0–4 with both learners; `results/arbiter63/`): with ILASP every search
   merges its 40 preferred solutions into 234 and is a failure. With FastLAS the searches found and filtered their
   solutions (Found and Preferred in Tables 4 and 12), but no merge finished: MARCO had not completed the core
-  enumeration of any FastLAS union after more than 40 hours. These cells carry a dagger in Tables 4, 12 and 13, and
-  `fixed_runs.csv` leaves their Merged and class empty. The merge is the final step above and needs no search: to run or
+  enumeration of any FastLAS union after more than 40 hours. Merged carries a dagger in Tables 4, 12 and 13, and
+  `fixed_runs.csv` leaves it empty. The class of each run is still decided exactly, from the union and the trivial
+  solutions, without the merge (`results/arbiter63/classes/`): 13 of the 25 runs are a success and 12 a failure, and a
+  search whose runs differ is reported in the class of its best run, so every trace is a success with FastLAS. The merge is the final step above and needs no search: to run or
   rerun one, `SPEC_REPAIR_TRIVIALGD_CORES=marco python -u scripts/filter_then_merge.py <search output directory>` from
   `code/`, as `run_fixed.sh` does. There is no resume in this version: a stopped final step starts again from the search's
   final specifications (filtering, then the merge).

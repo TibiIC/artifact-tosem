@@ -1,0 +1,26 @@
+id	run	trace	class	earlyS_spec0_witness	a_R_size	a_R_realisable	a_R_vs_spec1	i_spec1_failing_g	ii_spec0_W	ii_spec0_W_realisable	ii_spec0_W_is_MSS	ii_spec0_first_h	ii_spec1_W	ii_spec1_W_realisable	ii_spec1_W_is_MSS	ii_spec1_first_h
+run1_trivial_arbiter_0_fastlas	1	0	S	spec_0.spectra	41	True	=	None	52	True	False	guarantee3_1_0	60	True	False	guarantee2_1_5
+run1_trivial_arbiter_1_fastlas	1	1	S	spec_0.spectra	40	True	=	None	51	True	False	guarantee3_1_0	59	True	False	guarantee2_1_5
+run1_trivial_arbiter_2_fastlas	1	2	S	spec_0.spectra	41	True	=	None	53	True	False	guarantee3_1_0	61	True	False	guarantee2_1_5
+run1_trivial_arbiter_3_fastlas	1	3	S	spec_0.spectra	41	True	=	None	53	True	False	guarantee3_1_0	61	True	False	guarantee2_1_5
+run1_trivial_arbiter_4_fastlas	1	4	S	spec_0.spectra	39	True	=	None	50	True	False	guarantee3_1_0	58	True	False	guarantee2_1_5
+run2_trivial_arbiter_0_fastlas	2	0	S	spec_0.spectra	39	True	=	None	49	True	False	guarantee3_1_0	58	True	False	guarantee2_1_5
+run2_trivial_arbiter_1_fastlas	2	1	S	spec_0.spectra	39	True	=	None	47	True	False	guarantee3_1_0	57	True	False	guarantee2_1_5
+run2_trivial_arbiter_2_fastlas	2	2	S	spec_0.spectra	39	True	=	None	47	True	False	guarantee3_1_0	57	True	False	guarantee2_1_5
+run2_trivial_arbiter_3_fastlas	2	3	F	spec_0.spectra	33	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	37	True	False	guarantee3_1_0	51	True	False	guarantee2_1_5
+run2_trivial_arbiter_4_fastlas	2	4	F	spec_0.spectra	33	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	37	True	False	guarantee3_1_0	51	True	False	guarantee2_1_5
+run3_trivial_arbiter_0_fastlas	3	0	S	spec_0.spectra	40	True	=	None	47	True	False	guarantee3_1_0	58	True	False	guarantee2_1_5
+run3_trivial_arbiter_1_fastlas	3	1	S	spec_0.spectra	40	True	=	None	47	True	False	guarantee3_1_0	58	True	False	guarantee2_1_5
+run3_trivial_arbiter_2_fastlas	3	2	S	spec_0.spectra	41	True	=	None	54	True	False	guarantee3_1_0	61	True	False	guarantee2_1_5
+run3_trivial_arbiter_3_fastlas	3	3	S	spec_0.spectra	41	True	=	None	52	True	False	guarantee3_1_0	61	True	False	guarantee2_1_5
+run3_trivial_arbiter_4_fastlas	3	4	F	spec_0.spectra	33	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	37	True	False	guarantee3_1_0	51	True	False	guarantee2_1_5
+run4_trivial_arbiter_0_fastlas	4	0	F	spec_0.spectra	33	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	37	True	False	guarantee3_1_0	51	True	False	guarantee2_1_5
+run4_trivial_arbiter_1_fastlas	4	1	F	spec_0.spectra	37	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	41	True	False	guarantee3_1_0	55	True	False	guarantee2_1_5
+run4_trivial_arbiter_2_fastlas	4	2	F	spec_0.spectra	37	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	41	True	False	guarantee3_1_0	55	True	False	guarantee2_1_5
+run4_trivial_arbiter_3_fastlas	4	3	F	spec_0.spectra	36	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	39	True	False	guarantee3_1_0	55	True	False	guarantee2_1_5
+run4_trivial_arbiter_4_fastlas	4	4	F	spec_0.spectra	36	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	43	True	False	guarantee3_1_0	55	True	False	guarantee2_1_5
+run5_trivial_arbiter_0_fastlas	5	0	F	spec_0.spectra	36	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	48	True	False	guarantee3_1_0	55	True	False	guarantee2_1_5
+run5_trivial_arbiter_1_fastlas	5	1	F	spec_0.spectra	36	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	46	True	False	guarantee3_1_0	55	True	False	guarantee2_1_5
+run5_trivial_arbiter_2_fastlas	5	2	F	spec_0.spectra	33	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	37	True	False	guarantee3_1_0	51	True	False	guarantee2_1_5
+run5_trivial_arbiter_3_fastlas	5	3	F	spec_0.spectra	33	True	>	G(a | !truncated_path_alive | (!g1 & !g2))	37	True	False	guarantee3_1_0	51	True	False	guarantee2_1_5
+run5_trivial_arbiter_4_fastlas	5	4	S	spec_0.spectra	39	True	=	None	47	True	False	guarantee3_1_0	57	True	False	guarantee2_1_5

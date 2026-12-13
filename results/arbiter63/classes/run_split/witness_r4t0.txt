@@ -1,0 +1,17 @@
+compare_roots.py U(run4_trivial_arbiter_0_fastlas) vs spec_1 of trace 0 (fixed/art/code, TRUNCATED), failing PIECE lines:
+PIECE {"type": "gar", "direction": "left=>right", "root": "guarantee3_1", "right": "G(a | !truncated_path_alive | (!g1 & !g2))", "holds": false, "sub": 32, "rounds": 1, "seconds": 2.1, "witness": "!a & g1 & !g2 & r1 & !r2 & truncated_path_alive; cycle{!a & !g1 & !g2 & !r1 & !r2 & !truncated_path_alive}", "fallback": false}
+PIECE {"type": "gar", "direction": "right=>left", "root": "guarantee1_1", "right": "G(!r1 | F(g1 | !truncated_path_alive))", "holds": false, "sub": 0, "rounds": 1, "seconds": 3.6, "witness": "cycle{!a & !g1 & !g2 & r1 & !r2 & truncated_path_alive}", "fallback": false}
+
+split_check.py (found = final_specs of the search, preferred = filterPreferred output):
+run1_trivial_arbiter_0_fastlas found 591 preferred 118
+   G(((a=false&g2=false)->(g1=false&g2=false))): in 35 found, 15 preferred
+   G((a=false->((g1=false&g2=false)|(g1=true&r1=true)))): in 4 found, 1 preferred
+   G((((a=false&g2=false)&next(g2=false))->(g1=false&g2=false))): in 1 found, 1 preferred
+   G(((a=false&r1=false)->(g1=false&g2=false))): in 4 found, 0 preferred
+   G((a=false->(g1=false&g2=false))): in 0 found, 0 preferred
+run4_trivial_arbiter_0_fastlas found 368 preferred 71
+   G(((a=false&g2=false)->(g1=false&g2=false))): in 0 found, 0 preferred
+   G((a=false->((g1=false&g2=false)|(g1=true&r1=true)))): in 0 found, 0 preferred
+   G((((a=false&g2=false)&next(g2=false))->(g1=false&g2=false))): in 0 found, 0 preferred
+   G(((a=false&r1=false)->(g1=false&g2=false))): in 4 found, 1 preferred
+   G((a=false->(g1=false&g2=false))): in 0 found, 0 preferred

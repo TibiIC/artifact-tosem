@@ -17,6 +17,7 @@ python tables/fixed_rows.py results                                 # Table 4: A
 | `bench.tsv`, `table12.tsv` | per trace and learner: status counts, Found / Preferred / Merged per run and their medians, First (median, min, max) |
 | `table13.tsv` | per trace and learner over Φ_l: Removes, Degrades and Outside, textual and strict (a degraded form equivalent to the original formula does not count); the paper's Table 13 uses the strict columns |
 | `degrades.tsv` | per trace: min–max guarantees the trivial solutions remove (1–2 of 4) |
+| `classes/` | the FastLAS class of every run without the merges: early S, tests (a), (i), (ii) on the union of each search and the trace's two trivial solutions (`compare_roots.py` and Spectra), the scripts, per-search evidence (JSON lines, the union U, R and W as `.spectra`), `classes.tsv` |
 | `arbiter63_csv_rows.py` | turns the files above into the CSV rows; checks each stage-1 log against `runs.tsv` |
 | `scripts/` | `arbiter_rows63.py` (runs, bench, Tables 12 and 13), `sem63arb.py` (semantic classes of Φ_l, as `posthoc_2026-12-10/sem63`), `gexplain63.py` (per-guarantee changes), `stage1_only.py`; `deps/runs626.py` is the helper they import |
 
@@ -25,8 +26,10 @@ Results:
   into 234; every run is a failure against the trivial solutions (spec_1 of each trace, which removes guarantee1_1 and
   guarantee2_1, is incomparable to every merged solution). Run 5 of trace 4 stopped at 48 GiB after 3,502 s; its 170
   solutions were post-processed as usual (status `rc=1` in `fixed_runs.csv`, as that file records running out of memory).
-- **FastLAS**: Found 338–621 and Preferred 71–126 per run. Its merges did not finish: the dagger in Tables 4, 12 and 13,
-  and an empty Merged and class in `fixed_runs.csv`. `tables/fixed_rows.py`, `fixed_trace_rows.py` and
+- **FastLAS**: Found 338–621 and Preferred 71–126 per run. Its merges did not finish: the dagger for Merged in Tables 4
+  and 12 and for Φ_l, Removes, Degrades and Outside in Table 13, and an empty Merged in `fixed_runs.csv`. Its class is
+  decided exactly without the merges (`classes/`, README there): 13 runs S, 12 F; every trace has an S run, so each
+  search is S by the class of its best run, the rule the tables apply when the runs of a search differ. `tables/fixed_rows.py`, `fixed_trace_rows.py` and
   `fixed_comparison_rows.py` print the dagger for a search that found solutions but has no merged count. The final
   step's MARCO (`SPEC_REPAIR_TRIVIALGD_CORES=marco`) had not finished any FastLAS merge after more than 40 hours
   (13 Dec 2026).
