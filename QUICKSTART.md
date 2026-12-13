@@ -16,7 +16,10 @@ fixed assumptions of Section 6.3. To use the tool on your own specification, see
 - *Run labels*: `run1` … `run5` are the five runs of every search, `smoke` the smoke test, `cacheoff1` … `cacheoff5`
   the runs with the caches off (RQ3).
 
-```
+**Code blocks.** A command to run is headed by where to run it, *On your machine* or *Inside the container*. A block
+headed *Output* shows what a command prints, and is not run.
+
+```text
 artifact-tosem/
 ├── QUICKSTART.md         this file
 ├── USAGE.md              using the tool on your own specification and trace
@@ -40,12 +43,14 @@ artifact-tosem/
 - **Build time.** The build compiles clingo, FastLAS and Spot from source. It took 26 min on an Apple M-series
   laptop, where Docker builds the amd64 image under emulation. On an x86-64 machine it should be faster (not measured).
 - **Memory.** A search needs under 2 GB in most cases, and up to 48 GB on the largest ones (ColorSort in Section 6.2,
-  Arbiter with ILASP in Section 6.3). The hardware and times of the paper's runs are in [§3](#3-the-full-evaluation).
+  Arbiter with ILASP in Section 6.3).
 - **To run without Docker**, see [§9](#9-without-docker).
 
 ## 1. Install
 
-```
+On your machine:
+
+```sh
 docker build --platform linux/amd64 -t spec-repair-tosem .
 ```
 
@@ -53,14 +58,18 @@ docker build --platform linux/amd64 -t spec-repair-tosem .
 
 ## 2. Smoke test (a few minutes)
 
-```
+On your machine:
+
+```sh
 docker run --platform linux/amd64 --rm spec-repair-tosem bash experiments/smoke_test.sh
 ```
 
 It runs one case study end to end with both learners: the searches on Minepump, trace 0, with FastLAS and with
-ILASP, their final steps, the baseline, and the RQ1 comparisons. It prints:
+ILASP, their final steps, the baseline, and the RQ1 comparisons.
 
-```
+Output:
+
+```text
 == 1/5 search: minepump trace 0, FastLAS
 minepump t0 fastlas: rc=0 (finished) …s, 19 realisable candidate(s) in /opt/artifact/code/tests/test_files/out/case_study_3/minepump_trace0_fastlas_ogis_smoke
 == 2/5 search: minepump trace 0, ILASP
@@ -84,19 +93,23 @@ candidates can differ by a few on other machines. The verdicts should not differ
 
 ## 3. The full evaluation
 
-Copy the paper's results first. The runs overwrite the CSVs they regenerate, and the table scripts also need the
-files they do not regenerate, such as `buckworth_times.csv` and the counts of Table 11 in
-`posthoc_2026-12-10/table11/`.
+On your machine:
 
+```sh
+docker run --platform linux/amd64 --rm -it \
+    -v "$PWD/out:/opt/artifact/code/tests/test_files/out" \
+    -v spec-repair-results:/opt/artifact/results \
+    spec-repair-tosem bash
 ```
-cp -r results my_results
-docker run --platform linux/amd64 --rm -it -v "$PWD/out:/opt/artifact/code/tests/test_files/out" \
-    -v "$PWD/my_results:/opt/artifact/results" spec-repair-tosem bash
-```
+
+The searches write to `out/` on your machine. `spec-repair-results` is a Docker volume, which Docker fills with the
+paper's `results/` the first time. The runs overwrite there only the CSVs they regenerate, and the table scripts
+still find the files they do not regenerate, such as `buckworth_times.csv`. The volume keeps your results between
+containers.
 
 Inside the container:
 
-```
+```sh
 bash experiments/run_all.sh 8           # every search 5 times, the baseline, the final step; 8 in parallel
 python experiments/run_comparisons.py --jobs 8
 python tables/build_csvs.py             # results/searches.csv, classes.csv, rq4.csv
@@ -111,21 +124,16 @@ python tables/plot_times.py             # results/learner_times.pdf
 - The settings (the 1 h limit, the FastLAS hypothesis cap, the caches, the Java heap) are in `experiments/settings.sh`.
 - RQ3's runs with both caches off: `bash experiments/run_cacheoff.sh 8`.
 
-**Hardware and times of the paper's runs.**
-
-- Each search ran alone on one core of an AMD EPYC 7742 (Slurm, 48 GB memory limit, 40 GB Java heap).
-- One round of the 110 searches of the 11 specifications other than Arbiter took 14.2 h of search time. Ten of them
-  stopped at the 1 h limit, all with ILASP (ColorSort 0–4, GenBuf 0, 2, 3, 4, Lift 4). The five rounds take about
-  71 core-hours. The 10 searches of Arbiter take under a minute each.
-- The baseline took 1.6 h on the 55 case studies where it finishes (ColorSort 0, 1, 3, 4 take 19–26 min each, the
-  rest a few minutes at most), plus 1 h on each GenBuf trace, where it stops at its limit (`BASELINE_SECONDS`), so
-  about 6.6 h in all. The final step takes about 25 min per round.
-
 The comparisons are exact (Spot, no time limit), and most take seconds.
 
 ## 4. Tables and figure
 
-`results/` holds the files of the paper's runs, so every table can be regenerated without rerunning anything.
+`results/` holds the files of the paper's runs, so every table can be regenerated without rerunning anything. Run the
+scripts inside the container, as in §3, or in a fresh one, e.g. on your machine:
+
+```sh
+docker run --platform linux/amd64 --rm spec-repair-tosem python tables/fixed_rows.py results
+```
 
 | Paper | Generated by | From |
 |---|---|---|
@@ -142,9 +150,11 @@ Table 10 with the times of Buckworth et al.'s tool come from `buckworth_times.cs
 `--`). `results/README.md` gives the source of each file.
 
 The memory peaks and the shares of learning and realisability checks in Section 6.2 (RQ3) come from the log lines
-in `results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz`. This gives `results/rq3_resources.tsv` byte for byte:
+in `results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz`. This gives `results/rq3_resources.tsv` byte for byte.
 
-```
+Inside the container:
+
+```sh
 python results/posthoc_2026-12-10/rq3/rq3_from_extract.py results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz out.tsv
 ```
 
@@ -172,7 +182,9 @@ learner) in `experiments/fixed_targets.tsv`, the search starts from the assumpti
 original guarantees, and runs only the guarantee loop of Algorithm 3 (`code/scripts/run_fixed_assumptions.py`). Its
 learned solutions are compared with that baseline on guarantees only (`experiments/compare_fixed.py`).
 
-```
+Inside the container (§3):
+
+```sh
 bash experiments/run_baseline.sh gyro 0                 # the trivial solutions of the trace, if not made yet
 bash experiments/run_fixed.sh gyro 0 fastlas            # one target, from the first trivial solution
 bash experiments/run_all_fixed.sh 4                     # every target, five times, 4 in parallel
