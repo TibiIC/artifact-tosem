@@ -1,0 +1,4 @@
+row	unit	mode	journal_class	trunc_class	inf_class	pairs	sanity_mismatches	verdicts_changed	relations_changed	changes	flipped_directions	witness_lengths
+62rq2arb	arbiter|0|ilasp	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2arb	arbiter|1|fastlas	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2arb	arbiter|4|fastlas	full	failure	failure	failure	1	0	0	0	{}	0	

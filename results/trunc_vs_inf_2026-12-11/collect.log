@@ -1,0 +1,97 @@
+colorsort|0|fastlas 2 1 failure failure
+colorsort|1|fastlas 2 1 failure failure
+elevator|1|ilasp 1 1 failure failure
+elevator|2|ilasp 1 1 failure failure
+genbuf|3|fastlas 3 2 failure failure
+gyro|0|fastlas 1 1 failure failure
+gyro|0|ilasp 1 2 failure failure
+gyro|1|fastlas 1 3 failure failure
+gyro|3|fastlas 1 2 failure failure
+gyro|4|fastlas 1 2 failure failure
+lift|0|ilasp 1 1 failure failure
+lift|1|fastlas 2 3 failure failure
+lift|2|fastlas 1 1 failure failure
+lift|4|fastlas 1 3 failure failure
+minepump_liveness|0|ilasp 1 4 failure failure
+pcar|2|ilasp 1 1 failure failure
+pcar|3|fastlas 1 3 failure failure
+pcar|3|ilasp 1 1 failure failure
+pcar|4|fastlas 2 1 failure failure
+traffic_single|1|fastlas 1 1 failure failure
+6.3 result records for the targets: 5267 of 49789
+theirs_gyro_0_fastlas|run1 6 1 failure failure
+theirs_gyro_0_fastlas|run2 6 1 failure failure
+theirs_gyro_0_fastlas|run3 6 1 failure failure
+theirs_gyro_0_fastlas|run4 6 1 failure failure
+theirs_gyro_0_fastlas|run5 7 1 failure failure
+theirs_gyro_1_fastlas|run1 6 2 failure failure
+theirs_gyro_1_fastlas|run2 6 2 failure failure
+theirs_gyro_1_fastlas|run3 6 2 failure failure
+theirs_gyro_1_fastlas|run4 6 2 failure failure
+theirs_gyro_1_fastlas|run5 7 2 failure failure
+theirs_gyro_2_fastlas|run1 4 3 failure failure
+theirs_gyro_2_fastlas|run2 4 3 failure failure
+theirs_gyro_2_fastlas|run3 4 3 failure failure
+theirs_gyro_2_fastlas|run4 4 3 failure failure
+theirs_gyro_2_fastlas|run5 4 3 failure failure
+trivial_gyro_0_fastlas|run1 4 3 better or equivalent better or equivalent
+trivial_gyro_0_fastlas|run2 4 3 better or equivalent better or equivalent
+trivial_gyro_0_fastlas|run3 4 3 better or equivalent better or equivalent
+trivial_gyro_0_fastlas|run4 4 3 better or equivalent better or equivalent
+trivial_gyro_0_fastlas|run5 4 3 better or equivalent better or equivalent
+trivial_gyro_0_ilasp|run1 14 3 better or equivalent better or equivalent
+trivial_gyro_0_ilasp|run2 5 3 better or equivalent better or equivalent
+trivial_gyro_0_ilasp|run3 5 3 better or equivalent better or equivalent
+trivial_gyro_0_ilasp|run4 14 3 better or equivalent better or equivalent
+trivial_gyro_0_ilasp|run5 5 3 better or equivalent better or equivalent
+trivial_gyro_1_fastlas|run1 4 3 better or equivalent better or equivalent
+trivial_gyro_1_fastlas|run2 4 3 better or equivalent better or equivalent
+trivial_gyro_1_fastlas|run3 4 3 better or equivalent better or equivalent
+trivial_gyro_1_fastlas|run4 4 3 better or equivalent better or equivalent
+trivial_gyro_1_fastlas|run5 4 3 better or equivalent better or equivalent
+trivial_gyro_1_ilasp|run1 14 3 better or equivalent better or equivalent
+trivial_gyro_1_ilasp|run2 14 3 better or equivalent better or equivalent
+trivial_gyro_1_ilasp|run3 5 3 better or equivalent better or equivalent
+trivial_gyro_1_ilasp|run4 14 3 better or equivalent better or equivalent
+trivial_gyro_1_ilasp|run5 5 3 better or equivalent better or equivalent
+trivial_gyro_2_fastlas|run1 4 3 better or equivalent better or equivalent
+trivial_gyro_2_fastlas|run2 4 3 better or equivalent better or equivalent
+trivial_gyro_2_fastlas|run3 4 3 better or equivalent better or equivalent
+trivial_gyro_2_fastlas|run4 4 3 better or equivalent better or equivalent
+trivial_gyro_2_fastlas|run5 4 3 better or equivalent better or equivalent
+trivial_gyro_2_ilasp|run1 14 3 better or equivalent better or equivalent
+trivial_gyro_2_ilasp|run2 5 3 better or equivalent better or equivalent
+trivial_gyro_2_ilasp|run3 5 3 better or equivalent better or equivalent
+trivial_gyro_2_ilasp|run4 5 3 better or equivalent better or equivalent
+trivial_gyro_2_ilasp|run5 5 3 better or equivalent better or equivalent
+trivial_gyro_3_fastlas|run1 4 3 better or equivalent better or equivalent
+trivial_gyro_3_fastlas|run2 4 3 better or equivalent better or equivalent
+trivial_gyro_3_fastlas|run3 4 3 better or equivalent better or equivalent
+trivial_gyro_3_fastlas|run4 4 3 better or equivalent better or equivalent
+trivial_gyro_3_fastlas|run5 4 3 better or equivalent better or equivalent
+trivial_gyro_3_ilasp|run1 5 3 better or equivalent better or equivalent
+trivial_gyro_3_ilasp|run2 14 3 better or equivalent better or equivalent
+trivial_gyro_3_ilasp|run3 14 3 better or equivalent better or equivalent
+trivial_gyro_3_ilasp|run4 14 3 better or equivalent better or equivalent
+trivial_gyro_3_ilasp|run5 14 3 better or equivalent better or equivalent
+trivial_gyro_4_fastlas|run1 4 3 better or equivalent better or equivalent
+trivial_gyro_4_fastlas|run2 4 3 better or equivalent better or equivalent
+trivial_gyro_4_fastlas|run3 4 3 better or equivalent better or equivalent
+trivial_gyro_4_fastlas|run4 4 3 better or equivalent better or equivalent
+trivial_gyro_4_fastlas|run5 4 3 better or equivalent better or equivalent
+trivial_gyro_4_ilasp|run1 14 3 better or equivalent better or equivalent
+trivial_gyro_4_ilasp|run2 14 3 better or equivalent better or equivalent
+trivial_gyro_4_ilasp|run3 14 3 better or equivalent better or equivalent
+trivial_gyro_4_ilasp|run4 14 3 better or equivalent better or equivalent
+trivial_gyro_4_ilasp|run5 14 3 better or equivalent better or equivalent
+trivial_lift_1_fastlas|run1 26 10 better or equivalent better or equivalent
+trivial_lift_1_fastlas|run2 32 10 better or equivalent better or equivalent
+trivial_lift_1_fastlas|run3 32 10 better or equivalent better or equivalent
+trivial_lift_1_fastlas|run4 32 10 better or equivalent better or equivalent
+trivial_lift_1_fastlas|run5 26 10 better or equivalent better or equivalent
+trivial_lift_4_fastlas|run1 14 14 better or equivalent better or equivalent
+trivial_lift_4_fastlas|run2 28 14 better or equivalent better or equivalent
+trivial_lift_4_fastlas|run3 28 14 better or equivalent better or equivalent
+trivial_lift_4_fastlas|run4 50 14 better or equivalent better or equivalent
+trivial_lift_4_fastlas|run5 19 14 better or equivalent better or equivalent
+units 95 pairs 4704 mismatching recomputed classes: []

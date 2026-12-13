@@ -1,0 +1,11 @@
+trace	learner	phi_l_semantic	status	merged_per_run	phi_l_textual	classes
+0	fastlas		cap:5		0	////
+0	ilasp	234	cap:5	234/234/234/234/234	234	failure/failure/failure/failure/failure
+1	fastlas		cap:5		0	////
+1	ilasp	234	cap:5	234/234/234/234/234	234	failure/failure/failure/failure/failure
+2	fastlas		cap:5		0	////
+2	ilasp	234	cap:5	234/234/234/234/234	234	failure/failure/failure/failure/failure
+3	fastlas		cap:5		0	////
+3	ilasp	234	cap:5	234/234/234/234/234	234	failure/failure/failure/failure/failure
+4	fastlas		cap:5		0	////
+4	ilasp	234	OOM:1 cap:4	234/234/234/234/234	234	failure/failure/failure/failure/failure

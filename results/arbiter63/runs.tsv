@@ -1,0 +1,51 @@
+run	trace	learner	status	secs	final_specs	ftm_rc	preferred	merged	rq1_class	left_out	valid_found	excluded	first_valid_s
+1	0	fastlas	cap	3600.4	591						591		11.5
+2	0	fastlas	cap	3600.6	576						576		11.7
+3	0	fastlas	cap	3600.4	559						559		11.9
+4	0	fastlas	cap	3600.5	368						368		12.1
+5	0	fastlas	cap	3600.5	471						471		12.4
+1	0	ilasp	cap	3600.4	170	0	40	234	failure	226	170		5.7
+2	0	ilasp	cap	3600.5	170	0	40	234	failure	226	170		6.2
+3	0	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.7
+4	0	ilasp	cap	3600.3	170	0	40	234	failure	226	170		6.2
+5	0	ilasp	cap	3600.6	170	0	40	234	failure	226	170		6.2
+1	1	fastlas	cap	3600.5	585						585		11.6
+2	1	fastlas	cap	3600.6	530						530		12.0
+3	1	fastlas	cap	3600.5	553						553		11.9
+4	1	fastlas	cap	3600.5	405						405		11.8
+5	1	fastlas	cap	3601.7	464						464		12.5
+1	1	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.6
+2	1	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.8
+3	1	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.7
+4	1	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.7
+5	1	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.9
+1	2	fastlas	cap	3600.5	586						586		12.0
+2	2	fastlas	cap	3600.9	530						530		12.3
+3	2	fastlas	cap	3600.4	621						621		12.0
+4	2	fastlas	cap	3600.5	400						400		11.9
+5	2	fastlas	cap	3600.4	376						376		12.2
+1	2	ilasp	cap	3600.5	170	0	40	234	failure	226	170		6.2
+2	2	ilasp	cap	3601.1	170	0	40	234	failure	226	170		5.9
+3	2	ilasp	cap	3600.6	170	0	40	234	failure	226	170		5.7
+4	2	ilasp	cap	3600.4	170	0	40	234	failure	226	170		5.7
+5	2	ilasp	cap	3600.5	170	0	40	234	failure	226	170		6.4
+1	3	fastlas	cap	3600.6	601						601		11.6
+2	3	fastlas	cap	3600.4	349						349		11.8
+3	3	fastlas	cap	3601.8	609						609		11.8
+4	3	fastlas	cap	3600.5	386						386		12.3
+5	3	fastlas	cap	3600.5	374						374		12.2
+1	3	ilasp	cap	3600.4	170	0	40	234	failure	226	170		5.9
+2	3	ilasp	cap	3600.6	170	0	40	234	failure	226	170		5.5
+3	3	ilasp	cap	3600.6	170	0	40	234	failure	226	170		5.5
+4	3	ilasp	cap	3600.7	170	0	40	234	failure	226	170		5.6
+5	3	ilasp	cap	3600.5	170	0	40	234	failure	226	170		6.1
+1	4	fastlas	cap	3600.5	581						581		12.0
+2	4	fastlas	cap	3600.6	338						338		12.0
+3	4	fastlas	cap	3600.8	364						364		12.0
+4	4	fastlas	cap	3600.6	395						395		12.3
+5	4	fastlas	cap	3600.5	529						529		11.6
+1	4	ilasp	cap	3600.6	170	0	40	234	failure	226	170		6.3
+2	4	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.5
+3	4	ilasp	cap	3600.4	170	0	40	234	failure	226	170		5.9
+4	4	ilasp	cap	3600.5	170	0	40	234	failure	226	170		5.8
+5	4	ilasp	OOM	3502.2	170	0	40	234	failure	226	170		5.3

@@ -1,0 +1,2 @@
+stage 0  final specs on disk          576
+stage 1  filterPreferred              108   (|A*| = 0 assumptions)

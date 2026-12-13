@@ -1,0 +1,6 @@
+rows ['62rq2arb']: 3 units, 5 pairs, 24 distinct implications, 24 to decide
+  24/24 decided after 0s
+arbiter|0|ilasp failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+arbiter|1|fastlas failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+arbiter|4|fastlas failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+written /vol/bitbucket/tg4018/tvi_2026-12-11/tvi_62rq2arb.json

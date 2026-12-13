@@ -1,0 +1,2 @@
+row	unit	mode	journal_class	trunc_class	inf_class	pairs	sanity_mismatches	verdicts_changed	relations_changed	changes	flipped_directions	witness_lengths
+arb63i	arbiter_0_ilasp|run1	gar	failure	failure	success	468	0	1	1	{"incomparable -> left": 1}	1	1

@@ -1,0 +1,55 @@
+{
+ "rows": [
+  "62rq2arb"
+ ],
+ "units": [
+  {
+   "row": "62rq2arb",
+   "unit": "arbiter|0|ilasp",
+   "mode": "full",
+   "journal_class": "failure",
+   "recomputed_class_from_journal_verdicts": "failure",
+   "pairs": 2,
+   "trunc_class": "failure",
+   "inf_class": "failure",
+   "sanity_mismatches": 0,
+   "verdicts_changed": 0,
+   "relations_changed": 0,
+   "changes": {},
+   "flipped_pairs": [],
+   "max_witness_length": null
+  },
+  {
+   "row": "62rq2arb",
+   "unit": "arbiter|1|fastlas",
+   "mode": "full",
+   "journal_class": "failure",
+   "recomputed_class_from_journal_verdicts": "failure",
+   "pairs": 2,
+   "trunc_class": "failure",
+   "inf_class": "failure",
+   "sanity_mismatches": 0,
+   "verdicts_changed": 0,
+   "relations_changed": 0,
+   "changes": {},
+   "flipped_pairs": [],
+   "max_witness_length": null
+  },
+  {
+   "row": "62rq2arb",
+   "unit": "arbiter|4|fastlas",
+   "mode": "full",
+   "journal_class": "failure",
+   "recomputed_class_from_journal_verdicts": "failure",
+   "pairs": 1,
+   "trunc_class": "failure",
+   "inf_class": "failure",
+   "sanity_mismatches": 0,
+   "verdicts_changed": 0,
+   "relations_changed": 0,
+   "changes": {},
+   "flipped_pairs": [],
+   "max_witness_length": null
+  }
+ ]
+}

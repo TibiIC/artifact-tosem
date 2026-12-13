@@ -120,7 +120,7 @@ same original assumption and adds others only when a counterexample requires it.
 | tab:summary_fastlas, tab:summary_ilasp (Section 6.2) | `tables/paper_rows.py` | `classes.csv`, `searches.csv`, `rq4.csv` |
 | fig:learner_times | `tables/plot_times.py` | `results/searches.csv` |
 | 6.2 RQ3: memory peak, learning and realisability shares | `python results/posthoc_2026-12-10/rq3/rq3_from_extract.py results/posthoc_2026-12-10/rq3/perf_lines.tsv.gz out.tsv` | `perf_lines.tsv.gz` (the PERFMEM and PERFSUM lines of every run log); gives `results/rq3_resources.tsv` byte for byte |
-| tab:guarantee_adaptation (Section 6.3) | `tables/fixed_rows.py` | `results/fixed_runs.csv`, `fixed_targets.csv`, `fixed_baseline.csv` |
+| tab:guarantee_adaptation (Section 6.3) | `tables/fixed_rows.py` | `results/fixed_runs.csv`, `fixed_targets.csv` |
 | tab:searches_ga (Appendix C.3) | `tables/fixed_trace_rows.py` | `results/fixed_runs.csv` |
 | tab:comparisons_ga (Appendix C.3) | `tables/fixed_comparison_rows.py` (run from `tables/`) | `results/fixed_runs.csv`, `fixed_baseline.csv`, `fixed_guarantees.csv` |
 
@@ -166,7 +166,7 @@ Each target writes `code/tests/test_files/out/fixed_assumptions/<kind>_<case>_<t
 line of `code/tests/test_files/out/fixed.tsv` (search time and exit code, realisable candidates, learned
 solutions, class).
 
-- **Trivial start** (36 targets): runs from this artifact alone; it needs the trace's baseline
+- **Trivial start** (46 targets): runs from this artifact alone; it needs the trace's baseline
   (`run_baseline.sh`), and is compared with every trivial solution of the trace (RQ1).
 - **Buckworth start** (11 targets): starts from the assumptions of Buckworth et al.'s answer, which this artifact
   does not include (see section 5 of this guide). Give their answer for the target, and the answers to compare with:
@@ -183,6 +183,14 @@ solutions, class).
   guarantees than one of MARCO's: in 6 of the 25 run-1 merges it finished, MARCO's learned solutions were exactly
   the maximal ones of Punch's (in the other 19, the same cores and solutions); on 17 others it had not finished
   after more than a day. `FIXED_MERGE_CORES=compare` runs both and reports whether they agree.
+- **Arbiter** (10 trivial-start targets, traces 0–4 with both learners; `results/arbiter63/`): with ILASP every search
+  merges its 40 preferred solutions into 234 and is a failure. With FastLAS the searches found and filtered their
+  solutions (Found and Preferred in Tables 4 and 12), but no merge finished: MARCO had not completed the core
+  enumeration of any FastLAS union after more than 40 hours. These cells carry a dagger in Tables 4, 12 and 13, and
+  `fixed_runs.csv` leaves their Merged and class empty. The merge is the final step above and needs no search: to run or
+  rerun one, `SPEC_REPAIR_TRIVIALGD_CORES=marco python -u scripts/filter_then_merge.py <search output directory>` from
+  `code/`, as `run_fixed.sh` does. There is no resume in this version: a stopped final step starts again from the search's
+  final specifications (filtering, then the merge).
 
 ## 7. Regenerating the traces (optional)
 

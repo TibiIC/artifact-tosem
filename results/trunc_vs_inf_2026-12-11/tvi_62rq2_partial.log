@@ -1,0 +1,23 @@
+rows ['62rq2']: 19 units, 39 pairs, 208 distinct implications, 36 to decide
+  36/36 decided after 26s
+witnesses for 1 flipped directions
+colorsort|0|fastlas failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+colorsort|1|fastlas failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+elevator|1|ilasp failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+elevator|2|ilasp failure trunc: failure inf: success pairs 1 sanity_mismatch 0 pref_changed 1 {'incomparable -> left': 1} rel_changed 1
+gyro|0|fastlas failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+gyro|0|ilasp failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+gyro|1|fastlas failure trunc: failure inf: failure pairs 3 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+gyro|3|fastlas failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+gyro|4|fastlas failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+lift|0|ilasp failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+lift|1|fastlas failure trunc: failure inf: failure pairs 6 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+lift|2|fastlas failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+lift|4|fastlas failure trunc: failure inf: failure pairs 3 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+minepump_liveness|0|ilasp failure trunc: failure inf: failure pairs 4 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+pcar|2|ilasp failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+pcar|3|fastlas failure trunc: failure inf: failure pairs 3 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+pcar|3|ilasp failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+pcar|4|fastlas failure trunc: failure inf: failure pairs 2 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+traffic_single|1|fastlas failure trunc: failure inf: failure pairs 1 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+written /vol/bitbucket/tg4018/tvi_2026-12-11/tvi_62rq2_partial.json

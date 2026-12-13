@@ -1,0 +1,543 @@
+{
+ "reference": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/fixed/out/run1_trivial_arbiter_0_ilasp/preferred_merged_specs/spec_0.spectra",
+ "reference_size": 28,
+ "searches": {
+  "r1t0": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r1t1": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r1t2": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r1t3": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r1t4": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r2t0": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r2t1": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r2t2": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r2t3": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r2t4": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r3t0": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r3t1": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r3t2": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r3t3": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r3t4": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r4t0": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r4t1": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r4t2": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r4t3": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r4t4": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r5t0": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r5t1": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r5t2": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r5t3": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  },
+  "r5t4": {
+   "merged": 234,
+   "S_size": 26,
+   "contains_S": [
+    {
+     "spec": "spec_0.spectra",
+     "size": 28,
+     "same_as_r1t0": true,
+     "only_here": 0,
+     "only_r1t0": 0,
+     "witness": {
+      "holds": true,
+      "failing": []
+     }
+    }
+   ]
+  }
+ },
+ "trivial_spec_1": {
+  "t0": {
+   "path": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/base/art/code/tests/test_files/out/trivial_solutions/punch_2026-12-10/all/arbiter_trace0/spec_1.spectra",
+   "md5": "5fcfafb358072738adf34bddfc57cae5",
+   "guarantees": [
+    "G((a=false->(g1=false&g2=false)))",
+    "G((g1=false|g2=false))"
+   ],
+   "named_in_compare_log": {
+    "run1": false,
+    "run2": false,
+    "run3": false,
+    "run4": false,
+    "run5": false
+   },
+   "same_parsed_as_t0": true,
+   "witness": {
+    "holds": false,
+    "failing": [
+     "G((a=false->(g1=false&g2=false)))"
+    ]
+   }
+  },
+  "t1": {
+   "path": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/base/art/code/tests/test_files/out/trivial_solutions/punch_2026-12-10/all/arbiter_trace1/spec_1.spectra",
+   "md5": "5fcfafb358072738adf34bddfc57cae5",
+   "guarantees": [
+    "G((a=false->(g1=false&g2=false)))",
+    "G((g1=false|g2=false))"
+   ],
+   "named_in_compare_log": {
+    "run1": false,
+    "run2": false,
+    "run3": false,
+    "run4": false,
+    "run5": false
+   },
+   "same_parsed_as_t0": true,
+   "witness": {
+    "holds": false,
+    "failing": [
+     "G((a=false->(g1=false&g2=false)))"
+    ]
+   }
+  },
+  "t2": {
+   "path": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/base/art/code/tests/test_files/out/trivial_solutions/punch_2026-12-10/all/arbiter_trace2/spec_1.spectra",
+   "md5": "5fcfafb358072738adf34bddfc57cae5",
+   "guarantees": [
+    "G((a=false->(g1=false&g2=false)))",
+    "G((g1=false|g2=false))"
+   ],
+   "named_in_compare_log": {
+    "run1": false,
+    "run2": false,
+    "run3": false,
+    "run4": false,
+    "run5": false
+   },
+   "same_parsed_as_t0": true,
+   "witness": {
+    "holds": false,
+    "failing": [
+     "G((a=false->(g1=false&g2=false)))"
+    ]
+   }
+  },
+  "t3": {
+   "path": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/base/art/code/tests/test_files/out/trivial_solutions/punch_2026-12-10/all/arbiter_trace3/spec_1.spectra",
+   "md5": "5fcfafb358072738adf34bddfc57cae5",
+   "guarantees": [
+    "G((a=false->(g1=false&g2=false)))",
+    "G((g1=false|g2=false))"
+   ],
+   "named_in_compare_log": {
+    "run1": false,
+    "run2": false,
+    "run3": false,
+    "run4": false,
+    "run5": false
+   },
+   "same_parsed_as_t0": true,
+   "witness": {
+    "holds": false,
+    "failing": [
+     "G((a=false->(g1=false&g2=false)))"
+    ]
+   }
+  },
+  "t4": {
+   "path": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/base/art/code/tests/test_files/out/trivial_solutions/punch_2026-12-10/all/arbiter_trace4/spec_1.spectra",
+   "md5": "5fcfafb358072738adf34bddfc57cae5",
+   "guarantees": [
+    "G((a=false->(g1=false&g2=false)))",
+    "G((g1=false|g2=false))"
+   ],
+   "named_in_compare_log": {
+    "run1": false,
+    "run2": false,
+    "run3": false,
+    "run4": false,
+    "run5": false
+   },
+   "same_parsed_as_t0": true,
+   "witness": {
+    "holds": false,
+    "failing": [
+     "G((a=false->(g1=false&g2=false)))"
+    ]
+   }
+  }
+ }
+}

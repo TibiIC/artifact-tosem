@@ -1,0 +1,259 @@
+rows ['63rq2', '63rq1']: 75 units, 4659 pairs, 9076 distinct implications, 9076 to decide
+  50/9076 decided after 1s
+  100/9076 decided after 1s
+  150/9076 decided after 1s
+  200/9076 decided after 2s
+  250/9076 decided after 2s
+  300/9076 decided after 3s
+  350/9076 decided after 4s
+  400/9076 decided after 4s
+  450/9076 decided after 4s
+  500/9076 decided after 5s
+  550/9076 decided after 6s
+  600/9076 decided after 7s
+  650/9076 decided after 7s
+  700/9076 decided after 8s
+  750/9076 decided after 8s
+  800/9076 decided after 9s
+  850/9076 decided after 10s
+  900/9076 decided after 11s
+  950/9076 decided after 11s
+  1000/9076 decided after 12s
+  1050/9076 decided after 13s
+  1100/9076 decided after 14s
+  1150/9076 decided after 14s
+  1200/9076 decided after 15s
+  1250/9076 decided after 15s
+  1300/9076 decided after 16s
+  1350/9076 decided after 16s
+  1400/9076 decided after 17s
+  1450/9076 decided after 18s
+  1500/9076 decided after 19s
+  1550/9076 decided after 19s
+  1600/9076 decided after 20s
+  1650/9076 decided after 20s
+  1700/9076 decided after 21s
+  1750/9076 decided after 21s
+  1800/9076 decided after 22s
+  1850/9076 decided after 22s
+  1900/9076 decided after 23s
+  1950/9076 decided after 23s
+  2000/9076 decided after 24s
+  2050/9076 decided after 24s
+  2100/9076 decided after 25s
+  2150/9076 decided after 25s
+  2200/9076 decided after 26s
+  2250/9076 decided after 26s
+  2300/9076 decided after 27s
+  2350/9076 decided after 27s
+  2400/9076 decided after 28s
+  2450/9076 decided after 28s
+  2500/9076 decided after 29s
+  2550/9076 decided after 29s
+  2600/9076 decided after 30s
+  2650/9076 decided after 30s
+  2700/9076 decided after 30s
+  2750/9076 decided after 31s
+  2800/9076 decided after 31s
+  2850/9076 decided after 32s
+  2900/9076 decided after 33s
+  2950/9076 decided after 33s
+  3000/9076 decided after 34s
+  3050/9076 decided after 34s
+  3100/9076 decided after 34s
+  3150/9076 decided after 35s
+  3200/9076 decided after 36s
+  3250/9076 decided after 36s
+  3300/9076 decided after 36s
+  3350/9076 decided after 37s
+  3400/9076 decided after 37s
+  3450/9076 decided after 38s
+  3500/9076 decided after 39s
+  3550/9076 decided after 39s
+  3600/9076 decided after 40s
+  3650/9076 decided after 40s
+  3700/9076 decided after 41s
+  3750/9076 decided after 42s
+  3800/9076 decided after 42s
+  3850/9076 decided after 43s
+  3900/9076 decided after 44s
+  3950/9076 decided after 44s
+  4000/9076 decided after 45s
+  4050/9076 decided after 46s
+  4100/9076 decided after 46s
+  4150/9076 decided after 47s
+  4200/9076 decided after 47s
+  4250/9076 decided after 48s
+  4300/9076 decided after 48s
+  4350/9076 decided after 49s
+  4400/9076 decided after 50s
+  4450/9076 decided after 51s
+  4500/9076 decided after 52s
+  4550/9076 decided after 52s
+  4600/9076 decided after 53s
+  4650/9076 decided after 53s
+  4700/9076 decided after 54s
+  4750/9076 decided after 54s
+  4800/9076 decided after 55s
+  4850/9076 decided after 55s
+  4900/9076 decided after 56s
+  4950/9076 decided after 57s
+  5000/9076 decided after 58s
+  5050/9076 decided after 59s
+  5100/9076 decided after 60s
+  5150/9076 decided after 60s
+  5200/9076 decided after 61s
+  5250/9076 decided after 61s
+  5300/9076 decided after 62s
+  5350/9076 decided after 63s
+  5400/9076 decided after 63s
+  5450/9076 decided after 63s
+  5500/9076 decided after 65s
+  5550/9076 decided after 65s
+  5600/9076 decided after 66s
+  5650/9076 decided after 66s
+  5700/9076 decided after 67s
+  5750/9076 decided after 67s
+  5800/9076 decided after 68s
+  5850/9076 decided after 69s
+  5900/9076 decided after 69s
+  5950/9076 decided after 69s
+  6000/9076 decided after 70s
+  6050/9076 decided after 71s
+  6100/9076 decided after 71s
+  6150/9076 decided after 72s
+  6200/9076 decided after 72s
+  6250/9076 decided after 72s
+  6300/9076 decided after 73s
+  6350/9076 decided after 73s
+  6400/9076 decided after 74s
+  6450/9076 decided after 75s
+  6500/9076 decided after 75s
+  6550/9076 decided after 76s
+  6600/9076 decided after 76s
+  6650/9076 decided after 77s
+  6700/9076 decided after 77s
+  6750/9076 decided after 78s
+  6800/9076 decided after 78s
+  6850/9076 decided after 79s
+  6900/9076 decided after 80s
+  6950/9076 decided after 81s
+  7000/9076 decided after 81s
+  7050/9076 decided after 82s
+  7100/9076 decided after 82s
+  7150/9076 decided after 83s
+  7200/9076 decided after 83s
+  7250/9076 decided after 84s
+  7300/9076 decided after 85s
+  7350/9076 decided after 85s
+  7400/9076 decided after 86s
+  7450/9076 decided after 87s
+  7500/9076 decided after 87s
+  7550/9076 decided after 88s
+  7600/9076 decided after 89s
+  7650/9076 decided after 90s
+  7700/9076 decided after 91s
+  7750/9076 decided after 92s
+  7800/9076 decided after 93s
+  7850/9076 decided after 94s
+  7900/9076 decided after 95s
+  7950/9076 decided after 96s
+  8000/9076 decided after 97s
+  8050/9076 decided after 99s
+  8100/9076 decided after 100s
+  8150/9076 decided after 101s
+  8200/9076 decided after 102s
+  8250/9076 decided after 103s
+  8300/9076 decided after 105s
+  8350/9076 decided after 106s
+  8400/9076 decided after 108s
+  8450/9076 decided after 109s
+  8500/9076 decided after 111s
+  8550/9076 decided after 112s
+  8600/9076 decided after 112s
+  8650/9076 decided after 112s
+  8700/9076 decided after 113s
+  8750/9076 decided after 113s
+  8800/9076 decided after 114s
+  8850/9076 decided after 114s
+  8900/9076 decided after 115s
+  8950/9076 decided after 115s
+  9000/9076 decided after 115s
+  9050/9076 decided after 116s
+  9076/9076 decided after 116s
+theirs_gyro_0_fastlas|run1 failure trunc: failure inf: failure pairs 6 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_0_fastlas|run2 failure trunc: failure inf: failure pairs 6 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_0_fastlas|run3 failure trunc: failure inf: failure pairs 6 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_0_fastlas|run4 failure trunc: failure inf: failure pairs 6 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_0_fastlas|run5 failure trunc: failure inf: failure pairs 7 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_1_fastlas|run1 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_1_fastlas|run2 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_1_fastlas|run3 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_1_fastlas|run4 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_1_fastlas|run5 failure trunc: failure inf: failure pairs 14 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_2_fastlas|run1 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_2_fastlas|run2 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_2_fastlas|run3 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_2_fastlas|run4 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+theirs_gyro_2_fastlas|run5 failure trunc: failure inf: failure pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_fastlas|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_fastlas|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_fastlas|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_fastlas|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_fastlas|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_ilasp|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_ilasp|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_ilasp|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_ilasp|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_0_ilasp|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_fastlas|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_fastlas|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_fastlas|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_fastlas|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_fastlas|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_ilasp|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_ilasp|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_ilasp|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_ilasp|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_1_ilasp|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_fastlas|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_fastlas|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_fastlas|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_fastlas|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_fastlas|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_ilasp|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_ilasp|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_ilasp|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_ilasp|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_2_ilasp|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_fastlas|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_fastlas|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_fastlas|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_fastlas|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_fastlas|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_ilasp|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 15 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_ilasp|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_ilasp|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_ilasp|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_3_ilasp|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_fastlas|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_fastlas|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_fastlas|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_fastlas|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_fastlas|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 12 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_ilasp|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_ilasp|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_ilasp|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_ilasp|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_gyro_4_ilasp|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 42 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_1_fastlas|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 260 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_1_fastlas|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 320 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_1_fastlas|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 320 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_1_fastlas|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 320 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_1_fastlas|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 260 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_4_fastlas|run1 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 196 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_4_fastlas|run2 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 392 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_4_fastlas|run3 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 392 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_4_fastlas|run4 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 700 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+trivial_lift_4_fastlas|run5 better or equivalent trunc: better or equivalent inf: better or equivalent pairs 266 sanity_mismatch 0 pref_changed 0 {} rel_changed 0
+written /vol/bitbucket/tg4018/tvi_2026-12-11/tvi_63rq2_63rq1.json

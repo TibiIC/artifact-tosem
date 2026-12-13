@@ -8,11 +8,10 @@ Reads, in <csv dir>:
                      one row per target (kind trivial|theirs, case study, trace, learner) and run; class_g is the class on
                      guarantees against the run's own baseline (S, B, O, F, -- for none)
   fixed_targets.csv  kind,case,trace,learner,degrades,guarantees: the targets (degrades: of the start solution only)
-  fixed_baseline.csv case,trace,start,learner,min,max,total: guarantees the baseline solutions remove or degrade, over
-                     every trivial solution for a trivial start, and over that learner's start otherwise
-A row groups the targets of one case study and start (trivial, Buckworth). Degrades: min--max over the baseline
-solutions of the row, of the case study's guarantees. Found, Preferred, Merged: per target the median of its five runs, summed over the
-row (-- when no run found a solution). S/B/O/F: the targets of the row in each class (every target has the same class in
+A row groups the targets of one case study and start (trivial, Buckworth). Found, Preferred, Merged: per target the
+median of its five runs, summed over the row (-- when no run found a solution); Merged takes a dagger when a target of
+the row found solutions but has no merged count, its merge not having finished (Arbiter with FastLAS), and then sums
+the other targets only. S/B/O/F: the targets of the row in each class (every target has the same class in
 each run; a target whose runs disagree is reported on stderr and counted by its run-1 class). Time: median and
 (min--max) range, over the targets of the row that found solutions, of the median time of their runs to the first
 solution.
@@ -21,7 +20,7 @@ import csv, statistics, sys
 from collections import Counter, defaultdict
 
 D = sys.argv[1]
-NAMES = {"colorsort": "ColorSort", "genbuf": "GenBuf", "gyro": "Gyro", "lift": "Lift", "minepump": "Minepump",
+NAMES = {"arbiter": "Arbiter", "colorsort": "ColorSort", "genbuf": "GenBuf", "gyro": "Gyro", "lift": "Lift", "minepump": "Minepump",
          "minepump_liveness": "Minepump Liv", "pcar": "PCar", "traffic_single": "Traffic Single"}
 
 
@@ -52,7 +51,6 @@ runs = defaultdict(list)
 for r in csv.DictReader(open(f"{D}/fixed_runs.csv")):
     runs[(r["kind"], r["case"], int(r["trace"]), r["learner"])].append(r)
 targets = {(r["kind"], r["case"], int(r["trace"]), r["learner"]): r for r in csv.DictReader(open(f"{D}/fixed_targets.csv"))}
-base = {(r["start"], r["case"], int(r["trace"]), r["learner"]): r for r in csv.DictReader(open(f"{D}/fixed_baseline.csv"))}
 rows = defaultdict(list)
 for key in targets:
     rows[(key[0], key[1])].append(key)
@@ -63,12 +61,8 @@ for kind in ("trivial", "theirs"):
     for (k, case), keys in sorted(rows.items()):
         if k != kind:
             continue
-        bs = [base[(k, x[1], x[2], "" if k == "trivial" else x[3])] for x in keys]
-        lo, hi = min(int(b["min"]) for b in bs), max(int(b["max"]) for b in bs)
-        g = bs[0]["total"]
-        deg = f"{lo}--{hi} of {g}" if lo != hi else f"{lo} of {g}"
         found = sum(statistics.median([int(r["found"] or 0) for r in runs[x]]) for x in keys)
-        cls, times, pref, merg = Counter(), [], [], []
+        cls, times, pref, merg, unfinished = Counter(), [], [], [], False
         for x in keys:
             cs = [r["class_g"] for r in sorted(runs[x], key=lambda r: int(r["run"]))]
             if len(set(cs)) > 1:
@@ -84,11 +78,14 @@ for kind in ("trivial", "theirs"):
                 pref.append(statistics.median(p))
             if m:
                 merg.append(statistics.median(m))
+            elif any(int(r["found"] or 0) for r in runs[x]):
+                unfinished = True
         if found == 0:
             cells = ["--", "--", "--", r"\multicolumn{4}{c|}{--}", "--"]
         else:
-            cells = [count(found), count(sum(pref)), count(sum(merg))] + [str(cls[c]) if cls[c] else "" for c in "SBOF"] \
+            cells = [count(found), count(sum(pref)), count(sum(merg)) + (r"\textsuperscript{\dag}" if unfinished else "")] \
+                + [str(cls[c]) if cls[c] else "" for c in "SBOF"] \
                 + [med_range(times)]
-        out.append(" & ".join([NAMES[case], traces(x[2] for x in keys), "trivial" if kind == "trivial" else "prior", deg]
+        out.append(" & ".join([NAMES[case], traces(x[2] for x in keys), "trivial" if kind == "trivial" else "prior"]
                               + cells) + r" \\")
 print("\n".join(out))

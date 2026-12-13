@@ -1,4 +1,14 @@
 kind,case,trace,learner,degrades,guarantees
+trivial,arbiter,0,fastlas,1,4
+trivial,arbiter,0,ilasp,1,4
+trivial,arbiter,1,fastlas,1,4
+trivial,arbiter,1,ilasp,1,4
+trivial,arbiter,2,fastlas,1,4
+trivial,arbiter,2,ilasp,1,4
+trivial,arbiter,3,fastlas,1,4
+trivial,arbiter,3,ilasp,1,4
+trivial,arbiter,4,fastlas,1,4
+trivial,arbiter,4,ilasp,1,4
 trivial,colorsort,0,fastlas,1,52
 trivial,colorsort,0,ilasp,1,52
 trivial,colorsort,1,fastlas,1,52

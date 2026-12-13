@@ -1,0 +1,57 @@
+{
+ "rows": [
+  "arb63i"
+ ],
+ "units": [
+  {
+   "row": "arb63i",
+   "unit": "arbiter_0_ilasp|run1",
+   "mode": "gar",
+   "journal_class": "failure",
+   "recomputed_class_from_journal_verdicts": "failure",
+   "pairs": 468,
+   "trunc_class": "failure",
+   "inf_class": "success",
+   "sanity_mismatches": 0,
+   "verdicts_changed": 1,
+   "relations_changed": 1,
+   "changes": {
+    "incomparable -> left": 1
+   },
+   "flipped_pairs": [
+    {
+     "ours": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/fixed/out/run1_trivial_arbiter_0_ilasp/preferred_merged_specs/spec_0.spectra",
+     "base": "/vol/bitbucket/tg4018/exp_2026-12-09_arbiter/base/art/code/tests/test_files/out/trivial_solutions/punch_2026-12-10/all/arbiter_trace0/spec_1.spectra",
+     "trunc": {
+      "gar": "||",
+      "pref": "incomparable"
+     },
+     "inf": {
+      "gar": "<",
+      "pref": "left"
+     },
+     "journal": {
+      "asm": "=",
+      "gar": "||",
+      "pref": "incomparable"
+     },
+     "sanity_ok": true,
+     "dirs_flipped": [
+      {
+       "type": "gar",
+       "direction": "ours=>base",
+       "witness": "!__e & !__y0 & !__y1 & !__y2 & !__y3 & !__y4 & !__y5 & !__y6 & !a & g1 & !g2 & !r2; __e & !__y0 & __y1 & !__y2 & !__y3 & __y4 & !__y5 & __y6; cycle{__e & !__y0 & !__y1 & !__y2 & !__y3 & !__y4 & !__y5 & !__y6}",
+       "witness_without_Y": [
+        "!__e & !a & g1 & !g2 & !r2",
+        "__e",
+        "cycle{__e}"
+       ],
+       "length": 1
+      }
+     ]
+    }
+   ],
+   "max_witness_length": 1
+  }
+ ]
+}

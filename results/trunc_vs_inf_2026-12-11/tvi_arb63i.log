@@ -1,0 +1,42 @@
+rows ['arb63i']: 1 units, 468 pairs, 1872 distinct implications, 1872 to decide
+  50/1872 decided after 0s
+  100/1872 decided after 1s
+  150/1872 decided after 1s
+  200/1872 decided after 2s
+  250/1872 decided after 2s
+  300/1872 decided after 2s
+  350/1872 decided after 3s
+  400/1872 decided after 3s
+  450/1872 decided after 4s
+  500/1872 decided after 4s
+  550/1872 decided after 4s
+  600/1872 decided after 5s
+  650/1872 decided after 5s
+  700/1872 decided after 5s
+  750/1872 decided after 6s
+  800/1872 decided after 6s
+  850/1872 decided after 7s
+  900/1872 decided after 7s
+  950/1872 decided after 7s
+  1000/1872 decided after 8s
+  1050/1872 decided after 8s
+  1100/1872 decided after 9s
+  1150/1872 decided after 9s
+  1200/1872 decided after 9s
+  1250/1872 decided after 10s
+  1300/1872 decided after 10s
+  1350/1872 decided after 11s
+  1400/1872 decided after 11s
+  1450/1872 decided after 12s
+  1500/1872 decided after 12s
+  1550/1872 decided after 13s
+  1600/1872 decided after 13s
+  1650/1872 decided after 14s
+  1700/1872 decided after 14s
+  1750/1872 decided after 15s
+  1800/1872 decided after 15s
+  1850/1872 decided after 16s
+  1872/1872 decided after 16s
+witnesses for 1 flipped directions
+arbiter_0_ilasp|run1 failure trunc: failure inf: success pairs 468 sanity_mismatch 0 pref_changed 1 {'incomparable -> left': 1} rel_changed 1
+written /vol/bitbucket/tg4018/tvi_2026-12-11/tvi_arb63i.json

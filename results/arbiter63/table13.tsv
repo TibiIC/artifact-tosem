@@ -1,0 +1,11 @@
+trace	learner	n_phi_l	r_min	r_max	d_min	d_max	changed_min	changed_max	outside	with_original_solutions	d_strict_min	d_strict_max	changed_strict_min	changed_strict_max	outside_strict	baseline_changed	unmatched_names	orig_name_check
+0	fastlas	0																
+0	ilasp	234	0	1	2	3	3	4	234	117	1	3	1	4	195	guarantee1_1,guarantee2_1,guarantee3_1		4 names from /vol/bitbucket/tg4018/exp_2026-12-09_arbiter/fixed/out/run1_trivial_arbiter_0_ilasp/intermediate.spectra
+1	fastlas	0																
+1	ilasp	234	0	1	2	3	3	4	234	117	1	3	1	4	195	guarantee1_1,guarantee2_1,guarantee3_1		4 names from /vol/bitbucket/tg4018/exp_2026-12-09_arbiter/fixed/out/run1_trivial_arbiter_1_ilasp/intermediate.spectra
+2	fastlas	0																
+2	ilasp	234	0	1	2	3	3	4	234	117	1	3	1	4	195	guarantee1_1,guarantee2_1,guarantee3_1		4 names from /vol/bitbucket/tg4018/exp_2026-12-09_arbiter/fixed/out/run1_trivial_arbiter_2_ilasp/intermediate.spectra
+3	fastlas	0																
+3	ilasp	234	0	1	2	3	3	4	234	117	1	3	1	4	195	guarantee1_1,guarantee2_1,guarantee3_1		4 names from /vol/bitbucket/tg4018/exp_2026-12-09_arbiter/fixed/out/run1_trivial_arbiter_3_ilasp/intermediate.spectra
+4	fastlas	0																
+4	ilasp	234	0	1	2	3	3	4	234	117	1	3	1	4	195	guarantee1_1,guarantee2_1,guarantee3_1		4 names from /vol/bitbucket/tg4018/exp_2026-12-09_arbiter/fixed/out/run1_trivial_arbiter_4_ilasp/intermediate.spectra

@@ -9,7 +9,8 @@ baseline solutions remove or degrade: every trivial solution for a trivial start
 fixed_guarantees.csv (over Phi_l, the semantically distinct merged solutions of the five runs, one representative per
 class from results/posthoc_2026-12-10/sem63; the *_syntactic columns keep the earlier textual counts: the range of the
 guarantees a solution removes and keeps only in degraded forms, and how many solutions change a guarantee that no
-baseline solution of the row changes).
+baseline solution of the row changes). A search whose runs found solutions but whose merges did not finish (Arbiter
+with FastLAS: no merged count in fixed_runs.csv) has a dagger in all five cells.
 """
 import csv, sys
 from fixed_trace_rows import NAMES, START, runs_by_search, search_keys
@@ -41,6 +42,8 @@ def cells(c, t, k, l, rs):
     if len(classes) != 1:
         print(f"warning: {c} {t} {k} {l}: classes differ over the runs: {classes}", file=sys.stderr)
     g = guar[(c, t, k, l)]
+    if not any(r["merged"] for r in rs) and any(int(r["found"] or 0) for r in rs):
+        return [r"\dag"] * 5        # solutions found, merges not finished (Arbiter with FastLAS)
     if not int(g["phi_l"] or 0):
         return ["--"] * 4 + [CLASS[rs[0]["class_g"]]]
     return [g["phi_l"], rng(g["removes_min"], g["removes_max"]), rng(g["degrades_min"], g["degrades_max"]),

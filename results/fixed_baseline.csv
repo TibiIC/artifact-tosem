@@ -1,4 +1,9 @@
 case,trace,start,learner,min,max,total
+arbiter,0,trivial,,1,2,4
+arbiter,1,trivial,,1,2,4
+arbiter,2,trivial,,1,2,4
+arbiter,3,trivial,,1,2,4
+arbiter,4,trivial,,1,2,4
 colorsort,0,trivial,,1,9,52
 colorsort,1,trivial,,1,11,52
 colorsort,2,trivial,,1,8,52

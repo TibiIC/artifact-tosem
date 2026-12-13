@@ -1,4 +1,14 @@
 case,trace,start,learner,phi_l,phi_l_syntactic,removes_min,removes_max,degrades_min,degrades_max,outside,degrades_text_min,degrades_text_max,outside_text,outside_syntactic,outside_text_syntactic
+arbiter,0,trivial,fastlas,,,,,,,,,,,,
+arbiter,0,trivial,ilasp,234,234,0,1,1,3,195,2,3,234,195,234
+arbiter,1,trivial,fastlas,,,,,,,,,,,,
+arbiter,1,trivial,ilasp,234,234,0,1,1,3,195,2,3,234,195,234
+arbiter,2,trivial,fastlas,,,,,,,,,,,,
+arbiter,2,trivial,ilasp,234,234,0,1,1,3,195,2,3,234,195,234
+arbiter,3,trivial,fastlas,,,,,,,,,,,,
+arbiter,3,trivial,ilasp,234,234,0,1,1,3,195,2,3,234,195,234
+arbiter,4,trivial,fastlas,,,,,,,,,,,,
+arbiter,4,trivial,ilasp,234,234,0,1,1,3,195,2,3,234,195,234
 colorsort,0,trivial,fastlas,0,0,,,,,,,,,,
 colorsort,0,trivial,ilasp,0,0,,,,,,,,,,
 colorsort,1,trivial,fastlas,0,0,,,,,,,,,,

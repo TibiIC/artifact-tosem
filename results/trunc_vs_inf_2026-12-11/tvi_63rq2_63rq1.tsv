@@ -1,0 +1,76 @@
+row	unit	mode	journal_class	trunc_class	inf_class	pairs	sanity_mismatches	verdicts_changed	relations_changed	changes	flipped_directions	witness_lengths
+63rq2	theirs_gyro_0_fastlas|run1	gar	failure	failure	failure	6	0	0	0	{}	0	
+63rq2	theirs_gyro_0_fastlas|run2	gar	failure	failure	failure	6	0	0	0	{}	0	
+63rq2	theirs_gyro_0_fastlas|run3	gar	failure	failure	failure	6	0	0	0	{}	0	
+63rq2	theirs_gyro_0_fastlas|run4	gar	failure	failure	failure	6	0	0	0	{}	0	
+63rq2	theirs_gyro_0_fastlas|run5	gar	failure	failure	failure	7	0	0	0	{}	0	
+63rq2	theirs_gyro_1_fastlas|run1	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_1_fastlas|run2	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_1_fastlas|run3	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_1_fastlas|run4	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_1_fastlas|run5	gar	failure	failure	failure	14	0	0	0	{}	0	
+63rq2	theirs_gyro_2_fastlas|run1	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_2_fastlas|run2	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_2_fastlas|run3	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_2_fastlas|run4	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq2	theirs_gyro_2_fastlas|run5	gar	failure	failure	failure	12	0	0	0	{}	0	
+63rq1	trivial_gyro_0_fastlas|run1	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_0_fastlas|run2	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_0_fastlas|run3	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_0_fastlas|run4	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_0_fastlas|run5	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_0_ilasp|run1	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_0_ilasp|run2	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_0_ilasp|run3	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_0_ilasp|run4	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_0_ilasp|run5	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_1_fastlas|run1	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_1_fastlas|run2	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_1_fastlas|run3	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_1_fastlas|run4	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_1_fastlas|run5	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_1_ilasp|run1	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_1_ilasp|run2	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_1_ilasp|run3	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_1_ilasp|run4	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_1_ilasp|run5	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_2_fastlas|run1	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_2_fastlas|run2	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_2_fastlas|run3	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_2_fastlas|run4	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_2_fastlas|run5	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_2_ilasp|run1	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_2_ilasp|run2	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_2_ilasp|run3	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_2_ilasp|run4	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_2_ilasp|run5	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_3_fastlas|run1	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_3_fastlas|run2	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_3_fastlas|run3	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_3_fastlas|run4	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_3_fastlas|run5	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_3_ilasp|run1	gar	better or equivalent	better or equivalent	better or equivalent	15	0	0	0	{}	0	
+63rq1	trivial_gyro_3_ilasp|run2	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_3_ilasp|run3	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_3_ilasp|run4	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_3_ilasp|run5	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_4_fastlas|run1	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_4_fastlas|run2	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_4_fastlas|run3	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_4_fastlas|run4	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_4_fastlas|run5	gar	better or equivalent	better or equivalent	better or equivalent	12	0	0	0	{}	0	
+63rq1	trivial_gyro_4_ilasp|run1	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_4_ilasp|run2	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_4_ilasp|run3	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_4_ilasp|run4	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_gyro_4_ilasp|run5	gar	better or equivalent	better or equivalent	better or equivalent	42	0	0	0	{}	0	
+63rq1	trivial_lift_1_fastlas|run1	gar	better or equivalent	better or equivalent	better or equivalent	260	0	0	0	{}	0	
+63rq1	trivial_lift_1_fastlas|run2	gar	better or equivalent	better or equivalent	better or equivalent	320	0	0	0	{}	0	
+63rq1	trivial_lift_1_fastlas|run3	gar	better or equivalent	better or equivalent	better or equivalent	320	0	0	0	{}	0	
+63rq1	trivial_lift_1_fastlas|run4	gar	better or equivalent	better or equivalent	better or equivalent	320	0	0	0	{}	0	
+63rq1	trivial_lift_1_fastlas|run5	gar	better or equivalent	better or equivalent	better or equivalent	260	0	0	0	{}	0	
+63rq1	trivial_lift_4_fastlas|run1	gar	better or equivalent	better or equivalent	better or equivalent	196	0	0	0	{}	0	
+63rq1	trivial_lift_4_fastlas|run2	gar	better or equivalent	better or equivalent	better or equivalent	392	0	0	0	{}	0	
+63rq1	trivial_lift_4_fastlas|run3	gar	better or equivalent	better or equivalent	better or equivalent	392	0	0	0	{}	0	
+63rq1	trivial_lift_4_fastlas|run4	gar	better or equivalent	better or equivalent	better or equivalent	700	0	0	0	{}	0	
+63rq1	trivial_lift_4_fastlas|run5	gar	better or equivalent	better or equivalent	better or equivalent	266	0	0	0	{}	0	

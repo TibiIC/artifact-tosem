@@ -1,0 +1,20 @@
+row	unit	mode	journal_class	trunc_class	inf_class	pairs	sanity_mismatches	verdicts_changed	relations_changed	changes	flipped_directions	witness_lengths
+62rq2	colorsort|0|fastlas	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2	colorsort|1|fastlas	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2	elevator|1|ilasp	full	failure	failure	failure	1	0	0	0	{}	0	
+62rq2	elevator|2|ilasp	full	failure	failure	success	1	0	1	1	{"incomparable -> left": 1}	1	2
+62rq2	gyro|0|fastlas	full	failure	failure	failure	1	0	0	0	{}	0	
+62rq2	gyro|0|ilasp	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2	gyro|1|fastlas	full	failure	failure	failure	3	0	0	0	{}	0	
+62rq2	gyro|3|fastlas	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2	gyro|4|fastlas	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2	lift|0|ilasp	full	failure	failure	failure	1	0	0	0	{}	0	
+62rq2	lift|1|fastlas	full	failure	failure	failure	6	0	0	0	{}	0	
+62rq2	lift|2|fastlas	full	failure	failure	failure	1	0	0	0	{}	0	
+62rq2	lift|4|fastlas	full	failure	failure	failure	3	0	0	0	{}	0	
+62rq2	minepump_liveness|0|ilasp	full	failure	failure	failure	4	0	0	0	{}	0	
+62rq2	pcar|2|ilasp	full	failure	failure	failure	1	0	0	0	{}	0	
+62rq2	pcar|3|fastlas	full	failure	failure	failure	3	0	0	0	{}	0	
+62rq2	pcar|3|ilasp	full	failure	failure	failure	1	0	0	0	{}	0	
+62rq2	pcar|4|fastlas	full	failure	failure	failure	2	0	0	0	{}	0	
+62rq2	traffic_single|1|fastlas	full	failure	failure	failure	1	0	0	0	{}	0	

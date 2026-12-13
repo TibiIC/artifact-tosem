@@ -1,0 +1,3 @@
+stage 0  final specs on disk          364
+stage 1  filterPreferred              71   (|A*| = 0 assumptions)
+         written to /vol/bitbucket/tg4018/exp_2026-12-09_arbiter/rows63/pref_only/run3_trivial_arbiter_4_fastlas/preferred_specs
