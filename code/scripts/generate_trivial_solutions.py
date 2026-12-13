@@ -46,14 +46,11 @@ from spec_repair.diagnosis.trivial_solution import (
 from spec_repair.model.spectra_specification import SpectraSpecification
 from spec_repair.util.file_util import read_file_lines, write_to_file
 
-SPECTRA_CASE_STUDIES = os.path.join(REPO_ROOT, "input-files", "case-studies", "spectra")
 TRIVIAL_ROOT = os.path.join(REPO_ROOT, "tests", "test_files", "out", "trivial_solutions")
 
-# Which specification is weakened, and where the violating traces are found.
-# case_study_1 keeps its single-trace layout; the two trace-violation setups
-# have one numbered trace per run.
+# Which specification is weakened, and where the violating traces are found:
+# one numbered trace per run.
 SETUPS = {
-    "case_study_1": {"spec": "strong.spectra", "traces": "violation_trace.txt"},
     "case_study_3": {"spec": "original.spectra", "traces": "violation_trace_*.txt",
                      "dir": os.path.join(REPO_ROOT, "case-studies")},
 }
@@ -85,7 +82,7 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
 
     setup = SETUPS[args.setup]
-    root = setup.get("dir") or os.path.join(SPECTRA_CASE_STUDIES, args.setup)
+    root = setup["dir"]
     case_studies = ([args.case_study] if args.case_study
                     else sorted(d for d in os.listdir(root)
                                 if os.path.isdir(os.path.join(root, d))))

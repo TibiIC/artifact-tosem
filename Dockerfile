@@ -106,6 +106,7 @@ COPY experiments /opt/artifact/experiments
 COPY tables /opt/artifact/tables
 COPY results /opt/artifact/results
 COPY *.md /opt/artifact/
+COPY spec-repair.sh /opt/artifact/
 
 # CUDD's native library is unpacked from the Spectra jar into ${TOOLS}/native at first use.
 RUN mkdir -p ${TOOLS}/native && chmod 777 ${TOOLS}/native

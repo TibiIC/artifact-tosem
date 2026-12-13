@@ -17,8 +17,8 @@ import csv, sys
 from fixed_trace_rows import NAMES, START, runs_by_search, search_keys
 
 D = sys.argv[1]
-CLASS = {"S": "S", "B": "B", "O": "O", "F": "F", "--": "--"}
-BEST = ("S", "B", "O", "F")     # a search whose runs differ in class is reported in the class of its best run
+CLASS = {"S": "S", "B": "B", "O": "O", "O+F": "O, F", "F": "F", "--": "--"}
+BEST = ("S", "B", "O", "O+F", "F")     # a search whose runs differ in class is reported in the class of its best run
 
 
 def rng(a, b):

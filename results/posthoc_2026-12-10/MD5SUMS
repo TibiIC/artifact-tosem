@@ -3,7 +3,7 @@ b970ecff49cbe76c2e82158703019e69 ./amba_rerun/buckworth_kept_times_amba_rerun.py
 2fbca925a4ff09e640ac6028800612fd ./amba_rerun/input/G40_CHANGE.txt
 35ac606a8679c00d8c75ae31e414e53e ./amba_rerun/input/original.spectra
 2b62134d69b9d7cef70054fc322ae40d ./amba_rerun/input/original.spectra.2026-11-26
-364742f340d3cb454431104f6da5837c ./amba_rerun/input/README.md
+ad077db6e99903e9fd4ca99cb74ba074 ./amba_rerun/input/README.md
 78c8f51dfcaf98764049fa16d4a2a008 ./amba_rerun/input/to_titus_form.py
 d52062b69fb7778457318d1d84185e70 ./amba_rerun/rq2/classify.py
 2eb77f0964f0ca39d64a929c22f1aa04 ./amba_rerun/rq2/phi_l.json
@@ -58,7 +58,7 @@ c9c5a3d9ab00971013df681ece21baa7 ./guarantees63/gar_keep63_rq1.py
 cb33b4cb9e9581c7745eb14ffd77846e ./guarantees63/gar_keep63.tsv
 f4f6e34efba01ca2ae828141ee415a0b ./guarantees63/table13.py
 79d2b39ef3afe2274e3401dd4672dc0b ./guarantees63/table13.tsv
-99659c1f0b6df897a9f04d49095eb78e ./README.md
+86a0b979bf337355a5b5cca16d2878e9 ./README.md
 0989e4aa958ce1749042921700d148a8 ./rq3/perf_lines.tsv.gz
 a097ccc2c5fe92a2a48ed49fb055b359 ./rq3/rq3_60.py
 500d9ac9a58b9e6787aa286eca5790d8 ./rq3/rq3_extract.py
@@ -132,3 +132,8 @@ dce08ad3959dafd23d3b303701b4071f ./sem63/split.txt
 3626c815c8097d7c7a508299a3f4721e ./sem63/v1_check/v1_trivial_pcar_3_fastlas.json
 dafbb6350c2a32de785d682145d29cd5 ./sem63/v1_check/v2_trivial_gyro_0_fastlas.json
 3e46444120969e57c71ba1f07ec4c7d9 ./sem63/v1_check/v2_trivial_pcar_3_fastlas.json
+fd921bf64cad9a959076e73bdb2705ed ./table11/README.md
+28bdbe687726a5672581b903ae9b64ee ./table11/table11_arbiter.py
+77cd4d7d60319c450efda0d48a674c6d ./table11/table11_arbiter.tsv
+b7889704fade85ed5b7e762340ae0212 ./table11/table11.py
+c0169ee5302c9b625550abb34bec762a ./table11/table11.tsv

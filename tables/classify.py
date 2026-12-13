@@ -4,12 +4,13 @@ The outcome classes of Section 6.1.4, used for RQ1 (Phi_l vs the trivial solutio
 
 rel[(l, x)] is the preference between learned l and the other specification x:
 "left" (l preferred), "right" (x preferred), "equiv", "incomparable".
-The class is the FIRST that holds of
+The class is success, or else better or equivalent, when one holds, and otherwise overshoot, failure, or both
+("overshoot and failure"), as in the paper:
   success               every x has some l preferred to it   (forall x exists l. l < x)
   better or equivalent  every x has some l preferred or equivalent to it
   overshoot             some x is preferred to some l
   failure               some x is incomparable to every l
-and only that class. Per-pair verdicts stay in the raw data.
+Per-pair verdicts stay in the raw data.
 """
 
 
@@ -23,6 +24,8 @@ def classify(learned, others, rel):
     for name, holds in (("success", success), ("better or equivalent", better)):
         if holds:
             return name
+    if overshoot and failure:
+        return "overshoot and failure"
     if overshoot:
         return "overshoot"
     if failure:

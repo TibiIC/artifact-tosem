@@ -56,7 +56,9 @@ esac
 echo "$KIND $CASE t$TRACE $LEARNER: search rc=$RC ($WHAT) ${SECS}s, $N realisable candidate(s)"
 M=0 CLASS=--
 if [[ $N -gt 0 ]]; then
-    SPEC_REPAIR_TRIVIALGD_CORES=${FIXED_MERGE_CORES:-marco} python -u scripts/filter_then_merge.py "$DIR" > "$DIR/final_step.log" 2>&1
+    # FIXED_MERGE_SECONDS limits the final step (0, the default, is no limit, as in the paper).
+    SPEC_REPAIR_TRIVIALGD_CORES=${FIXED_MERGE_CORES:-marco} timeout --signal=TERM --kill-after=30 "${FIXED_MERGE_SECONDS:-0}" \
+        python -u scripts/filter_then_merge.py "$DIR" > "$DIR/final_step.log" 2>&1
     FRC=$?
     M=$(ls "$DIR/preferred_merged_specs" 2>/dev/null | wc -l)
     echo "final step (${FIXED_MERGE_CORES:-marco} cores): rc=$FRC, $M learned solution(s)"

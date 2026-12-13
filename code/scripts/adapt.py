@@ -6,7 +6,7 @@ settings of the benchmarks (tests/test_main/test_case_study_3.py).
     python scripts/adapt.py <spec .spectra> <trace .txt> <fastlas|ilasp> <output dir>
 
 Writes <output dir>/final_specs/ (the realisable candidates), solution_order.tsv,
-log.txt and status.txt. experiments/adapt.sh runs this and then the final step.
+log.txt and status.txt. spec-repair.sh runs this and then the final step.
 """
 import os
 import sys

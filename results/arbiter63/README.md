@@ -3,17 +3,17 @@
 Section 6.3 on Arbiter (trivial start, traces 0–4, both learners, five runs each): the files behind the Arbiter rows of
 `fixed_runs.csv`, `fixed_targets.csv`, `fixed_baseline.csv` and `fixed_guarantees.csv`, and so behind the Arbiter cells of
 Tables 4, 12 and 13. Paths in the scripts refer to our cluster (`/vol/bitbucket/tg4018/exp_2026-12-09_arbiter`); the runs
-used the artifact code at c80ad7f.
+used the artifact code at commit c80ad7f of github.com/TibiIC/artifact-tosem.
 
 ```
 python results/arbiter63/arbiter63_csv_rows.py results/arbiter63    # the Arbiter rows of the four CSVs
-python tables/fixed_rows.py results                                 # Table 4: Arbiter & 0--4 & trivial & 3250 & 642 & 1170\dag & ... & 5 & 9.0 (5.6--12.0)
+python tables/fixed_rows.py results                                 # Table 4: Arbiter & 0--4 & trivial & 3250 & 642 & 1170\textsuperscript{\dag} & 5 & & & & & & & 5 & 9.0 (5.6--12.0)  (S 5 FastLAS, F 5 ILASP)
 ```
 
 | File | What |
 |---|---|
 | `runs.tsv` | per run, trace and learner: status, search seconds, final specs on disk, final-step rc, Preferred, Merged, RQ1 class, the time to the first valid solution (`scripts/arbiter_rows63.py`); FastLAS: Preferred, Merged and class empty (merges not finished) |
-| `stage1/` | per FastLAS search, the stage 0 and stage 1 lines of `filter_then_merge.py`, the source of FastLAS's Preferred: runs 1 and 2 from the post-processing lanes, runs 3–5 from `scripts/stage1_only.py` (stages 0 and 1 only; on run 1 trace 0 it reproduces the lanes' 118) |
+| `stage1/` | per FastLAS search, the stage 0 and stage 1 lines of `filter_then_merge.py`, the source of FastLAS's Preferred: runs 1 and 2 from the post-processing runs, runs 3–5 from `scripts/stage1_only.py` (stages 0 and 1 only; on run 1 trace 0 it reproduces their 118) |
 | `bench.tsv`, `table12.tsv` | per trace and learner: status counts, Found / Preferred / Merged per run and their medians, First (median, min, max) |
 | `table13.tsv` | per trace and learner over Φ_l: Removes, Degrades and Outside, textual and strict (a degraded form equivalent to the original formula does not count); the paper's Table 13 uses the strict columns |
 | `degrades.tsv` | per trace: min–max guarantees the trivial solutions remove (1–2 of 4) |
@@ -31,7 +31,6 @@ Results:
   decided exactly without the merges (`classes/`, README there): 13 runs S, 12 F; every trace has an S run, so each
   search is S by the class of its best run, the rule the tables apply when the runs of a search differ. `tables/fixed_rows.py`, `fixed_trace_rows.py` and
   `fixed_comparison_rows.py` print the dagger for a search that found solutions but has no merged count. The final
-  step's MARCO (`SPEC_REPAIR_TRIVIALGD_CORES=marco`) had not finished any FastLAS merge after more than 40 hours
-  (13 Dec 2026).
+  step's MARCO (`SPEC_REPAIR_TRIVIALGD_CORES=marco`) had not finished any FastLAS merge after more than 40 hours.
 
 MD5SUMS: md5 of every file here.

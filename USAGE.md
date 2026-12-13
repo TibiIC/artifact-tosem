@@ -33,8 +33,15 @@ The paper's runs gave the search 1 h and the final step no limit (`--search-time
 
 ## Input
 
-**The specification** is a realisable Spectra specification in the form of the case studies in
-`code/case-studies/`, with a `-- name` comment on each assumption and guarantee.
+**The specification** is a realisable boolean GR(1) specification in Spectra, in the form of the case studies in
+`code/case-studies/`. Variables are `env boolean` or `sys boolean`. Each assumption and guarantee has a `-- name`
+header, with its formula on the next line, in one line. A formula is initial (no temporal operator), an invariant
+`G(…)`, a justice `GF(…)`, or a response `G(a -> F(b))`, which Spectra specifications usually write as
+`pRespondsToS(a, b)`. It may use `!`, `&`, `|`, `->`, `next`, `PREV`, and `x=true` or `x=false` for a variable `x`.
+
+Enumerations, integers, arrays, `<->`, `U`, `define`, predicates, monitors, imports and patterns are not supported.
+Some of them load without an error but are read wrongly, so keep to the form above. For enumerations and `<->`,
+`desugar_spectra_text` in `code/spec_repair/diagnosis/enum_desugar.py` rewrites a specification into this form.
 
 **The trace** lists the value of every variable at every time point, as `holds_at` and `not_holds_at` facts with
 one trace name. It must violate at least one assumption that is not initial. From Minepump's trace 0:
@@ -54,7 +61,8 @@ assumption that is not initial. When either check fails, it stops, and an error 
 
 ## Output
 
-- `DIR/solutions/spec_<n>.spectra` are the new specifications. Each one is realisable and admits the trace.
+- `DIR/solutions/spec_<n>.spectra` are the new specifications. Each one is realisable and admits the trace. The
+  tool never changes the initial formulas.
 - `DIR/summary.txt` says how the search and the final step ended, and what `solutions/` holds.
 
 The tool runs in two steps. The search finds realisable candidates, and the final step, merge(filterPreferred),
@@ -65,29 +73,17 @@ either, and `summary.txt` says that they are not merged.
 
 ## Logs
 
-With `--log`, `DIR/logs/` keeps everything the run wrote.
+With `--log`, or when a run fails, `DIR/logs/` keeps everything the run wrote.
 
 | File | |
 |---|---|
 | `solution_order.tsv` | every realisable candidate in the order found, with the time, the number of learning steps that led to it, and whether it came from adapting the assumptions (`asm`) or the guarantees (`gar`) |
-| `search.log` | the progress of the search, with a `SOLUTION` line for each candidate |
-| `log.txt` | the search's own log |
+| `progress.log` | one line per step of the search: each node, learning task and solution, with times |
+| `search.log` | the search's full output: `progress.log` plus the timing of every realisability check and learning task, and a `SOLUTION` line for each candidate |
+| `log.txt` | one line per candidate, with how many learning steps led to it |
+| `status.txt` | the state of the search when it ended |
 | `intermediate_specs/` | the unrealisable candidates the search went through |
 | `final_specs/` | the realisable candidates, named as in `solution_order.tsv` |
 | `preferred_specs/` | the candidates left after filterPreferred |
 | `preferred_merged_specs/` | the learned solutions, when the final step finished |
 | `final_step.log` | the progress of the final step |
-
-## Which specifications the tool handles
-
-The tool reads boolean GR(1) specifications in the form of the case studies in
-`code/case-studies/`. Variables are `env boolean` or `sys boolean`. Each assumption
-and guarantee has a `-- name` header, with its formula on the next line, in one line. A formula is initial (no
-temporal operator), an invariant `G(…)`, a justice `GF(…)`, or a response `G(a -> F(b))`, which Spectra
-specifications usually write as `pRespondsToS(a, b)`. It may use `!`, `&`, `|`, `->`, `next` and `PREV`.
-
-Enumerations, integers, arrays, `<->`, `U`, `define`, predicates, monitors, imports and patterns are not supported.
-Some of them load without an error but are read wrongly, so keep to the form above. For enumerations and `<->`,
-`desugar_spectra_text` in `code/spec_repair/diagnosis/enum_desugar.py` rewrites a specification into this form.
-
-The tool never changes the initial formulas.

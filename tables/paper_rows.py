@@ -9,7 +9,8 @@ Reads, in <csv dir>:
                 better or equivalent, overshoot, failure, or empty when one side returned nothing)
   rq4.csv       case,learner,trace_i,trace_j,class   (class: equivalent, weaker, incomparable; one row per trace pair)
   searches.csv  case,trace,learner,states,status,unreal,found,runs,time_median,time_min,time_max,sets,numt,baseline_secs,baseline_status
-  trivial_guarantees.csv  case,trace,numt,keep_all_guarantees,n_removing   (Guarantees of tab:comparisons)
+  posthoc_2026-12-10/table11/table11.tsv, table11_arbiter.tsv   per benchmark and learner: the original assumptions
+                and guarantees each tool's solutions change, min-max (Asm. and Gar. of tab:comparisons)
 and, if present, buckworth_times.csv (case,trace,learner,runs,runs_kept,status_counts,time_median,...: the run times of
 the tool of Buckworth et al., which this artifact does not include; without it, those columns of tab:searches are --).
 
@@ -27,7 +28,7 @@ CASES = [("amba", "AMBA"), ("arbiter", "Arbiter"), ("colorsort", "ColorSort"), (
          ("gyro", "Gyro"), ("lift", "Lift"), ("minepump", "Minepump"), ("minepump_liveness", "Minepump Liv"),
          ("pcar", "PCar"), ("traffic_single", "Traffic Single"), ("traffic_updated", "Traffic Updated")]
 LEARNERS = [("fastlas", "FastLAS"), ("ilasp", "ILASP")]
-CLASSES = ["success", "better or equivalent", "overshoot", "failure", ""]   # "" = -- (no comparison)
+CLASSES = ["success", "better or equivalent", "overshoot", "failure", "overshoot and failure", ""]   # "" = -- (no comparison)
 RQ4 = ["equivalent", "weaker", "incomparable"]
 
 
@@ -74,10 +75,12 @@ def cell(r, rq, n_other):
         empty.append("phi_l")
     if not n_other:
         empty.append("phi_x")
+    if r[rq] == "overshoot and failure":   # counted under both columns
+        return empty or ["overshoot", "failure"]
     return empty or [r[rq]]
 
 
-COLS = CLASSES[:-1] + ["phi_l", "phi_x"]
+COLS = ["success", "better or equivalent", "overshoot", "failure", "phi_l", "phi_x"]
 N = 5 * len(CASES)
 out = []
 for l, lname in LEARNERS:
@@ -102,16 +105,34 @@ for l, lname in LEARNERS:
         + [f"{t4[k]}/{n4}" for k in RQ4]
     out += [" & ".join(cells) + r" \\", ""]
 
-# 2. tab:comparisons (Appendix C.3, Table 11): Guarantees of the trivial solutions, then RQ1 and RQ2 per learner
-TG = {(r["case"], int(r["trace"])): r["keep_all_guarantees"] for r in rows("trivial_guarantees.csv")}
-GUAR = {"all": "kept", "none": "removed", "--": "--", "": "--"}
+# 2. tab:comparisons (Appendix C.3, Table 11): per tool, the original assumptions (Asm.) and guarantees (Gar.) its
+# solutions change, as a min--max range (for ours, the formulas that replace the degraded assumptions in brackets), then
+# RQ1 and RQ2 per learner. The counts come from the solution specifications, through posthoc_2026-12-10/table11/.
+T11 = {(r["case"], int(r["trace"]), r["learner"]): r
+       for f in ("table11.tsv", "table11_arbiter.tsv")
+       for r in csv.DictReader(open(f"{D}/posthoc_2026-12-10/table11/{f}"), delimiter="\t")}
+LETTER = {"success": "S", "better or equivalent": "B", "overshoot": "O", "failure": "F", "overshoot and failure": "O, F", "": "--"}
+
+
+def span(lo, hi):
+    return lo if lo == hi else f"{lo}--{hi}"
+
+
 out += ["% tab:comparisons"]
 for case, cname in CASES:
     for t in range(5):
-        cells = [f"{cname} {t}", GUAR[TG[(case, t)]]]
+        x = T11[(case, t, "fastlas")]          # the trivial solutions do not depend on the learner
+        assert int(x["triv_n"]) == int(srch[(case, t, "fastlas")]["numt"] or 0), (case, t)
+        cells = [f"{cname} {t}"] + ([span(x["triv_a_min"], x["triv_a_max"]), span(x["triv_g_min"], x["triv_g_max"])]
+                                    if int(x["triv_n"]) else ["--", "--"])
         for l, _ in LEARNERS:
-            r = cls[(case, t, l)]
-            cells += [r["rq1"] or "--", r["rq2"] or "--"]
+            r, x = cls[(case, t, l)], T11[(case, t, l)]
+            assert (int(x["ours_n"]), int(x["theirs_n"])) == (int(r["phi_l"] or 0), int(r["phi_b_solutions"] or 0)), (case, t, l)
+            cells += [f'{span(x["ours_a_min"], x["ours_a_max"])} ({span(x["ours_forms_min"], x["ours_forms_max"])})',
+                      x["ours_g_changed_max"]] if int(x["ours_n"]) else ["--", "--"]
+            cells += [span(x["theirs_a_min"], x["theirs_a_max"]), span(x["theirs_g_min"], x["theirs_g_max"])] \
+                if int(x["theirs_n"]) else ["--", "--"]
+            cells += [LETTER[r["rq1"]], LETTER[r["rq2"]]]
         out.append(" & ".join(cells) + r" \\")
     out.append(r"\addlinespace[1pt]")
 

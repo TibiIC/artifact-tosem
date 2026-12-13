@@ -2,7 +2,7 @@
 # guarantees are weaker than the original ones; the search starts from <A_x, G>, that solution's assumptions with the
 # original guarantees, which admits the trace and is unrealisable, so it goes straight to guarantee adaptation.
 # kind: trivial (start: the baseline's first trivial solution, spec_0) or theirs (start: Buckworth et al.'s
-# answer of their first run, not included in this artifact). 46 trivial-start, 11 Buckworth-start.
+# answer of their first run, not included in this artifact). 54 trivial-start, 11 Buckworth-start.
 kind	case	trace	learner
 trivial	arbiter	0	fastlas
 trivial	arbiter	0	ilasp
@@ -14,8 +14,16 @@ trivial	arbiter	3	fastlas
 trivial	arbiter	3	ilasp
 trivial	arbiter	4	fastlas
 trivial	arbiter	4	ilasp
+trivial	colorsort	0	fastlas
+trivial	colorsort	0	ilasp
+trivial	colorsort	1	fastlas
+trivial	colorsort	1	ilasp
 trivial	colorsort	2	fastlas
 trivial	colorsort	2	ilasp
+trivial	colorsort	3	fastlas
+trivial	colorsort	3	ilasp
+trivial	colorsort	4	fastlas
+trivial	colorsort	4	ilasp
 theirs	genbuf	2	fastlas
 theirs	gyro	0	fastlas
 trivial	gyro	0	fastlas

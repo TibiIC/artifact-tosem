@@ -10,9 +10,10 @@ trace is genuine controller output, and only the environment is adversarial.
     python scripts/generate_case_study_3.py minepump lift    # just these
     python scripts/generate_case_study_3.py --traces 5 --compliant-steps 5
 
-Each case study keeps its `original.spectra` and gets `violation_trace_<n>.txt`
-per seed, so the existing runner, pipeline and precondition assertions apply
-unchanged.
+Each case study's `original.spectra` is copied from case-studies/ into
+case-studies-regenerated/, with a `violation_trace_<n>.txt` per seed, in the
+same layout, so the runner, pipeline and precondition assertions apply to it
+once it replaces case-studies/.
 
 Traces that do not satisfy the repair's preconditions are not written: a case
 study is only useful if its trace violates at least one non-initial assumption;
@@ -103,8 +104,9 @@ def _recorded_targeted_inputs(spec, states, env_domains, variables, repairable, 
 ctg._run_episode = _recorded_run_episode
 ctg._targeted_inputs = _recorded_targeted_inputs
 
+# Regenerated traces go next to the shipped ones, never over them.
 SOURCE = os.path.join(REPO_ROOT, "case-studies")
-TARGET = SOURCE
+TARGET = os.path.join(REPO_ROOT, "case-studies-regenerated")
 
 
 def case_studies_available():

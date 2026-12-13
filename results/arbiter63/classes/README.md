@@ -1,9 +1,9 @@
-# Arbiter 6.3 FastLAS: classes without the merges (13 Dec 2026)
+# Arbiter 6.3 FastLAS: classes without the merges
 
 The 25 FastLAS merges (runs 1–5 × traces 0–4) did not finish, so their merged solutions (the maximal realisable subsets,
 MSS, of each union U) are not known. The class of each search against the trace's trivial solutions is still decided
 exactly, from U and the two kept trivial specifications x ∈ {spec_0, spec_1} of the trace, by the tests below. Every
-comparison is `compare_roots.py` itself (artifact code `fixed/art/code`, c80ad7f; `gar` relation, TRUNCATED semantics,
+comparison is `compare_roots.py` itself (artifact code at commit c80ad7f; `gar` relation, TRUNCATED semantics,
 as `compare_fixed.py`), run in process with runpy; every realisability verdict is Spectra's, through `_spectra_oracle(U)`,
 the oracle the merge uses. U is built as `merge_specs` builds it (numbered preferred specs, `reduce(merge)`).
 
@@ -27,8 +27,8 @@ the oracle the merge uses. U is built as `merge_specs` builds it (numbered prefe
   equivalent to spec_1, so strictly stronger). With (ii) exact on both x, B collapses into S and O is excluded.
 - **F**: (i) fails for spec_1 (no MSS ⪰ spec_1, so neither S nor B) and (ii) on spec_1 is exact with W not an MSS (no
   MSS ⪯ spec_1): spec_1 is incomparable to every MSS. (ii) on spec_0 also gives W not an MSS, so no overshoot: F, not O+F.
-- A search whose runs differ in class is reported in the class of its best run (S, B, O, F, in that order; Tibi's
-  reporting rule).
+- A search whose runs differ in class is reported in the class of its best run (S, B, O, F, in that order), as in
+  the paper's tables.
 
 ## Result (`classes.tsv`, from `scripts/summarise.py logs`)
 

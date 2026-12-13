@@ -1,6 +1,6 @@
 #!/bin/bash
-# The full evaluation: every search (11 case studies x 5 traces x 2 learners) five times,
-# the baseline for every benchmark, and the final step on every search that returned solutions.
+# The full evaluation: every search (12 specifications x 5 traces x 2 learners) five times,
+# the baseline for every case study, and the final step on every search that returned solutions.
 #   experiments/run_all.sh [parallel jobs, default 1]
 # Runs k = 1..5 are labelled run1..run5 in the output directory names.
 # The paper's runs used one dedicated core per search (AMD EPYC 7742, 48 GB, 40 GB Java heap);

@@ -2,6 +2,8 @@
 # Section 6.3 in full: every target of experiments/fixed_targets.tsv five times (run1..run5), each with
 # experiments/run_fixed.sh (search, final step with MARCO cores, comparisons on guarantees).
 #   experiments/run_all_fixed.sh [parallel jobs, default 1]
+# The final step has no time limit by default, as in the paper, and the 25 merges of Arbiter with FastLAS do not
+# finish (more than 40 h each). Set FIXED_MERGE_SECONDS (e.g. 3600) to stop each final step at that limit.
 # Trivial-start targets need the baseline of their trace (run_all.sh or run_baseline.sh); missing ones are made first.
 # Buckworth-start targets run only with BUCKWORTH_DIR set to their answers, laid out as for run_comparisons.py
 # --buckworth: $BUCKWORTH_DIR/<case>_<trace>_<FastLAS|ILASP>[_<run>]/final.spectra. The start is their first run's
