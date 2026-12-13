@@ -1,7 +1,7 @@
 # Quickstart
 
 This artifact reproduces the evaluation results of the paper (Section 6 and Appendix C.3): the searches of Algorithm 3 with
-both learners on the 60 case studies (12 specifications × 5 violation traces), the baseline, the comparisons (RQ1,
+both learners on the 60 benchmarks (12 case studies × 5 violation traces), the baseline, the comparisons (RQ1,
 RQ4, and RQ2 if you have the tool of Buckworth et al.), the tables and the figure, and the guarantee adaptation from
 fixed assumptions of Section 6.3. To use the tool on your own specification, see [USAGE.md](USAGE.md).
 
