@@ -1,6 +1,6 @@
 # Quickstart
 
-This artifact reproduces the evaluation of the paper (Section 6 and Appendix C.3): the searches of Algorithm 3 with
+This artifact reproduces the evaluation results of the paper (Section 6 and Appendix C.3): the searches of Algorithm 3 with
 both learners on the 60 case studies (12 specifications × 5 violation traces), the baseline, the comparisons (RQ1,
 RQ4, and RQ2 if you have the tool of Buckworth et al.), the tables and the figure, and the guarantee adaptation from
 fixed assumptions of Section 6.3. To use the tool on your own specification, see [USAGE.md](USAGE.md).
@@ -24,13 +24,13 @@ artifact-tosem/
 ├── SOURCES.md            where each specification comes from
 ├── THIRD_PARTY.md        the tools the Dockerfile fetches, with versions and licences
 ├── Dockerfile            builds every dependency from its official source
-├── requirements.txt      Python packages
+├── requirements.txt      dependencies (Python packages, etc.)
 ├── code/                 our implementation (spec_repair/, main/), its entry points (scripts/, tests/test_main/)
 │   ├── LICENSE.txt       our code's licence (MIT)
 │   └── case-studies/     the 12 specifications and 60 violation traces
 ├── java/                 our Java classes for Spectra (compiled at build time)
 ├── experiments/          run scripts
-├── tables/               CSV, table and figure builders
+├── tables/               CSV & figure builders
 └── results/              the result files of the paper's runs
 ```
 
@@ -77,10 +77,10 @@ baseline minepump t0: rc=0, 1 trivial solution(s) in /opt/artifact/code/tests/te
 SMOKE TEST PASSED: with both learners, the learned solution is preferred to every trivial solution
 ```
 
-It took 206 s on an Apple M-series laptop, under emulation. The searches find 19 and 12 realisable candidates, and the final step turns each set into 1 learned solution.
+The searches find 19 and 12 realisable candidates, and the final step turns each set into 1 learned solution.
 `A < G =` means the learned solution has strictly stronger assumptions than the trivial solution and equivalent
 guarantees, so it is preferred (RQ1 class *success*). FastLAS breaks ties nondeterministically, so the number of
-candidates can differ by a few on other machines. The verdicts should not.
+candidates can differ by a few on other machines. The verdicts should not differ.
 
 ## 3. The full evaluation
 
