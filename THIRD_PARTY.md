@@ -16,7 +16,7 @@ pinned to the version the paper's runs used.
 | Spot | 2.14.5, built with `--enable-max-accsets=128` | www.lrde.epita.fr/dload/spot/ | GPL-3.0-or-later | LTL implication and equivalence (`ltlfilt`), Python bindings |
 | Eclipse Temurin JDK | 23.0.2+7 | adoptium.net | GPL-2.0 with Classpath Exception | runs Spectra |
 | Python | 3.10.11, built from source | www.python.org/ftp/python/3.10.11/ | PSF-2.0 | runs our code |
-| Python packages | see `requirements.txt` | PyPI; `py_ltl` from github.com/TibiIC/py-linear-temporal-logic (MIT) | clingo MIT, dd BSD-3-Clause, JPype1 Apache-2.0, networkx BSD-3-Clause, numpy BSD-3-Clause, pandas BSD-3-Clause, pyparsing MIT, tarjan LGPL-3.0, matplotlib PSF-based | |
+| Python packages | see `requirements.txt` | PyPI; `ltlkit` (our LTL library, imported as `py_ltl`; source github.com/TibiIC/py-linear-temporal-logic, MIT) | clingo MIT, dd BSD-3-Clause, JPype1 Apache-2.0, networkx BSD-3-Clause, numpy BSD-3-Clause, pandas BSD-3-Clause, pyparsing MIT, tarjan LGPL-3.0, matplotlib PSF-based | |
 
 Our own Java classes (`java/toolbox/cores/`, 4 files) are compiled together with the Spectra
 sources above into `spectra_toolbox.jar` at build time.

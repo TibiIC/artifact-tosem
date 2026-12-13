@@ -6,7 +6,7 @@ JPype1==1.5.2
 networkx==3.1
 numpy==1.26.4
 pandas==1.5.2
-py_ltl @ git+https://github.com/TibiIC/py-linear-temporal-logic.git@e086a0b03939921d62b27acd500c824ea76f4059   # 0.1.0, not on PyPI
+ltlkit==0.1.0         # our LTL library (imported as py_ltl); its formula, parser and formatter modules are those of the paper's runs (commit e086a0b)
 pyparsing==3.1.2
 tarjan==0.2.4
 matplotlib==3.8.3

@@ -23,10 +23,10 @@ The learned specifications are written to DIR/solutions/, and a summary to DIR/s
 EOF
 }
 
-SPEC="" TRACE="" OUT="" LEARNER=fastlas SEARCH_TIME=600 MERGE_TIME=600 LOG=0
+SPEC="" TRACE="" DEST="" LEARNER=fastlas SEARCH_TIME=600 MERGE_TIME=600 LOG=0
 while [[ $# -gt 0 ]]; do
     case $1 in
-        -o|--out) OUT=${2:-}; shift ;;
+        -o|--out) DEST=${2:-}; shift ;;
         -l|--learner) LEARNER=${2:-}; shift ;;
         --search-time) SEARCH_TIME=${2:-}; shift ;;
         --merge-time) MERGE_TIME=${2:-}; shift ;;
@@ -44,9 +44,9 @@ done
 # A limit of 0 turns timeout off.
 [[ "$SEARCH_TIME" =~ ^[0-9]+$ && "$MERGE_TIME" =~ ^[0-9]+$ ]] || {
     echo "time limits are whole seconds, 0 for none" >&2; exit 2; }
-[[ -n "$OUT" ]] || OUT="./$(basename "${SPEC%.*}")_$(basename "${TRACE%.*}")_out"
-mkdir -p "$OUT" || exit 2
-OUT=$(cd "$OUT" && pwd)
+[[ -n "$DEST" ]] || DEST="./$(basename "${SPEC%.*}")_$(basename "${TRACE%.*}")_out"
+mkdir -p "$DEST" || exit 2
+DEST=$(cd "$DEST" && pwd)
 SELF="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/$(basename "${BASH_SOURCE[0]}")"
 
 # --- On the host: run this script again inside the Docker image, with the output folder mounted. ---
@@ -55,13 +55,13 @@ if [[ ! -d /opt/artifact/code && -z "${SPEC_REPAIR_TOOLS:-}" ]]; then
     command -v docker >/dev/null || { echo "needs Docker (QUICKSTART.md §0), or the tools installed (§9)" >&2; exit 2; }
     docker image inspect "$IMAGE" >/dev/null 2>&1 || {
         echo "no Docker image '$IMAGE': build it first (QUICKSTART.md §1)" >&2; exit 2; }
-    mkdir -p "$OUT/.input"
-    cp "$SPEC" "$OUT/.input/$(basename "$SPEC")" && cp "$TRACE" "$OUT/.input/$(basename "$TRACE")" || exit 2
+    mkdir -p "$DEST/.input"
+    cp "$SPEC" "$DEST/.input/$(basename "$SPEC")" && cp "$TRACE" "$DEST/.input/$(basename "$TRACE")" || exit 2
     FLAGS=(-l "$LEARNER" --search-time "$SEARCH_TIME" --merge-time "$MERGE_TIME")
     [[ $LOG == 1 ]] && FLAGS+=(--log)
     docker run --platform linux/amd64 --rm -e SPEC_REPAIR_SOLO_INPUT=/work/.input \
         ${SPEC_REPAIR_JVM_HEAP:+-e SPEC_REPAIR_JVM_HEAP=$SPEC_REPAIR_JVM_HEAP} \
-        -v "$OUT:/work" -v "$SELF:/opt/spec-repair.sh:ro" "$IMAGE" \
+        -v "$DEST:/work" -v "$SELF:/opt/spec-repair.sh:ro" "$IMAGE" \
         bash /opt/spec-repair.sh "/work/.input/$(basename "$SPEC")" "/work/.input/$(basename "$TRACE")" \
         -o /work "${FLAGS[@]}"
     exit $?
@@ -73,8 +73,8 @@ ART=/opt/artifact
 source "$ART/experiments/settings.sh"
 SPEC=$(cd "$(dirname "$SPEC")" && pwd)/$(basename "$SPEC")
 TRACE=$(cd "$(dirname "$TRACE")" && pwd)/$(basename "$TRACE")
-WORK="$OUT/logs"
-rm -rf "$WORK" "$OUT/solutions" "$OUT/summary.txt"
+WORK="$DEST/logs"
+rm -rf "$WORK" "$DEST/solutions" "$DEST/summary.txt"
 mkdir -p "$WORK"
 
 # 1. The search, stopped at its limit. A search stopped early keeps the solutions it found.
@@ -128,13 +128,13 @@ fi
 
 # 3. The solutions and the summary.
 if [[ -n "$RESULT" ]]; then
-    mkdir -p "$OUT/solutions"
+    mkdir -p "$DEST/solutions"
     i=0
     while IFS= read -r f; do
-        cp "$f" "$OUT/solutions/spec_$i.spectra"; i=$((i + 1))
+        cp "$f" "$DEST/solutions/spec_$i.spectra"; i=$((i + 1))
     done < <(ls "$RESULT"/*.spectra 2>/dev/null | sort -V)
 fi
-NSOL=$(ls "$OUT/solutions" 2>/dev/null | wc -l | tr -d ' ')
+NSOL=$(ls "$DEST/solutions" 2>/dev/null | wc -l | tr -d ' ')
 case $RESULT in
     */preferred_merged_specs) KIND="the learned solutions, merge(filterPreferred) of the realisable candidates" ;;
     */preferred_specs) KIND="filterPreferred of the realisable candidates, NOT merged (the final step did not finish)" ;;
@@ -148,11 +148,11 @@ esac
     echo "search         $SEARCH_WHAT after ${SEARCH_SECS} s, $N realisable candidate(s)"
     echo "final step     $MERGE_WHAT"
     echo "solutions/     $NSOL specification(s): $KIND"
-} > "$OUT/summary.txt"
-tail -1 "$OUT/summary.txt"
+} > "$DEST/summary.txt"
+tail -1 "$DEST/summary.txt"
 
 # A failed run keeps its logs whatever --log says.
 if [[ $LOG == 0 && $FAILED == 0 ]]; then rm -rf "$WORK"; else rm -rf "$WORK/merged.tmp"; fi
-[[ $FAILED == 1 ]] && echo "the logs are in $OUT/logs/ (search.log, final_step.log)" >&2
+[[ $FAILED == 1 ]] && echo "the logs are in $DEST/logs/ (search.log, final_step.log)" >&2
 [[ -n "${SPEC_REPAIR_SOLO_INPUT:-}" ]] && rm -rf "$SPEC_REPAIR_SOLO_INPUT"
 [[ $NSOL -gt 0 ]]

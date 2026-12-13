@@ -49,17 +49,19 @@ holds_at(methane,1,trace_name_0).
 holds_at(pump,1,trace_name_0).
 ```
 
-The tool checks both conditions before it starts, and stops with a message when one fails.
+Before the search starts, the tool checks that the specification is realisable and that the trace violates an
+assumption that is not initial. When either check fails, it stops, and an error message is written to `summary.txt`.
 
 ## Output
 
 - `DIR/solutions/spec_<n>.spectra` are the new specifications. Each one is realisable and admits the trace.
 - `DIR/summary.txt` says how the search and the final step ended, and what `solutions/` holds.
 
-When both steps finish, `solutions/` holds the learned solutions of the paper. When the search reaches its limit,
-it keeps the candidates it found so far. When the final step reaches its limit, `solutions/` holds the candidates
-left after filterPreferred, or, if that did not finish either, all the realisable candidates of the search.
-`summary.txt` then says that they are not merged.
+The tool runs in two steps. The search finds realisable candidates, and the final step, merge(filterPreferred),
+keeps the preferred ones and merges them. When both finish, `solutions/` holds the merged specifications. A search
+stopped at its time limit passes on the candidates it found so far. A final step stopped at its time limit leaves
+the candidates kept by filterPreferred in `solutions/`, or all the candidates if filterPreferred did not finish
+either, and `summary.txt` says that they are not merged.
 
 ## Logs
 
