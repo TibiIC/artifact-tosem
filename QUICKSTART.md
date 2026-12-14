@@ -217,7 +217,7 @@ so compare your `fixed.tsv` with `results/fixed_runs.csv`.
 
 The 60 traces are included. To regenerate them, build `java/executor` (SpectraSynthesizer/spectra-executor at
 4643fe6 with `java/executor/controller.patch`) into `code/easy-downloads/spectra-executor.jar` and run
-`python code/scripts/generate_case_study_3.py`. It writes to `code/case-studies-regenerated/`, never over the
+`python code/scripts/generate_traces.py`. It writes to `code/case-studies-regenerated/`, never over the
 included traces. Regenerated traces can differ from the included ones, since the generator is not deterministic. To
 use them, put them in place of `code/case-studies/`.
 

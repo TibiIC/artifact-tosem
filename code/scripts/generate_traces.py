@@ -1,14 +1,12 @@
 """
-Build case_study_3: violation traces produced by running a real controller.
+Generate violation traces by running a real controller: the system half of every
+trace is output of a controller synthesised from the specification, and only the
+environment is adversarial. (Earlier named generate_case_study_3.py, the name the
+traces.json files of the included traces record.)
 
-The first two setups manufacture traces symbolically with ASP, which constrains
-the system only by the specification - so a trace can contain system behaviour
-no synthesised controller would ever produce. Here the system half of every
-trace is genuine controller output, and only the environment is adversarial.
-
-    python scripts/generate_case_study_3.py                  # every case study
-    python scripts/generate_case_study_3.py minepump lift    # just these
-    python scripts/generate_case_study_3.py --traces 5 --compliant-steps 5
+    python scripts/generate_traces.py                  # every case study
+    python scripts/generate_traces.py minepump lift    # just these
+    python scripts/generate_traces.py --traces 5 --compliant-steps 5
 
 Each case study's `original.spectra` is copied from case-studies/ into
 case-studies-regenerated/, with a `violation_trace_<n>.txt` per seed, in the
