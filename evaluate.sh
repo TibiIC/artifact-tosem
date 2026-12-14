@@ -76,8 +76,9 @@ if [[ -d $ART/code ]]; then
     [[ -d "$DEST/results" ]] || cp -r "$ART/results" "$DEST/results"
     mkdir -p "$DEST/out" "$DEST/tables"
     rm -rf "$ART/results" "$ART/code/tests/test_files/out"
-    ln -s "$DEST/results" "$ART/results"
-    ln -s "$DEST/out" "$ART/code/tests/test_files/out"
+    mkdir -p "$ART/code/tests/test_files"
+    ln -s "$DEST/results" "$ART/results" && ln -s "$DEST/out" "$ART/code/tests/test_files/out" || {
+        echo "cannot link the output folder into the image" >&2; exit 2; }
     TABLES=$DEST/tables
 else
     # With the tools installed (QUICKSTART.md §9): the artifact's own results/ and output folder.
