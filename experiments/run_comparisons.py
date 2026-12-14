@@ -139,7 +139,10 @@ def main() -> int:
                 classes.append([f])
         if classes:
             phi[f"{case}|{t}|{learner}"] = [c[0] for c in classes]
-        print(f"Phi_l {case} t{t} {learner}: {len(files)} finals over {len(RUNS)} runs -> {len(classes)} class(es)", flush=True)
+        # Benchmarks with no run at all (not in the run's settings) are left out of the log.
+        ran = glob.glob(os.path.join(OUT, "case_study_3", f"{case}_trace{t}_{'fastlas_' if learner == 'fastlas' else ''}ogis_*"))
+        if files or ran:
+            print(f"Phi_l {case} t{t} {learner}: {len(files)} finals over {len(RUNS)} runs -> {len(classes)} class(es)", flush=True)
     json.dump(phi, open(os.path.join(ART, "results", "phi_l.json"), "w"), indent=1)
 
     # 2. RQ1 and 3. RQ4, and 4. RQ2 if Buckworth et al.'s outputs are supplied.
