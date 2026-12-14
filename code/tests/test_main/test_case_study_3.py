@@ -42,7 +42,7 @@ import re
 from typing import List
 
 from main.bfs_repair_orchestrator import BFSRepairOrchestrator
-from main.bfs_repair_orchestrator_builder import BFSRepairOrchestratorBuilder, learner_from_env, \
+from main.repair_orchestrator_builder import RepairOrchestratorBuilder, learner_from_env, \
     search_from_env, BFS_SEARCH
 from spec_repair.components.repair_data import RepairData
 from spec_repair.enums import Learning
@@ -115,7 +115,7 @@ class TestCaseStudy3(BaseTestCase):
         spec = SpectraSpecification.from_file(os.path.join(case_study_path, ORIGINAL_SPEC))
         trace = read_file_lines(os.path.join(case_study_path, f"violation_trace_{trace_id}.txt"))
 
-        builder = (BFSRepairOrchestratorBuilder.syntactic()
+        builder = (RepairOrchestratorBuilder.syntactic()
                    .enabling("INCLUDE_NEXT", "INCLUDE_PREV")
                    .using_learner(self.learner)
                    .using_search(self.search)

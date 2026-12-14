@@ -10,8 +10,8 @@ import networkx as nx
 from pyvis.network import Network
 
 from main.bfs_repair_orchestrator import BFSRepairOrchestrator
-from main.bfs_repair_orchestrator_builder import (
-    BFSRepairOrchestratorBuilder,
+from main.repair_orchestrator_builder import (
+    RepairOrchestratorBuilder,
     DEFAULT_LEARNER,
     learner_from_env,
 )
@@ -500,7 +500,7 @@ class TestCaseStudy1(BaseTestCase):
             os.remove(transitions_file_path)
         spec: SpectraSpecification = SpectraSpecification.from_file(f"{case_study_path}/strong.spectra")
         trace: list[str] = read_file_lines(f"{case_study_path}/violation_trace.txt")
-        builder = (BFSRepairOrchestratorBuilder.assumption_only()
+        builder = (RepairOrchestratorBuilder.assumption_only()
                    .enabling("INCLUDE_NEXT", "INCLUDE_PREV")
                    .using_learner(self.learner)
                    .with_run_label(f"case_study_1 / {case_study_name}")
@@ -527,7 +527,7 @@ class TestCaseStudy1(BaseTestCase):
             os.remove(transitions_file_path)
         spec: SpectraSpecification = SpectraSpecification.from_file(f"{case_study_path}/strong.spectra")
         trace: list[str] = read_file_lines(f"{case_study_path}/violation_trace.txt")
-        builder = (BFSRepairOrchestratorBuilder.semantic()
+        builder = (RepairOrchestratorBuilder.semantic()
                    .enabling("INCLUDE_NEXT", "INCLUDE_PREV")
                    .using_learner(self.learner)
                    .with_run_label(f"case_study_1 / {case_study_name}")
@@ -551,7 +551,7 @@ class TestCaseStudy1(BaseTestCase):
             os.remove(transitions_file_path)
         spec: SpectraSpecification = SpectraSpecification.from_file(f"{case_study_path}/strong.spectra")
         trace: list[str] = read_file_lines(f"{case_study_path}/violation_trace.txt")
-        builder = (BFSRepairOrchestratorBuilder.semantic()
+        builder = (RepairOrchestratorBuilder.semantic()
                    .with_heuristic_manager(ChooseFirstHeuristicManager())
                    .using_learner(self.learner)
                    .with_run_label(f"case_study_1 / {case_study_name}")
@@ -583,7 +583,7 @@ class TestCaseStudy1(BaseTestCase):
             os.remove(transitions_file_path)
         spec: SpectraSpecification = SpectraSpecification.from_file(f"{case_study_path}/strong.spectra")
         trace: list[str] = read_file_lines(f"{case_study_path}/violation_trace.txt")
-        builder = (BFSRepairOrchestratorBuilder.syntactic()
+        builder = (RepairOrchestratorBuilder.syntactic()
                    .enabling("INCLUDE_NEXT", "INCLUDE_PREV")
                    .using_learner(self.learner)
                    .with_run_label(f"case_study_1 / {case_study_name}")

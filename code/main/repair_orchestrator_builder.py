@@ -11,7 +11,7 @@ exposed as presets rather than as independent knobs.
 
 Everything else is an override on top of a preset:
 
-    repairer = (BFSRepairOrchestratorBuilder.syntactic()
+    repairer = (RepairOrchestratorBuilder.syntactic()
                 .enabling("INCLUDE_NEXT", "INCLUDE_PREV")
                 .with_debug_dir(out_dir)
                 .with_log_file(log_file)
@@ -131,7 +131,7 @@ def fastlas_runs_from_env() -> int:
 OnRecord = Callable[[BFSRepairOrchestrator, int, object, object], None]
 
 
-class BFSRepairOrchestratorBuilder:
+class RepairOrchestratorBuilder:
     def __init__(self):
         self._learner_names = (ASSUMPTION_WEAKENING, GUARANTEE_WEAKENING)
         # Which solver backs the learners. Takes the heuristic manager and
@@ -172,14 +172,14 @@ class BFSRepairOrchestratorBuilder:
     # ---------------- presets ----------------
 
     @classmethod
-    def semantic(cls) -> "BFSRepairOrchestratorBuilder":
+    def semantic(cls) -> "RepairOrchestratorBuilder":
         """Both weakening directions, specs deduped by semantic equivalence."""
         builder = cls()
         builder._om = OrchestrationManagerSemanticEquivalence()
         return builder
 
     @classmethod
-    def syntactic(cls) -> "BFSRepairOrchestratorBuilder":
+    def syntactic(cls) -> "RepairOrchestratorBuilder":
         """Both weakening directions, specs deduped by syntactic equivalence."""
         builder = cls()
         builder._om = OrchestrationManagerSyntacticEquivalence()
@@ -187,7 +187,7 @@ class BFSRepairOrchestratorBuilder:
         return builder
 
     @classmethod
-    def assumption_only(cls) -> "BFSRepairOrchestratorBuilder":
+    def assumption_only(cls) -> "RepairOrchestratorBuilder":
         """
         Assumption weakening only. Guarantee weakening is not merely unused -
         there is no guarantee learner, so a spec that cannot be repaired by
@@ -201,7 +201,7 @@ class BFSRepairOrchestratorBuilder:
         return builder
 
     @classmethod
-    def guarantee_only(cls) -> "BFSRepairOrchestratorBuilder":
+    def guarantee_only(cls) -> "RepairOrchestratorBuilder":
         """Guarantee weakening only - the degradation search."""
         builder = cls()
         builder._om = OrchestrationManagerSemanticEquivalence()
@@ -211,23 +211,23 @@ class BFSRepairOrchestratorBuilder:
 
     # ---------------- overrides ----------------
 
-    def with_heuristic_manager(self, hm: IHeuristicManager) -> "BFSRepairOrchestratorBuilder":
+    def with_heuristic_manager(self, hm: IHeuristicManager) -> "RepairOrchestratorBuilder":
         self._hm = hm
         return self
 
     def with_learner_factory(
             self, factory: Callable[[IHeuristicManager], ILearner]
-    ) -> "BFSRepairOrchestratorBuilder":
+    ) -> "RepairOrchestratorBuilder":
         """Build learners with `factory(heuristic_manager)` instead of the default."""
         self._learner_factory = factory
         return self
 
-    def using_fastlas(self, n_runs: int = 1, **learner_kwargs) -> "BFSRepairOrchestratorBuilder":
+    def using_fastlas(self, n_runs: int = 1, **learner_kwargs) -> "RepairOrchestratorBuilder":
         """
         Learn with FastLAS rather than ILASP, keeping the rest of the preset.
 
         Composes with any preset, e.g.
-        `BFSRepairOrchestratorBuilder.syntactic().using_fastlas(n_runs=3)`.
+        `RepairOrchestratorBuilder.syntactic().using_fastlas(n_runs=3)`.
         Imported lazily so that nothing outside this method depends on FastLAS
         being installed.
 
@@ -243,7 +243,7 @@ class BFSRepairOrchestratorBuilder:
         return self.with_learner_factory(
             lambda hm: FastLASSpecLearner(heuristic_manager=hm, n_runs=n_runs, **learner_kwargs))
 
-    def using_learner(self, name: Optional[str], **learner_kwargs) -> "BFSRepairOrchestratorBuilder":
+    def using_learner(self, name: Optional[str], **learner_kwargs) -> "RepairOrchestratorBuilder":
         """
         Select the solver by name: `"ilasp"` (the default) or `"fastlas"`.
 
@@ -268,7 +268,7 @@ class BFSRepairOrchestratorBuilder:
             f"Unknown learner '{name}'. Use one of: {', '.join(sorted(LEARNER_NAMES))}.")
 
     def using_search(self, name: Optional[str],
-                     prune_weaker_than_solutions: bool = False) -> "BFSRepairOrchestratorBuilder":
+                     prune_weaker_than_solutions: bool = False) -> "RepairOrchestratorBuilder":
         """
         Select the search by name: `"bfs"` (the default) or `"ogis"`.
 
@@ -285,7 +285,7 @@ class BFSRepairOrchestratorBuilder:
         self._prune_weaker_than_solutions = prune_weaker_than_solutions
         return self
 
-    def enabling(self, *flags: str) -> "BFSRepairOrchestratorBuilder":
+    def enabling(self, *flags: str) -> "RepairOrchestratorBuilder":
         """
         Enable learning flags for every learner (e.g. "INCLUDE_NEXT").
 
@@ -298,23 +298,23 @@ class BFSRepairOrchestratorBuilder:
         self._enabled.extend(flags)
         return self
 
-    def with_orchestration_manager(self, om: IOrchestrationManager) -> "BFSRepairOrchestratorBuilder":
+    def with_orchestration_manager(self, om: IOrchestrationManager) -> "RepairOrchestratorBuilder":
         self._om = om
         return self
 
-    def with_mitigation(self, mitigation: Dict) -> "BFSRepairOrchestratorBuilder":
+    def with_mitigation(self, mitigation: Dict) -> "RepairOrchestratorBuilder":
         self._mitigation = mitigation
         return self
 
-    def with_oracle(self, oracle: IOracle) -> "BFSRepairOrchestratorBuilder":
+    def with_oracle(self, oracle: IOracle) -> "RepairOrchestratorBuilder":
         self._oracle = oracle
         return self
 
-    def with_discriminator(self, discriminator: IDiscriminator) -> "BFSRepairOrchestratorBuilder":
+    def with_discriminator(self, discriminator: IDiscriminator) -> "RepairOrchestratorBuilder":
         self._discriminator = discriminator
         return self
 
-    def with_debug_dir(self, out_dir: str) -> "BFSRepairOrchestratorBuilder":
+    def with_debug_dir(self, out_dir: str) -> "RepairOrchestratorBuilder":
         """
         Record specs to `{out_dir}/intermediate_specs` and `{out_dir}/final_specs`,
         creating both. Use `with_flat_debug_dir` for the older single-folder layout.
@@ -322,25 +322,25 @@ class BFSRepairOrchestratorBuilder:
         self._debug_dir = out_dir
         return self
 
-    def with_flat_debug_dir(self, out_dir: str) -> "BFSRepairOrchestratorBuilder":
+    def with_flat_debug_dir(self, out_dir: str) -> "RepairOrchestratorBuilder":
         """Record final specs straight into `out_dir`, with no subfolders."""
         self._flat_debug_dir = out_dir
         return self
 
-    def with_recorder(self, recorder: IRecorder) -> "BFSRepairOrchestratorBuilder":
+    def with_recorder(self, recorder: IRecorder) -> "RepairOrchestratorBuilder":
         self._recorder = recorder
         return self
 
-    def with_intermediate_recorder(self, recorder: IRecorder) -> "BFSRepairOrchestratorBuilder":
+    def with_intermediate_recorder(self, recorder: IRecorder) -> "RepairOrchestratorBuilder":
         self._intermediate_recorder = recorder
         return self
 
-    def with_log_file(self, log_file: str) -> "BFSRepairOrchestratorBuilder":
+    def with_log_file(self, log_file: str) -> "RepairOrchestratorBuilder":
         self._log_file = log_file
         return self
 
     def with_learner_config(self, learner_name: str,
-                            config: LearningConfig) -> "BFSRepairOrchestratorBuilder":
+                            config: LearningConfig) -> "RepairOrchestratorBuilder":
         """
         Give one learner its own policy.
 
@@ -357,7 +357,7 @@ class BFSRepairOrchestratorBuilder:
         self._learner_configs[learner_name] = config
         return self
 
-    def with_run_label(self, label: str) -> "BFSRepairOrchestratorBuilder":
+    def with_run_label(self, label: str) -> "RepairOrchestratorBuilder":
         """
         Name this run in its progress output and status file.
 
@@ -367,7 +367,7 @@ class BFSRepairOrchestratorBuilder:
         self._run_label = label
         return self
 
-    def with_on_record(self, on_record: OnRecord) -> "BFSRepairOrchestratorBuilder":
+    def with_on_record(self, on_record: OnRecord) -> "RepairOrchestratorBuilder":
         """
         Called as `on_record(repairer, idx, spec, data)` every time a spec is
         recorded. The built orchestrator is passed in, so callbacks that need to

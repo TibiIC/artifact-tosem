@@ -13,7 +13,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from main.bfs_repair_orchestrator_builder import BFSRepairOrchestratorBuilder, search_from_env  # noqa: E402
+from main.repair_orchestrator_builder import RepairOrchestratorBuilder, search_from_env  # noqa: E402
 from spec_repair.components.repair_data import RepairData  # noqa: E402
 from spec_repair.enums import Learning  # noqa: E402
 from spec_repair.model.spectra_specification import SpectraSpecification  # noqa: E402
@@ -29,7 +29,7 @@ def main(argv):
     os.makedirs(out, exist_ok=True)
     spec = SpectraSpecification.from_file(spec_path)
     trace = read_file_lines(trace_path)
-    repairer = (BFSRepairOrchestratorBuilder.syntactic()
+    repairer = (RepairOrchestratorBuilder.syntactic()
                 .enabling("INCLUDE_NEXT", "INCLUDE_PREV")
                 .using_learner(learner)
                 .using_search(search_from_env())

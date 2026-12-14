@@ -18,7 +18,7 @@ class SpecLogger:
         Needed because the usual callback wants to inspect the orchestrator that
         owns this logger - e.g. to snapshot its search graph - and that
         orchestrator takes the logger as a constructor argument, so it cannot
-        exist yet when the logger is built. See BFSRepairOrchestratorBuilder,
+        exist yet when the logger is built. See RepairOrchestratorBuilder,
         which uses this to wire the two together once both exist.
         """
         self._on_record = on_record

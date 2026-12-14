@@ -19,7 +19,7 @@ import sys
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, REPO_ROOT)
 
-from main.bfs_repair_orchestrator_builder import BFSRepairOrchestratorBuilder, learner_from_env  # noqa: E402
+from main.repair_orchestrator_builder import RepairOrchestratorBuilder, learner_from_env  # noqa: E402
 from spec_repair.components.repair_data import RepairData  # noqa: E402
 from spec_repair.diagnosis.preferred_merge import _pair  # noqa: E402
 from spec_repair.enums import Learning  # noqa: E402
@@ -56,7 +56,7 @@ def main() -> int:
     os.makedirs(args.out, exist_ok=True)
     with open(os.path.join(args.out, "intermediate.spectra"), "w") as f:
         f.write(i_spec.to_str())
-    repairer = (BFSRepairOrchestratorBuilder.syntactic()
+    repairer = (RepairOrchestratorBuilder.syntactic()
                 .enabling("INCLUDE_NEXT", "INCLUDE_PREV")
                 .using_learner(learner_from_env())
                 .using_search("ogis")
